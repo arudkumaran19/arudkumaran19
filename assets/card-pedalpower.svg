@@ -13,7 +13,7 @@
       <circle cx="24" cy="29" r="1.8" fill="#22D3EE" />
     </g>
     <text x="80" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700">
-      PedalPower &#8212; Bike Rental &amp; Ride-Sharing Platform
+      PedalPower: Bike Rental &amp; Ride-Sharing Platform
     </text>
     <text x="80" y="56" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11.5">
       <tspan fill="#34D399">MOBILITY + CUSTOM DSA</tspan>

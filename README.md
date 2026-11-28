@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO / INTRODUCTION -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran — AI Engineer | Software Developer | Intelligent Systems &amp; Technology Innovation" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran | AI Engineer, Software Developer, Intelligent Systems &amp; Technology Innovation" />
 
 <br /><br />
 
@@ -11,7 +11,7 @@
 
 <p>
   <sub><strong>AI Engineer</strong> · <strong>Software Developer</strong> · <strong>Intelligent Systems &amp; Technology Innovation</strong></sub><br />
-  <sub>SLIIT Malabe (BSc Hons IT — Artificial Intelligence) &nbsp;·&nbsp; Wayamba University (BSc Food Production &amp; Technology Management)</sub>
+  <sub>SLIIT Malabe (BSc Hons IT: Artificial Intelligence) &nbsp;·&nbsp; Wayamba University (BSc Food Production &amp; Technology Management)</sub>
 </p>
 
 <!-- INTERACTIVE SECTION NAVIGATION & PRIMARY CTAs -->
@@ -51,7 +51,7 @@
 
 I am **Arudkumaran Vengadeswaran**, an undergraduate pursuing a **BSc (Hons) in Information Technology specializing in Artificial Intelligence** at SLIIT Malabe alongside a **BSc in Food Production and Technology Management** at Wayamba University.
 
-Working across intelligent computing and physical production systems gives me a practical engineering mindset: I care less about isolated prototypes and more about **complete, verifiable systems**—where AI reasoning, transactional integrity, and clean user workflows work reliably together.
+Working across intelligent computing and physical production systems gives me a practical engineering mindset: I care less about isolated prototypes and more about **complete, verifiable systems** where AI reasoning, transactional integrity, and clean user workflows work reliably together.
 
 <div align="center">
   <img src="./assets/about-focus-strip.svg" width="100%" alt="Core Focus Areas: AI and Agentic Systems, Backend and Full-Stack, Cross-Disciplinary Rigor, Product Execution" />
@@ -59,7 +59,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 <br />
 
-- **How I Work:** I take full solo ownership from data modeling and API contracts through security hardening, automated testing, and cloud deployment—consistently shipping complete, production-minded systems (`100+` commit codebases).
+- **How I Work:** I take full ownership from data modeling and API contracts through security hardening, automated testing, and cloud deployment, engineering complete end-to-end systems across AI, backend, and full-stack products.
 - **Core Interests:** Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, LLMs, Agentic Systems, Computer Vision, Data Science, MLOps, Backend Architecture, and Cloud Technologies.
 
 ---
@@ -78,7 +78,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 <br />
 
-### 1. Aserona Platform — AI-Powered Healthcare Supply Coordination
+### 1. Aserona Platform: AI-Powered Healthcare Supply Coordination
 
 <p>
   <img src="https://img.shields.io/badge/Visibility-Private_Repository-1E293B?style=flat-square&logo=github&logoColor=2DD4BF" alt="Private Repository" />
@@ -94,7 +94,7 @@ Working across intelligent computing and physical production systems gives me a 
 - **Stack:** `C# (.NET 8)` · `Python 3.12 (FastAPI, LangGraph)` · `RAG` · `PostgreSQL 17` · `React 19` · `TypeScript` · `Flutter` · `SignalR` · `Docker`
 
 <details>
-<summary><strong>Expand Architecture &amp; Engineering Deep-Dive</strong> — Multi-Agent Swarm, RAG, Pareto Optimization &amp; Governance</summary>
+<summary><strong>Expand Architecture &amp; Engineering Deep-Dive:</strong> Multi-Agent Swarm, RAG, Pareto Optimization &amp; Governance</summary>
 <br />
 <ul>
   <li><strong>Specialist Agent Swarm &amp; Arbitration:</strong> LangGraph <code>CoordinatorAgent</code> orchestrates domain sub-agents (demand foresight, FEFO inventory, cold-chain Arrhenius kinetics, GS1 recall containment, formulary bio-equivalence, and supplier risk) with multi-objective Pareto trade-off evaluation and circuit-breaker resilience.</li>
@@ -125,7 +125,7 @@ Working across intelligent computing and physical production systems gives me a 
 - **Stack:** `Python 3.12` · `FastAPI` · `PostgreSQL 16` · `SQLAlchemy 2.0` · `Alembic (16 migrations)` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Docker` · `GitHub Actions`
 
 <details>
-<summary><strong>Expand Technical &amp; Database Deep-Dive</strong> — Row Locking, Cryptographic Audit Chain &amp; Security</summary>
+<summary><strong>Expand Technical &amp; Database Deep-Dive:</strong> Row Locking, Cryptographic Audit Chain &amp; Security</summary>
 <br />
 <ul>
   <li><strong>Zero Overselling &amp; Hold Recovery:</strong> <code>CheckoutService</code> acquires <code>SELECT ... FOR UPDATE</code> locks on carts and stock rows, paired with an asyncio sweeper releasing expired 5-minute holds every 5 seconds via <code>FOR UPDATE SKIP LOCKED</code>.</li>
@@ -136,7 +136,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 3. E-Commerce Platform — Hardened Storefront &amp; Admin Console
+### 3. E-Commerce Platform: Hardened Storefront &amp; Admin Console
 
 <p>
   <a href="https://github.com/arudkumaran19/ecommerce-platform">
@@ -144,16 +144,17 @@ Working across intelligent computing and physical production systems gives me a 
   </a>
   <img src="https://img.shields.io/badge/Domain-Full--Stack_Commerce_%26_Security-E11D48?style=flat-square" alt="Domain: Full-Stack Commerce and Security" />
   <img src="https://img.shields.io/badge/Testing-Pytest_Unit_%2B_Integration-10B981?style=flat-square" alt="Pytest Unit and Integration Suites" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-ecommerce-platform.svg" width="100%" alt="E-Commerce Platform Layered Architecture and Idempotency Flow Diagram" />
 
-**Problem &amp; Solution:** Public internet storefronts face duplicate payment retries, CSRF attacks, concurrent stock exhaustion, and complex post-purchase refunds. Engineered a standalone, layered **FastAPI + PostgreSQL + React 19** platform featuring UUIDv4 primary keys, 300-second inventory reservations, idempotent payment processing, and a role-protected administrative console.
+**Problem &amp; Solution:** Public internet storefronts face duplicate payment retries, CSRF attacks, concurrent stock exhaustion, and complex post-purchase refunds. Solo-engineered a standalone, layered **FastAPI + PostgreSQL + React 19** platform featuring UUIDv4 primary keys, 300-second inventory reservations, idempotent payment processing, and a role-protected administrative console.
 
 - **Stack:** `Python` · `FastAPI 0.141` · `SQLAlchemy 2.0` · `Alembic` · `PostgreSQL` · `Argon2id` · `Pillow (WebP)` · `Resend` · `React 19` · `React Router v7` · `TypeScript` · `Pytest`
 
 <details>
-<summary><strong>Expand API, Security &amp; Database Deep-Dive</strong> — Argon2id, Idempotency-Key &amp; Sweeper Lifecycle</summary>
+<summary><strong>Expand API, Security &amp; Database Deep-Dive:</strong> Argon2id, Idempotency-Key &amp; Sweeper Lifecycle</summary>
 <br />
 <ul>
   <li><strong>Auth &amp; Account Lifecycle:</strong> Argon2id password hashing, SHA-256 hashed <code>HttpOnly</code> session tokens, synchronizer <code>X-CSRF-Token</code> validation, Resend single-use password reset tokens (15-minute expiry), Pillow WebP avatar processing, and GDPR-friendly account deletion with audit-preserving anonymization.</li>
@@ -164,19 +165,47 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 4. E-Rail Lanka — Railway Payment, Strategy Pricing &amp; PDF Receipt Module
+### 4. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
+
+<p>
+  <a href="https://github.com/arudkumaran19/lifedrop">
+    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Flifedrop-E11D48?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/lifedrop" />
+  </a>
+  <img src="https://img.shields.io/badge/Domain-Civic_Healthcare_%26_Real--Time-0D9488?style=flat-square" alt="Domain: Civic Healthcare and Real-Time" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square" alt="Scope: Solo Engineered" />
+</p>
+
+<img src="./assets/card-lifedrop.svg" width="100%" alt="LifeDrop: Voluntary Blood Donor and Urgent Request Platform Header" />
+
+**Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media posts. I solo-engineered **LifeDrop** end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts, complete with JWT authentication, real-time notifications, and automated donor eligibility checks.
+
+- **Stack:** `MongoDB` · `Express.js` · `React 18` · `Node.js` · `Socket.IO` · `JWT` · `Vite`
+
+<details>
+<summary><strong>Expand Features &amp; Full-Stack Architecture</strong></summary>
+<br />
+<ul>
+  <li><strong>End-to-End Platform Modules:</strong> Engineered donor registration with Sri Lankan phone validation, blood-group &times; district donor discovery, urgency-ranked hospital request feeds (<code>Critical &gt; Urgent &gt; Normal</code>), and profile/auth flows.</li>
+  <li><strong>Real-Time Alerting &amp; Eligibility:</strong> Socket.IO broadcasts live urgent blood requests and notifications to connected clients, paired with an indicative 4-month donor eligibility engine and inline form validation.</li>
+</ul>
+</details>
+
+---
+
+### 5. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
 
 <p>
   <a href="https://github.com/arudkumaran19/erail-lanka">
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Ferail--lanka-D97706?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/erail-lanka" />
   </a>
   <img src="https://img.shields.io/badge/Domain-Transport_%26_Design_Patterns-0284C7?style=flat-square" alt="Domain: Transport and Design Patterns" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered_Module-1E293B?style=flat-square" alt="Scope: Solo Engineered Module" />
+  <img src="https://img.shields.io/badge/Stack-Java_21_%2B_Spring_Boot_3.2.5-1E293B?style=flat-square" alt="Java 21 and Spring Boot 3.2.5" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
-<img src="./assets/card-erail-lanka.svg" width="100%" alt="E-Rail Lanka — Railway Payment, Strategy Pricing and PDF Receipt Engine Header" />
+<img src="./assets/card-erail-lanka.svg" width="100%" alt="E-Rail Lanka: Railway Payment, Strategy Pricing and PDF Receipt Engine Header" />
 
-**Problem &amp; Highlights:** Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment lifecycles, and customer PDF receipts. Solo-engineered payment and user management module built on **Spring Boot 3.2.5 (Java 21)** and **Microsoft SQL Server**, implementing the **Strategy Design Pattern** (`PricingStrategy` with Standard, Discount, Holiday, and Premium pricing strategies orchestrated by `PricingContext`), **OpenPDF** receipt generation (`ReceiptPdfService`), and sales/refund reporting DTOs.
+**Problem &amp; Highlights:** Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment lifecycles, and customer PDF receipts. Solo-engineered on **Spring Boot 3.2.5 (Java 21)** and **Microsoft SQL Server**, implementing the **Strategy Design Pattern** (`PricingStrategy` with Standard, Discount, Holiday, and Premium strategies orchestrated by `PricingContext`), **OpenPDF** receipt generation (`ReceiptPdfService`), sales/refund reporting DTOs, and role-based user management.
 
 - **Stack:** `Java 21` · `Spring Boot 3.2.5` · `Spring Data JPA` · `Microsoft SQL Server` · `OpenPDF` · `HTML5 / CSS3 / JS`
 
@@ -191,19 +220,20 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 5. PedalPower — Bike Rental &amp; Ride-Sharing Platform
+### 6. PedalPower: Bike Rental &amp; Ride-Sharing Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/pedalpower">
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Fpedalpower-059669?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/pedalpower" />
   </a>
   <img src="https://img.shields.io/badge/Domain-Mobility_%26_Custom_DSA-2563EB?style=flat-square" alt="Domain: Mobility and Custom DSA" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square" alt="Scope: Solo Engineered" />
+  <img src="https://img.shields.io/badge/Stack-Java_17_%2B_Spring_Boot_3.4.5-1E293B?style=flat-square" alt="Java 17 and Spring Boot 3.4.5" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
-<img src="./assets/card-pedalpower.svg" width="100%" alt="PedalPower — Bike Rental and Ride-Sharing Platform Header" />
+<img src="./assets/card-pedalpower.svg" width="100%" alt="PedalPower: Bike Rental and Ride-Sharing Platform Header" />
 
-**Problem &amp; Highlights:** Coordinates fleet availability, rider tiers, driver dispatch, and booking priorities in a self-contained Spring Boot MVC application. Solo-engineered with polymorphic OOP models (`Bike` → `ElectricBike` / `ManualBike`; `User` → `NormalUser` / `PremiumUser`) paired with custom from-scratch data structures (`CustomQueue<T>`, `CustomSorter`, `RequestSorter`) for FIFO and priority-ordered request handling.
+**Problem &amp; Highlights:** Coordinates fleet availability, rider tiers, driver dispatch, and booking priorities in a self-contained Spring Boot MVC application. Features polymorphic OOP models (`Bike` → `ElectricBike` / `ManualBike`; `User` → `NormalUser` / `PremiumUser`) paired with custom from-scratch data structures (`CustomQueue<T>`, `CustomSorter`, `RequestSorter`) for FIFO and priority-ordered request handling.
 
 - **Stack:** `Java 17` · `Spring Boot 3.4.5` · `Spring Web MVC` · `Thymeleaf` · `Custom DSA` · `Maven`
 
@@ -218,39 +248,14 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 6. Biochem Metabolic Atlas — Interactive Spaced-Repetition SPA
-
-<p>
-  <a href="https://github.com/arudkumaran19/biochem-metabolic-atlas">
-    <img src="https://img.shields.io/badge/Repository-biochem--metabolic--atlas-0D9488?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/biochem-metabolic-atlas" />
-  </a>
-  <img src="https://img.shields.io/badge/Domain-EdTech_%26_Cognitive_Learning-8B5CF6?style=flat-square" alt="Domain: EdTech and Cognitive Learning" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square" alt="Scope: Solo Engineered" />
-</p>
-
-<img src="./assets/card-metabolic-atlas.svg" width="100%" alt="Biochem Metabolic Atlas — Interactive Spaced-Repetition Learning SPA Header" />
-
-**Problem &amp; Highlights:** Helps life-science students master complex metabolic pathways (glycolysis, TCA cycle, beta-oxidation, urea cycle) with active recall and zero installation friction—even running directly via `file://`. Solo-engineered Vanilla JS SPA (`121.8 KB` JS) combining structured clinical datasets with an SM-2 spaced repetition scheduler (`Again / Hard / Good / Easy`), cellular compartment explorer, and schema-safe `localStorage` mastery/streak persistence.
-
-- **Stack:** `JavaScript (ES6)` · `HTML5` · `CSS3` · `SM-2 Spaced Repetition` · `LocalStorage`
-
-<details>
-<summary><strong>Expand Learning Engine &amp; State Design</strong></summary>
-<br />
-<ul>
-  <li><strong>SM-2 Scheduling Engine:</strong> Calculates per-card ease factors and review intervals dynamically across flashcard decks and weak-topic diagnostics.</li>
-  <li><strong>Zero-Build Portability:</strong> Structured plain-script data modules (<code>pathways.js</code>, <code>questions.js</code>, <code>clinicalCases.js</code>, <code>memoryHooks.js</code>, <code>flashcards.js</code>) with forward-compatible state merging.</li>
-</ul>
-</details>
-
----
-
 ## Additional Projects
 
 | Project | Domain &amp; Engineering Summary | Link / Status |
 | :--- | :--- | :--- |
-| **Dual POS &amp; E-Commerce Architecture** | Solo-engineered (`25` commits) decoupled commerce systems contrasting terminal POS speed and public internet e-commerce security ([POS Demo](https://pos-ecommerce-systems.vercel.app/) · [Storefront Demo](https://pos-ecommerce-systems-zb3q.vercel.app/)). | [arudkumaran19/pos-ecommerce-systems](https://github.com/arudkumaran19/pos-ecommerce-systems) |
-| **REVALORIS Starter Scaffold** | Solo-initialized (`2` commits) contract-first MVP scaffold defining canonical JSON Schemas, FastAPI + Vite + Supabase boundaries, and AI safety specifications. | `Private Repository` |
+| **Dual Commerce Systems (POS &amp; Storefront)** | Solo-engineered dual isolated commerce monorepo (POS + E-Commerce) with live Vercel deployments ([POS](https://pos-ecommerce-systems.vercel.app/) · [Storefront](https://pos-ecommerce-systems-zb3q.vercel.app/)). | [arudkumaran19/pos-ecommerce-systems](https://github.com/arudkumaran19/pos-ecommerce-systems) |
+| **Biochem Metabolic Atlas** | Solo-engineered zero-build Vanilla JS SPA (`121.8 KB` JS) featuring an SM-2 spaced-repetition scheduler, compartment explorer, clinical cases, and offline `file://` persistence. | [arudkumaran19/biochem-metabolic-atlas](https://github.com/arudkumaran19/biochem-metabolic-atlas) |
+| **REVALORIS Starter Scaffold** | Contract-first MVP engineering scaffold aligning an AI B2B circular-materials marketplace around canonical JSON Schemas, FastAPI + Vite + Supabase boundaries, and AI safety specs. | `Private Repository` |
+| **IT3012 Pacman Search Algorithms** | Python AI graph search implementations (DFS and BFS solutions). | [IT24103156/IT3012-Pacman-Search-Algorithms](https://github.com/IT24103156/IT3012-Pacman-Search-Algorithms) |
 
 ---
 
@@ -283,10 +288,10 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Backend &amp; Real-Time</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet&theme=dark" alt="FastAPI, Spring Boot, .NET 8" height="30" />
+          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="30" />
         </a>
         <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D97706?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2.0" height="30" />
-        <img src="https://img.shields.io/badge/SignalR-0284C7?style=for-the-badge&logo=dotnet&logoColor=white" alt="SignalR" height="30" />
+        <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-0284C7?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO and SignalR" height="30" />
       </td>
     </tr>
     <tr>
@@ -302,7 +307,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Databases &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" height="30" />
+          <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB" height="30" />
         </a>
         <img src="https://img.shields.io/badge/MS_SQL_Server-B45309?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" height="30" />
         <img src="https://img.shields.io/badge/Argon2id_%2F_bcrypt_%2F_SHA--256-047857?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Argon2id, bcrypt, and SHA-256" height="30" />
@@ -396,7 +401,7 @@ Working across intelligent computing and physical production systems gives me a 
 <div align="center">
 
 <p>
-  Open to AI engineering, multi-agent systems, full-stack software roles, and technology collaborations.
+  Open to AI engineering, multi-agent systems, full-stack software roles, and technology innovation.
 </p>
 
 <p>
@@ -413,7 +418,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 <br />
 
-<img src="./assets/footer-banner.svg" width="100%" alt="Great systems turn complex intelligence into quiet reliability — Arudkumaran Vengadeswaran" />
+<img src="./assets/footer-banner.svg" width="100%" alt="Great systems turn complex intelligence into quiet reliability | Arudkumaran Vengadeswaran" />
 
 <br /><br />
 
