@@ -1,37 +1,33 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran — AI &amp; Agentic Systems, Full-Stack Engineer, Backend Architecture" />
+<!-- HERO / INTRODUCTION -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran — AI Engineer | Software Developer | Intelligent Systems &amp; Technology Innovation" />
 
 <br /><br />
 
-<!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://github.com/arudkumaran19">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=580&height=40&lines=AI+%26+Full-Stack+Software+Engineer;Multi-Agent+Systems+(LangGraph+%26+FastAPI);Concurrency-Safe+Backend+Architect;.NET+8+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+React;Building+Reliable+Intelligent+Systems" alt="Animated roles: AI &amp; Full-Stack Software Engineer, Multi-Agent Systems, Concurrency-Safe Backend Architect" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&height=40&lines=AI+Engineer+%26+Agentic+Systems+Builder;Full-Stack+Software+Developer;Intelligent+Systems+%26+Backend+Architecture;Turning+Ideas+Into+Reliable+Products" alt="Animated roles: AI Engineer &amp; Agentic Systems Builder, Full-Stack Software Developer, Intelligent Systems &amp; Backend Architecture" />
 </a>
 
 <p>
-  <strong>Information Technology (Artificial Intelligence) Undergraduate</strong>
+  <strong>AI Engineer · Software Developer · Intelligent Systems &amp; Technology Innovation</strong>
   <br />
-  <sub>Engineering multi-agent AI workflows, concurrency-safe backends, and full-stack platforms.</sub>
+  <sub>BSc (Hons) IT (Artificial Intelligence) · SLIIT Malabe &nbsp;|&nbsp; BSc Food Production &amp; Technology Management · Wayamba University</sub>
 </p>
 
-<!-- INTERACTIVE NAVIGATION & CONTACT LINKS -->
+<!-- VERIFIED CONTACT & NAVIGATION -->
 <p>
   <a href="#featured-projects">
     <img src="https://img.shields.io/badge/Explore_Projects-0F172A?style=for-the-badge&logo=rocket&logoColor=22D3EE" alt="Explore Featured Projects" height="28" />
   </a>
-  <a href="https://github.com/arudkumaran19?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-arudkumaran19-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Profile" height="28" />
+  <a href="https://github.com/arudkumaran19">
+    <img src="https://img.shields.io/badge/GitHub-arudkumaran19-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub: arudkumaran19" height="28" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Profile" height="28" />
+  <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
+    <img src="https://img.shields.io/badge/LinkedIn-Arudkumaran_V.-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn: Arudkumaran Vengadeswaran" height="28" />
   </a>
-  <a href="https://YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Personal Portfolio" height="28" />
-  </a>
-  <a href="mailto:arudkumaran19@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email Arudkumaran" height="28" />
+  <a href="mailto:arudkumaranv@gmail.com">
+    <img src="https://img.shields.io/badge/Email-arudkumaranv%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email: arudkumaranv@gmail.com" height="28" />
   </a>
 </p>
 
@@ -39,179 +35,169 @@
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
+## About Me
+
+I am **Arudkumaran Vengadeswaran**, an undergraduate pursuing a **BSc (Hons) in Information Technology specializing in Artificial Intelligence** (SLIIT Malabe) alongside a **BSc in Food Production and Technology Management** (Wayamba University).
+
+Studying both intelligent computing systems and physical production management gives me a distinct engineering lens: I treat software and AI not as isolated models or UI screens, but as end-to-end operational systems where correctness, traceability, and real-world usability determine impact.
+
+Across solo builds and collaborative teams, I take ownership from system architecture through deployment—building **multi-agent AI workflows**, **concurrency-safe transactional APIs**, and **production web platforms** that solve concrete problems in healthcare logistics, commerce, civic coordination, and mobility.
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+## What I Do
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="28%">Pillar</th>
+      <th align="left">Engineering Focus &amp; Delivery</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>AI Engineering</strong></td>
+      <td>Designing multi-agent orchestration (<code>LangGraph</code>), structured LLM outputs, Retrieval-Augmented Generation (RAG), deterministic fallbacks, and input/output safety guardrails.</td>
+    </tr>
+    <tr>
+      <td><strong>Software Development</strong></td>
+      <td>Shipping end-to-end full-stack applications across <code>React</code>, <code>TypeScript</code>, <code>FastAPI</code>, <code>Spring Boot</code>, <code>.NET 8</code>, <code>Node.js</code>, and <code>Flutter</code> with automated CI/CD.</td>
+    </tr>
+    <tr>
+      <td><strong>Intelligent Systems</strong></td>
+      <td>Bridging probabilistic AI reasoning with deterministic business rules, Pareto trade-off optimization, and human-in-the-loop governance gates.</td>
+    </tr>
+    <tr>
+      <td><strong>Research &amp; Innovation</strong></td>
+      <td>Translating domain problems—supply-chain cold-chain corridors, regional blood matching, spaced-repetition learning—into testable, reproducible software prototypes.</td>
+    </tr>
+    <tr>
+      <td><strong>Technology &amp; Product Development</strong></td>
+      <td>Owning product architecture from schema contracts and concurrency boundaries to responsive user experiences and cloud deployment.</td>
+    </tr>
+  </tbody>
+</table>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
 ## Featured Projects
 
-> Click **Live Demo** to explore deployed applications directly, or expand any **Architecture &amp; Engineering Deep-Dive** drawer below for technical specifics.
+> Every project below is documented directly from implemented source code. Expand any **Architecture &amp; Engineering Deep-Dive** drawer for technical internals.
 
 <br />
 
-<!-- PROJECT 1: ASERONA (PRIVATE ARCHITECTURAL CASE STUDY) -->
-<p>
-  <img src="./assets/icon-aserona.svg" width="44" height="44" align="left" alt="Aserona Healthcare Platform emblem" />
-  <strong>Aserona — Healthcare Supply Coordination &amp; Multi-Agent AI Platform</strong> · <sub><code>Solo Engineered</code> · <code>Private Repository</code> · <code>Architectural Case Study</code></sub><br />
-  <sub>Distributed healthcare supply chain and multi-agent cognitive operations platform designed to prevent regional medicine stockouts and automate cold-chain logistics.</sub>
-</p>
-
-<br clear="left" />
-
-<p>
-  <img src="https://img.shields.io/badge/Visibility-Private_Architecture_Case_Study-1E293B?style=flat-square&logo=lock&logoColor=38BDF8" alt="Private Repository — Architectural Case Study" />
-  <img src="https://img.shields.io/badge/Scope-Multi--Agent_AI_%2B_Enterprise_Logistics-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE" alt="Scope: Multi-Agent AI and Enterprise Logistics" />
-</p>
-
-<table>
-  <tbody>
-    <tr>
-      <td width="24%"><strong>Problem Solved</strong></td>
-      <td>Eliminates fragmented hospital supply visibility, unforecasted critical drug deficits, cold-chain thermal excursion risks, and slow manual regulatory approvals across regional networks.</td>
-    </tr>
-    <tr>
-      <td><strong>Core Architecture</strong></td>
-      <td>Decoupled multi-tier monorepo pairing an authoritative <strong>.NET 8 Web API</strong> + <strong>PostgreSQL 17</strong> core with a stateless <strong>FastAPI + LangGraph</strong> specialist agent orchestrator, <strong>React 19</strong> web portal, and <strong>Flutter</strong> field client.</td>
-    </tr>
-    <tr>
-      <td><strong>Tech Stack</strong></td>
-      <td><code>C# (.NET 8)</code> · <code>Python 3.12</code> · <code>FastAPI</code> · <code>LangGraph</code> · <code>RAG</code> · <code>PostgreSQL 17</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Flutter</code> · <code>SignalR</code> · <code>Docker</code></td>
-    </tr>
-  </tbody>
-</table>
-
-<details>
-<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Agentic Orchestration, RAG &amp; Compliance Boundaries</summary>
-<br />
-<ul>
-  <li><strong>Specialist Agent Swarm &amp; Arbitration:</strong> LangGraph coordinator orchestrating domain sub-agents (demand foresight, FEFO inventory, cold-chain kinetics, recall containment, formulary, and supplier risk) with multi-objective Pareto trade-off evaluation and circuit-breaker resilience.</li>
-  <li><strong>Grounded Knowledge &amp; Safety Guardrails:</strong> Formulary and Good Distribution Practice (GDP) RAG engine paired with structured Pydantic outputs, prompt hash verification, and strict non-clinical input/output/loop safety guards.</li>
-  <li><strong>Governance &amp; Interoperability:</strong> Enforces human-in-the-loop sign-off before state mutations, 21 CFR Part 11 dual-signature auditability, GS1 EPCIS 2.0 / FHIR integration, and resilient GIS routing (OpenRouteService with spherical Haversine fallback).</li>
-</ul>
-</details>
-
-<br />
-
-<!-- PROJECT 2: UNIFIED MULTI-OUTLET POS & INVENTORY PLATFORM -->
-<p>
-  <img src="./assets/icon-artisan-pos.svg" width="44" height="44" align="left" alt="Unified Multi-Outlet POS &amp; Inventory Platform emblem" />
-  <strong>Unified Multi-Outlet POS &amp; Inventory Platform</strong> · <sub><code>Solo Engineered</code> · <code>102 Commits</code> · <code>Live</code></sub><br />
-  <sub>A commercial-grade multi-outlet Point-of-Sale and inventory system engineered for zero overselling, blind till reconciliation, and tamper-evident auditing.</sub>
-</p>
-
-<br clear="left" />
-
-<p>
-  <a href="https://artisan-cafe-pos.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-artisan--cafe--pos-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Open Live Demo: Artisan Café POS" />
-  </a>
-  <a href="https://github.com/arudkumaran19/inventory-management-system">
-    <img src="https://img.shields.io/badge/Source-inventory--management--system-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="View Repository: inventory-management-system" />
-  </a>
-</p>
-
-<table>
-  <tbody>
-    <tr>
-      <td width="24%"><strong>Problem Solved</strong></td>
-      <td>Eliminates race-condition overselling during concurrent register rushes, orphaned stock holds from abandoned checkouts, till cash variances, and cross-branch data leakage.</td>
-    </tr>
-    <tr>
-      <td><strong>Core Capabilities</strong></td>
-      <td>Pessimistic row-level checkout locking, automated 5-minute TTL hold expiration, organization-vs-outlet RBAC, bcrypt-hashed staff PINs, 58mm/80mm thermal receipt printing, and formula-safe CSV exports.</td>
-    </tr>
-    <tr>
-      <td><strong>Tech Stack</strong></td>
-      <td><code>Python 3.12</code> · <code>FastAPI</code> · <code>PostgreSQL 16</code> · <code>SQLAlchemy 2.0</code> · <code>Alembic</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind CSS v4</code> · <code>Docker</code></td>
-    </tr>
-  </tbody>
-</table>
-
-<details>
-<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Concurrency Locking, Audit Chaining &amp; CI/CD</summary>
-<br />
-<ul>
-  <li><strong>Concurrency Control:</strong> Checkout acquires row-level <code>SELECT ... FOR UPDATE</code> locks on carts and inventory rows (<code>app/services/checkout.py</code>), paired with an asynchronous 5-second sweeper using <code>FOR UPDATE SKIP LOCKED</code> to release expired 5-minute reservations.</li>
-  <li><strong>Cryptographic Audit Ledger:</strong> Sensitive mutations write to an append-only SHA-256 forward-chained <code>audit_logs</code> table serialized via PostgreSQL advisory locks (<code>pg_advisory_xact_lock</code>) with automatic scrubbing of secret/PIN keys.</li>
-  <li><strong>Scope Isolation &amp; Security:</strong> Enforces organization-wide HQ scope vs outlet-scoped queries (<code>X-Selected-Outlet-Id</code>), 256-bit hashed HttpOnly session cookies, sliding-window rate limits, and automated GitHub Actions CI/CD workflows.</li>
-</ul>
-</details>
-
-<br />
-
-<!-- PROJECT 2: MEDISTOCK -->
-<p>
-  <img src="./assets/icon-medistock.svg" width="44" height="44" align="left" alt="MediStock platform emblem" />
-  <strong>MediStock — AI-Powered Pharmaceutical Supply Chain Platform</strong> · <sub><code>4-Person Team</code> · <code>46 User Commits</code> · <code>Live</code></sub><br />
-  <sub>Multi-tier hospital inventory, demand forecasting, inter-facility redistribution, and agentic AI coordination across web, mobile, and API tiers.</sub>
-</p>
-
-<br clear="left" />
-
+<!-- 1. MEDISTOCK / ASERONA (MERGED SINGLE ENTRY) -->
+<h3>1. MediStock / Aserona — AI-Powered Healthcare Supply Coordination Platform</h3>
 <p>
   <a href="https://medistock-ten.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-medistock-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Open Live Demo: MediStock" />
+    <img src="https://img.shields.io/badge/Live_Demo-medistock--ten.vercel.app-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo: MediStock" />
   </a>
   <a href="https://github.com/arudkumaran19/medistock">
-    <img src="https://img.shields.io/badge/Source-medistock-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="View Repository: medistock" />
+    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Fmedistock-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="Repository: arudkumaran19/medistock" />
   </a>
+  <img src="https://img.shields.io/badge/Role-Team_Lead_Components_%2B_Solo_Evolution-1E293B?style=flat-square" alt="Role: Team Components and Solo Evolution" />
 </p>
+
+<img src="./assets/arch-medistock-aserona.svg" width="100%" alt="MediStock and Aserona Verified Multi-Tier System Architecture Diagram" />
 
 <table>
   <tbody>
     <tr>
-      <td width="24%"><strong>Problem Solved</strong></td>
-      <td>Addresses unpredicted medicine stockouts, surplus/deficit imbalances across regional hospitals, and manual handoffs across storekeepers, managers, and field couriers.</td>
+      <td width="23%"><strong>Problem Statement</strong></td>
+      <td>Regional hospital networks face unpredicted medicine stockouts, surplus/deficit imbalances across depots and rural clinics, cold-chain thermal risks, and slow manual transfer approvals.</td>
     </tr>
     <tr>
-      <td><strong>My Ownership &amp; Role</strong></td>
-      <td>Collaborative 4-member project. <strong>Owned the Procurement &amp; Validation component</strong> (suppliers, purchase orders, replenishment queues, dynamic stock thresholds, approval workflows) and contributed core fixes to the <strong>LangGraph Coordinator, 3-key Gemini failover, and RBAC</strong>.</td>
+      <td><strong>Solution &amp; Ownership</strong></td>
+      <td>A multi-tier supply coordination platform combining an authoritative <strong>ASP.NET Core 8 + PostgreSQL 17</strong> core with a <strong>FastAPI + LangGraph</strong> agent service, <strong>React</strong> portal, and <strong>Flutter</strong> mobile client. In the 4-person <strong>MediStock</strong> release (<code>46</code> commits), I owned the <strong>Procurement &amp; Validation</strong> module and stabilized the <strong>LangGraph Coordinator, 3-key Gemini failover, and RBAC</strong>; in its solo private evolution (<strong>Aserona</strong>), I extended it with Formulary/GDP RAG, Pareto optimization, cold-chain kinetics, and 21 CFR Part 11 dual-signature workflows.</td>
     </tr>
     <tr>
       <td><strong>Tech Stack</strong></td>
-      <td><code>C# (.NET 8)</code> · <code>PostgreSQL 17</code> · <code>Python 3.11</code> · <code>FastAPI</code> · <code>LangGraph</code> · <code>Google Gemini</code> · <code>React 18</code> · <code>TypeScript</code> · <code>Flutter 3.29</code> · <code>SignalR</code></td>
+      <td><code>C# (.NET 8)</code> · <code>Python (FastAPI, LangGraph)</code> · <code>RAG</code> · <code>PostgreSQL 17</code> · <code>React</code> · <code>TypeScript</code> · <code>Flutter</code> · <code>SignalR</code> · <code>OpenRouteService</code></td>
     </tr>
   </tbody>
 </table>
 
 <details>
-<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Agentic AI Gateway, Failover &amp; Real-Time Dispatch</summary>
+<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Multi-Agent Swarm, Deterministic Governance &amp; GIS Fallback</summary>
 <br />
 <ul>
-  <li><strong>Authoritative Core + Stateless Agent Service:</strong> ASP.NET Core 8 serves as the single authoritative backend for RBAC and PostgreSQL mutations, communicating internally with a stateless FastAPI + LangGraph microservice via <code>AgentGateway</code>.</li>
-  <li><strong>Multi-Agent Coordination &amp; Resilience:</strong> <code>CoordinatorAgent</code> routes shortage resolution across demand, inventory, redistribution, and procurement validation graphs, backed by multi-key Gemini failover and deterministic fallback logic.</li>
-  <li><strong>Closed-Loop Operations:</strong> Combines OpenRouteService GIS routing (with Haversine fallback), SignalR <code>TransferHub</code> real-time field officer dispatch, and Flutter DataMatrix barcode scanning.</li>
+  <li><strong>Strict Authoritative Boundary:</strong> Clients interact solely with ASP.NET Core 8; the Python LangGraph service is stateless and invoked internally via <code>AgentGateway</code>, preventing AI outputs from mutating stock without backend policy validation and human approval.</li>
+  <li><strong>Resilient AI &amp; Routing:</strong> Multi-key Gemini failover with deterministic fallback ensures shortage resolution degrades gracefully; transit routing pairs OpenRouteService road distances with spherical Haversine fallback.</li>
+  <li><strong>Real-Time Logistics &amp; Compliance:</strong> SignalR <code>TransferHub</code> pushes live field-officer task assignments, paired with Flutter DataMatrix batch scanning and immutable audit logging.</li>
 </ul>
 </details>
 
 <br />
 
-<!-- PROJECT 3: TECHLOOM COMMERCE SUITE -->
+<!-- 2. UNIFIED MULTI-OUTLET POS & INVENTORY PLATFORM -->
+<h3>2. Unified Multi-Outlet POS &amp; Inventory Platform</h3>
 <p>
-  <img src="./assets/icon-techloom.svg" width="44" height="44" align="left" alt="TechLoom Commerce Suite emblem" />
-  <strong>TechLoom Commerce Suite — POS &amp; E-Commerce Systems</strong> · <sub><code>Solo Engineered</code> · <code>25 Commits</code> · <code>Live Demos</code></sub><br />
-  <sub>Two independently architected commerce platforms contrasting cashier-lane POS constraints with public internet e-commerce security and idempotency.</sub>
+  <a href="https://artisan-cafe-pos.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Demo-artisan--cafe--pos.vercel.app-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo: Artisan Café POS" />
+  </a>
+  <a href="https://github.com/arudkumaran19/inventory-management-system">
+    <img src="https://img.shields.io/badge/Repository-inventory--management--system-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="Repository: inventory-management-system" />
+  </a>
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered_(102_Commits)-1E293B?style=flat-square" alt="Solo Engineered: 102 Commits" />
 </p>
 
-<br clear="left" />
-
-<p>
-  <a href="https://pos-ecommerce-systems.vercel.app/">
-    <img src="https://img.shields.io/badge/Demo_01-POS_System-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Open Live Demo: Task 01 POS System" />
-  </a>
-  <a href="https://pos-ecommerce-systems-zb3q.vercel.app/">
-    <img src="https://img.shields.io/badge/Demo_02-Storefront-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Open Live Demo: Task 02 E-Commerce Storefront" />
-  </a>
-  <a href="https://github.com/arudkumaran19/pos-ecommerce-systems">
-    <img src="https://img.shields.io/badge/Source-pos--ecommerce--systems-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="View Repository: pos-ecommerce-systems" />
-  </a>
-</p>
+<img src="./assets/arch-pos-inventory.svg" width="100%" alt="Unified Multi-Outlet POS Concurrency and SHA-256 Audit Architecture Diagram" />
 
 <table>
   <tbody>
     <tr>
-      <td width="24%"><strong>Problem Solved</strong></td>
-      <td>Demonstrates strict architectural isolation between high-speed terminal POS checkouts and internet-facing retail storefronts requiring stronger cryptography, idempotency, and auditability.</td>
+      <td width="23%"><strong>Problem Statement</strong></td>
+      <td>High-volume multi-branch retail and hospitality registers suffer from concurrent overselling on last units, orphaned stock holds from abandoned carts, till cash variances, and cross-outlet data leakage.</td>
     </tr>
     <tr>
-      <td><strong>Core Capabilities</strong></td>
-      <td>Dual independent backends &amp; schemas: Task 01 (low-latency POS with row locks &amp; 5s expiry) and Task 02 (public storefront + admin shell with Argon2id, CSRF tokens, payment idempotency, refunds, and Resend email resets).</td>
+      <td><strong>Solution Overview</strong></td>
+      <td>Built a commercial-grade POS and inventory platform enforcing pessimistic database locking, automated hold expiration, strict organization-vs-outlet RBAC, blind till closeouts, and 58mm/80mm thermal receipt printing.</td>
+    </tr>
+    <tr>
+      <td><strong>Tech Stack</strong></td>
+      <td><code>Python 3.12</code> · <code>FastAPI</code> · <code>PostgreSQL 16</code> · <code>SQLAlchemy 2.0</code> · <code>Alembic (16 migrations)</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind v4</code> · <code>Docker</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Pessimistic Locking, Audit Chain &amp; CI/CD</summary>
+<br />
+<ul>
+  <li><strong>Zero Overselling &amp; Hold Recovery:</strong> <code>CheckoutService</code> acquires row-level <code>SELECT ... FOR UPDATE</code> locks on carts and stock, while an asyncio sweeper expires abandoned 5-minute reservations every 5 seconds using <code>FOR UPDATE SKIP LOCKED</code>.</li>
+  <li><strong>Tamper-Evident Audit Chain:</strong> Mutations append to a SHA-256 forward-chained <code>audit_logs</code> ledger serialized with <code>pg_advisory_xact_lock</code>, automatically scrubbing sensitive keys (PINs, passwords, tokens).</li>
+  <li><strong>Security &amp; UX:</strong> Enforces bcrypt-hashed 4-digit staff PINs, 256-bit hashed HttpOnly session cookies, formula-injection-safe CSV exports, hardware/camera barcode scanning, and GitHub Actions CI/CD.</li>
+</ul>
+</details>
+
+<br />
+
+<!-- 3. TECHLOOM COMMERCE SUITE -->
+<h3>3. TechLoom Commerce Suite — Isolated POS &amp; E-Commerce Systems</h3>
+<p>
+  <a href="https://pos-ecommerce-systems.vercel.app/">
+    <img src="https://img.shields.io/badge/Demo_01-POS_System-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo: Task 01 POS System" />
+  </a>
+  <a href="https://pos-ecommerce-systems-zb3q.vercel.app/">
+    <img src="https://img.shields.io/badge/Demo_02-E--Commerce_Storefront-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo: Task 02 Storefront" />
+  </a>
+  <a href="https://github.com/arudkumaran19/pos-ecommerce-systems">
+    <img src="https://img.shields.io/badge/Repository-pos--ecommerce--systems-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="Repository: pos-ecommerce-systems" />
+  </a>
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered_(25_Commits)-1E293B?style=flat-square" alt="Solo Engineered: 25 Commits" />
+</p>
+
+<img src="./assets/arch-techloom.svg" width="100%" alt="TechLoom Dual Isolated POS and E-Commerce Architecture Diagram" />
+
+<table>
+  <tbody>
+    <tr>
+      <td width="23%"><strong>Problem Statement</strong></td>
+      <td>In-store POS terminals and public internet storefronts have conflicting latency, identity, and threat-model requirements that break when forced into a single shared schema.</td>
+    </tr>
+    <tr>
+      <td><strong>Solution Overview</strong></td>
+      <td>Engineered two completely decoupled commerce applications with zero shared tables or runtime coupling—contrasting integer-PK terminal speed (Task 01) against internet-hardened public e-commerce and back-office administration (Task 02).</td>
     </tr>
     <tr>
       <td><strong>Tech Stack</strong></td>
@@ -221,79 +207,150 @@
 </table>
 
 <details>
-<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Isolated Schemas, Idempotency &amp; Security Matrix</summary>
+<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Idempotency, Cryptography &amp; Testing</summary>
 <br />
 <ul>
-  <li><strong>Zero Shared Runtime Coupling:</strong> Task 01 and Task 02 share zero database tables, models, or virtual environments, showcasing intentional trade-offs between integer PKs/bcrypt (Task 01) and UUIDv4 PKs/Argon2id + CSRF synchronizer tokens (Task 02).</li>
-  <li><strong>Payment &amp; Stock Integrity:</strong> Task 02 enforces distributed payment idempotency keys, structured JSONB audit logs, partial/full refund workflows, and a 15-second <code>FOR UPDATE SKIP LOCKED</code> reservation sweeper backed by unit and integration <code>pytest</code> suites.</li>
+  <li><strong>Internet-Scale Security (Task 02):</strong> Implements UUIDv4 primary keys, Argon2id password hashing, CSRF synchronizer tokens, structured JSONB audit logs, partial/full refunds, and transactional password resets via Resend.</li>
+  <li><strong>Distributed Idempotency &amp; Verification:</strong> Payment endpoints enforce idempotency keys against duplicate retries, backed by unit and integration <code>pytest</code> suites and automated Swagger/OpenAPI contracts.</li>
 </ul>
 </details>
 
 <br />
 
-<!-- PROJECT 4: BIOCHEM METABOLIC ATLAS -->
+<!-- 4. LIFEDROP -->
 <p>
-  <img src="./assets/icon-metabolic-atlas.svg" width="44" height="44" align="left" alt="Biochem Metabolic Atlas emblem" />
-  <strong>Biochem Metabolic Atlas — Interactive Learning SPA</strong> · <sub><code>Solo Engineered</code> · <code>Zero-Build Web App</code></sub><br />
-  <sub>An offline-capable, zero-dependency interactive biochemistry platform combining metabolic pathway exploration with spaced repetition and clinical cases.</sub>
+  <img src="./assets/icon-lifedrop.svg" width="44" height="44" align="left" alt="LifeDrop emblem" />
+  <strong>4. LifeDrop — Voluntary Blood Donor &amp; Urgent Request Platform</strong><br />
+  <sub><code>4-Person Collaborative Team</code> · <code>MERN + Socket.IO</code> · <a href="https://github.com/arudkumaran19/lifedrop">arudkumaran19/lifedrop</a></sub>
 </p>
 
 <br clear="left" />
 
+<table>
+  <tbody>
+    <tr>
+      <td width="23%"><strong>Problem Statement</strong></td>
+      <td>While national blood totals in Sri Lanka meet baseline targets, severe regional and seasonal gaps force families in districts like Jaffna and Kilinochchi to rely on unstructured social-media posts.</td>
+    </tr>
+    <tr>
+      <td><strong>Solution &amp; My Role</strong></td>
+      <td>Full-stack MERN + Socket.IO platform pairing filterable donor registries (blood group &times; 25 districts), urgency-ranked hospital requests (<code>Critical &gt; Urgent &gt; Normal</code>), real-time alerts, and 4-month eligibility checks. <strong>My contribution (Member A):</strong> Built the end-to-end <strong>Donor Registration</strong> vertical slice (<code>DonorRegistration.jsx</code>, Sri Lankan phone validation, <code>POST /api/donors</code>, and <code>Donor.js</code> schema).</td>
+    </tr>
+    <tr>
+      <td><strong>Tech Stack</strong></td>
+      <td><code>MongoDB</code> · <code>Express.js</code> · <code>React 18</code> · <code>Node.js</code> · <code>Socket.IO</code> · <code>JWT</code> · <code>Vite</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<br />
+
+<!-- 5. E-RAIL LANKA -->
 <p>
-  <a href="https://github.com/arudkumaran19/biochem-metabolic-atlas">
-    <img src="https://img.shields.io/badge/Source-biochem--metabolic--atlas-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="View Repository: biochem-metabolic-atlas" />
-  </a>
+  <img src="./assets/icon-erail-lanka.svg" width="44" height="44" align="left" alt="E-Rail Lanka emblem" />
+  <strong>5. E-Rail Lanka — Railway Payment, Strategy Pricing &amp; PDF Receipt Engine</strong><br />
+  <sub><code>Backend Payment &amp; User Module</code> · <code>Java 21 + Spring Boot 3.2.5</code> · <a href="https://github.com/arudkumaran19/erail-lanka">arudkumaran19/erail-lanka</a></sub>
 </p>
+
+<br clear="left" />
 
 <table>
   <tbody>
     <tr>
-      <td width="24%"><strong>Problem Solved</strong></td>
-      <td>Helps life-science learners master interconnected metabolic pathways (glycolysis, TCA, beta-oxidation, urea cycle) with active recall—even directly via <code>file://</code> with zero server setup.</td>
+      <td width="23%"><strong>Problem Statement</strong></td>
+      <td>Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment state transitions, and downloadable customer receipts.</td>
     </tr>
     <tr>
-      <td><strong>Core Capabilities</strong></td>
-      <td>SM-2 spaced repetition scheduler (<code>Again / Hard / Good / Easy</code> ease &amp; interval math), cellular compartment explorer, clinical case drills, mistake notebook, and schema-safe <code>localStorage</code> state merging.</td>
+      <td><strong>Solution &amp; Highlights</strong></td>
+      <td>Spring Boot 3.2.5 backend backed by Microsoft SQL Server and Spring Data JPA. Implements the <strong>Strategy Design Pattern</strong> (<code>PricingStrategy</code> across Standard, Discount, Holiday, and Premium strategies via <code>PricingContext</code>), OpenPDF receipt generation (<code>ReceiptPdfService</code>), sales/refund reporting DTOs, and role-based user management.</td>
     </tr>
     <tr>
       <td><strong>Tech Stack</strong></td>
-      <td><code>JavaScript (ES6)</code> · <code>HTML5</code> · <code>CSS3</code> · <code>SM-2 Spaced Repetition</code> · <code>LocalStorage</code></td>
+      <td><code>Java 21</code> · <code>Spring Boot 3.2.5</code> · <code>Spring Data JPA</code> · <code>Microsoft SQL Server</code> · <code>OpenPDF</code> · <code>HTML5 / CSS3 / JS</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<br />
+
+<!-- 6. PEDALPOWER -->
+<p>
+  <img src="./assets/icon-pedalpower.svg" width="44" height="44" align="left" alt="PedalPower emblem" />
+  <strong>6. PedalPower — Bike Rental &amp; Ride-Sharing Platform</strong><br />
+  <sub><code>Full-Stack MVC + Custom DSA</code> · <code>Java 17 + Spring Boot 3.4.5</code> · <a href="https://github.com/arudkumaran19/pedalpower">arudkumaran19/pedalpower</a></sub>
+</p>
+
+<br clear="left" />
+
+<table>
+  <tbody>
+    <tr>
+      <td width="23%"><strong>Problem Statement</strong></td>
+      <td>Coordinating bike fleet types, rider tiers, driver dispatches, and prioritized rental queues within a lightweight, self-contained booking application.</td>
+    </tr>
+    <tr>
+      <td><strong>Solution &amp; Highlights</strong></td>
+      <td>Spring Boot 3.4.5 + Thymeleaf application featuring polymorphic domain hierarchies (<code>Bike</code> → <code>ElectricBike</code> / <code>ManualBike</code>; <code>User</code> → <code>NormalUser</code> / <code>PremiumUser</code>) and from-scratch data structures (<code>CustomQueue&lt;T&gt;</code>, <code>CustomSorter</code>, <code>RequestSorter</code>) for request dispatch ordering.</td>
+    </tr>
+    <tr>
+      <td><strong>Tech Stack</strong></td>
+      <td><code>Java 17</code> · <code>Spring Boot 3.4.5</code> · <code>Spring Web MVC</code> · <code>Thymeleaf</code> · <code>Custom DSA</code> · <code>Maven</code></td>
     </tr>
   </tbody>
 </table>
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
-## About Me
-
-I am an undergraduate studying **Information Technology (Artificial Intelligence)** with an additional academic foundation in **Food Production and Technology Management**. That combination shapes how I build software: pairing AI and software engineering with structured systems thinking and operational rigor.
-
-Across my repositories, my focus has centered on **multi-agent orchestration (LangGraph)**, **transactional backend systems (FastAPI &amp; .NET 8)**, **PostgreSQL concurrency &amp; auditability**, and **clean TypeScript/React interfaces**.
-
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-## Technical Expertise
-
-> Technologies listed below are verified directly from my implemented repositories.
+## Other Projects
 
 <table>
   <thead>
     <tr>
-      <th align="left">Domain</th>
-      <th align="left">Verified Stack &amp; Tools</th>
+      <th align="left">Project</th>
+      <th align="left">Engineering Summary</th>
+      <th align="left">Repository / Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Biochem Metabolic Atlas</strong></td>
+      <td>Zero-build Vanilla JavaScript SPA (<code>121.8 KB</code> JS) featuring an SM-2 spaced-repetition scheduler, metabolic pathway explorer, clinical case drills, and offline <code>file://</code> persistence.</td>
+      <td><a href="https://github.com/arudkumaran19/biochem-metabolic-atlas">Public Repository</a></td>
+    </tr>
+    <tr>
+      <td><strong>REVALORIS Starter Scaffold</strong></td>
+      <td>Contract-first MVP engineering scaffold aligning a multi-founder AI B2B marketplace around canonical JSON Schemas, FastAPI + Vite + Supabase boundaries, and AI safety specifications before implementation.</td>
+      <td><code>Private Repository</code></td>
+    </tr>
+    <tr>
+      <td><strong>IT3012 Pacman Search Algorithms</strong></td>
+      <td>Collaborative Python AI coursework implementing foundational graph search algorithms (contributed DFS and BFS implementations via PR #4).</td>
+      <td><a href="https://github.com/IT24103156/IT3012-Pacman-Search-Algorithms">Collaborative Repo</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+## Technical Skills
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Category</th>
+      <th align="left">Technologies Verified in Repositories</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Languages</strong></td>
       <td>
-        <img src="https://skillicons.dev/icons?i=py,ts,cs,js,dart&theme=dark" alt="Python, TypeScript, C#, JavaScript, Dart" height="30" />
+        <img src="https://skillicons.dev/icons?i=py,java,ts,cs,js,dart&theme=dark" alt="Python, Java, TypeScript, C#, JavaScript, Dart" height="30" />
         <img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="SQL" height="30" />
       </td>
     </tr>
     <tr>
-      <td><strong>AI &amp; Agentic Systems</strong></td>
+      <td><strong>AI &amp; Intelligent Systems</strong></td>
       <td>
         <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=38BDF8" alt="LangGraph" height="30" />
         <img src="https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=22D3EE" alt="LangChain" height="30" />
@@ -303,25 +360,26 @@ Across my repositories, my focus has centered on **multi-agent orchestration (La
       </td>
     </tr>
     <tr>
-      <td><strong>Backend &amp; Real-Time</strong></td>
+      <td><strong>Backend &amp; APIs</strong></td>
       <td>
-        <img src="https://skillicons.dev/icons?i=fastapi,dotnet&theme=dark" alt="FastAPI, .NET 8" height="30" />
+        <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="30" />
         <img src="https://img.shields.io/badge/SQLAlchemy_2.0-0F172A?style=for-the-badge&logo=sqlalchemy&logoColor=38BDF8" alt="SQLAlchemy 2.0" height="30" />
-        <img src="https://img.shields.io/badge/SignalR-0F172A?style=for-the-badge&logo=dotnet&logoColor=38BDF8" alt="SignalR" height="30" />
+        <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-0F172A?style=for-the-badge&logo=socketdotio&logoColor=22D3EE" alt="Socket.IO and SignalR" height="30" />
       </td>
     </tr>
     <tr>
       <td><strong>Frontend &amp; Mobile</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="30" />
+        <img src="https://img.shields.io/badge/Thymeleaf-0F172A?style=for-the-badge&logo=thymeleaf&logoColor=38BDF8" alt="Thymeleaf" height="30" />
       </td>
     </tr>
     <tr>
-      <td><strong>Data &amp; Security</strong></td>
+      <td><strong>Databases &amp; Security</strong></td>
       <td>
-        <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" height="30" />
-        <img src="https://img.shields.io/badge/Argon2id_%2F_bcrypt-0F172A?style=for-the-badge&logo=letsencrypt&logoColor=38BDF8" alt="Argon2id and bcrypt" height="30" />
-        <img src="https://img.shields.io/badge/SHA--256_Audit_Chain-0F172A?style=for-the-badge&logo=shield&logoColor=22D3EE" alt="SHA-256 Audit Chain" height="30" />
+        <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB" height="30" />
+        <img src="https://img.shields.io/badge/MS_SQL_Server-0F172A?style=for-the-badge&logo=microsoftsqlserver&logoColor=38BDF8" alt="Microsoft SQL Server" height="30" />
+        <img src="https://img.shields.io/badge/Argon2id_%2F_bcrypt_%2F_SHA--256-0F172A?style=for-the-badge&logo=letsencrypt&logoColor=22D3EE" alt="Argon2id, bcrypt, and SHA-256" height="30" />
       </td>
     </tr>
     <tr>
@@ -336,42 +394,10 @@ Across my repositories, my focus has centered on **multi-agent orchestration (La
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
-## Currently Exploring
-
-<table>
-  <thead>
-    <tr>
-      <th align="left">Focus Area</th>
-      <th align="left">Engineering Direction</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Agentic AI &amp; Orchestration</strong></td>
-      <td>Multi-agent routing policies, tool-use guardrails, deterministic fallbacks, and human-in-the-loop approvals.</td>
-    </tr>
-    <tr>
-      <td><strong>LLM Applications &amp; RAG</strong></td>
-      <td>Structured outputs, hybrid retrieval-augmented generation, context grounding, and evaluation pipelines.</td>
-    </tr>
-    <tr>
-      <td><strong>AI System Architecture</strong></td>
-      <td>Decoupling stateful transactional backends from stateless AI reasoning services with strict API contracts.</td>
-    </tr>
-    <tr>
-      <td><strong>MLOps &amp; Production AI</strong></td>
-      <td>Containerized inference, observability, CI/CD test gates, and reliable model/provider failover strategies.</td>
-    </tr>
-  </tbody>
-</table>
-
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
 ## GitHub Analytics
 
 <div align="center">
 
-<!-- STATS & TOP LANGUAGES -->
 <p>
   <a href="https://github.com/arudkumaran19">
     <img width="49%" src="https://github-readme-stats.vercel.app/api?username=arudkumaran19&show_icons=true&bg_color=0B1120&title_color=38BDF8&text_color=E2E8F0&icon_color=3B82F6&border_color=1E293B" alt="GitHub statistics card for arudkumaran19" />
@@ -381,28 +407,24 @@ Across my repositories, my focus has centered on **multi-agent orchestration (La
   </a>
 </p>
 
-<!-- STREAK STATS -->
 <p>
   <a href="https://github.com/arudkumaran19">
     <img width="68%" src="https://streak-stats.demolab.com?user=arudkumaran19&background=0B1120&border=1E293B&stroke=1E293B&ring=38BDF8&fire=3B82F6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="GitHub contribution streak statistics for arudkumaran19" />
   </a>
 </p>
 
-<!-- ACTIVITY GRAPH -->
 <p>
   <a href="https://github.com/arudkumaran19">
     <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arudkumaran19&bg_color=0B1120&color=38BDF8&line=3B82F6&point=22D3EE&area=true&area_color=1E3A8A&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph for arudkumaran19" />
   </a>
 </p>
 
-<!-- PROFILE TROPHIES -->
 <p>
   <a href="https://github.com/arudkumaran19">
     <img width="100%" src="https://github-profile-trophy-eight.vercel.app/?username=arudkumaran19&theme=tokyonight&no-bg=true&row=1&column=6" alt="GitHub profile trophies for arudkumaran19" />
   </a>
 </p>
 
-<!-- CONTRIBUTION SNAKE ANIMATION (GENERATED BY .github/workflows/snake.yml) -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arudkumaran19/arudkumaran19/output/github-contribution-grid-snake-dark.svg" />
@@ -413,14 +435,36 @@ Across my repositories, my focus has centered on **multi-agent orchestration (La
 
 </div>
 
-<details>
-<summary><sub>Analytics Notes &amp; Fallback Configuration</sub></summary>
-<br />
-<ul>
-  <li><strong>Contribution Snake:</strong> Automatically regenerated daily onto the <code>output</code> branch via <code>.github/workflows/snake.yml</code>.</li>
-  <li><strong>Fallback Hosts:</strong> If a public Vercel/Worker analytics instance hits rate limits, swap endpoints using the verified alternatives in <a href="./docs/SETUP_AND_VALIDATION.md">docs/SETUP_AND_VALIDATION.md</a>.</li>
-</ul>
-</details>
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+## Currently Exploring
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Research &amp; Engineering Track</th>
+      <th align="left">Focus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Agentic AI &amp; Multi-Agent Coordination</strong></td>
+      <td>Deterministic routing policies, tool-use guardrails, circuit breakers, and human-in-the-loop governance.</td>
+    </tr>
+    <tr>
+      <td><strong>LLMs &amp; Retrieval-Augmented Generation (RAG)</strong></td>
+      <td>Structured schema outputs, hybrid vector/lexical grounding, and domain-faithful evaluation pipelines.</td>
+    </tr>
+    <tr>
+      <td><strong>MLOps &amp; Production-Ready AI</strong></td>
+      <td>Containerized inference, provider failover, observability, and CI/CD test gates for AI services.</td>
+    </tr>
+    <tr>
+      <td><strong>Intelligent Automation &amp; Architecture</strong></td>
+      <td>Decoupling transactional systems of record from autonomous reasoning workflows.</td>
+    </tr>
+  </tbody>
+</table>
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
@@ -429,21 +473,18 @@ Across my repositories, my focus has centered on **multi-agent orchestration (La
 <div align="center">
 
 <p>
-  Open to AI engineering, multi-agent systems, and full-stack software development collaborations.
+  Open to AI engineering, full-stack software development, and product-building collaborations.
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Connect on LinkedIn" height="30" />
+  <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
+    <img src="https://img.shields.io/badge/LinkedIn-arudkumaran--vengadeswaran-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Connect on LinkedIn" height="30" />
   </a>
   <a href="https://github.com/arudkumaran19">
     <img src="https://img.shields.io/badge/GitHub-arudkumaran19-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Follow arudkumaran19 on GitHub" height="30" />
   </a>
-  <a href="https://YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Visit Portfolio" height="30" />
-  </a>
-  <a href="mailto:arudkumaran19@gmail.com">
-    <img src="https://img.shields.io/badge/Email-arudkumaran19%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email arudkumaran19@gmail.com" height="30" />
+  <a href="mailto:arudkumaranv@gmail.com">
+    <img src="https://img.shields.io/badge/Email-arudkumaranv%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email arudkumaranv@gmail.com" height="30" />
   </a>
 </p>
 

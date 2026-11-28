@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Arudkumaran Vengadeswaran - AI and Full-Stack Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="100%" role="img" aria-label="Arudkumaran Vengadeswaran - AI Engineer, Software Developer, Intelligent Systems and Technology Innovation">
   <defs>
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120" />
-      <stop offset="60%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#0B1324" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0A1322" />
     </linearGradient>
 
-    <radialGradient id="ambient-blue" cx="82%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22" />
-      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.06" />
+    <radialGradient id="ambient-blue" cx="84%" cy="24%" r="50%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.07" />
       <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
     </radialGradient>
 
@@ -28,75 +28,75 @@
     </pattern>
 
     <clipPath id="card-clip">
-      <rect x="1" y="1" width="898" height="218" rx="14" />
+      <rect x="1" y="1" width="898" height="228" rx="14" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#card-clip)">
-    <rect width="900" height="220" fill="url(#bg-grad)" />
-    <rect width="900" height="220" fill="url(#tech-grid)" />
-    <rect width="900" height="220" fill="url(#ambient-blue)" />
+    <rect width="900" height="230" fill="url(#bg-grad)" />
+    <rect width="900" height="230" fill="url(#tech-grid)" />
+    <rect width="900" height="230" fill="url(#ambient-blue)" />
 
-    <!-- Distributed systems & agentic graph motif -->
-    <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2" fill="none">
-      <line x1="650" y1="62" x2="732" y2="96" />
-      <line x1="732" y1="96" x2="824" y2="58" />
-      <line x1="732" y1="96" x2="778" y2="156" />
-      <line x1="650" y1="62" x2="686" y2="148" />
-      <line x1="686" y1="148" x2="778" y2="156" />
-      <line x1="824" y1="58" x2="852" y2="132" />
-      <line x1="778" y1="156" x2="852" y2="132" />
+    <!-- Agentic & Distributed Systems Topology Motif -->
+    <g stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.25" fill="none">
+      <line x1="654" y1="60" x2="740" y2="98" />
+      <line x1="740" y1="98" x2="834" y2="56" />
+      <line x1="740" y1="98" x2="788" y2="162" />
+      <line x1="654" y1="60" x2="688" y2="152" />
+      <line x1="688" y1="152" x2="788" y2="162" />
+      <line x1="834" y1="56" x2="858" y2="138" />
+      <line x1="788" y1="162" x2="858" y2="138" />
     </g>
 
     <g>
-      <circle cx="650" cy="62" r="3.5" fill="#0B1120" stroke="#38BDF8" stroke-width="1.5" />
-      <circle cx="732" cy="96" r="5" fill="#0B1120" stroke="#3B82F6" stroke-width="2">
-        <animate attributeName="r" values="4.5;6;4.5" dur="4s" repeatCount="indefinite" />
+      <circle cx="654" cy="60" r="3.5" fill="#0B1120" stroke="#38BDF8" stroke-width="1.5" />
+      <circle cx="740" cy="98" r="5.5" fill="#0B1120" stroke="#3B82F6" stroke-width="2">
+        <animate attributeName="r" values="4.8;6.2;4.8" dur="4s" repeatCount="indefinite" />
       </circle>
-      <circle cx="732" cy="96" r="10" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1">
-        <animate attributeName="r" values="6;15;6" dur="4s" repeatCount="indefinite" />
+      <circle cx="740" cy="98" r="10" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1">
+        <animate attributeName="r" values="6;16;6" dur="4s" repeatCount="indefinite" />
         <animate attributeName="stroke-opacity" values="0.35;0;0.35" dur="4s" repeatCount="indefinite" />
       </circle>
-      <circle cx="824" cy="58" r="3.5" fill="#0B1120" stroke="#22D3EE" stroke-width="1.5" />
-      <circle cx="686" cy="148" r="3" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
-      <circle cx="778" cy="156" r="4" fill="#0B1120" stroke="#38BDF8" stroke-width="1.5">
+      <circle cx="834" cy="56" r="3.5" fill="#0B1120" stroke="#22D3EE" stroke-width="1.5" />
+      <circle cx="688" cy="152" r="3.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
+      <circle cx="788" cy="162" r="4" fill="#0B1120" stroke="#38BDF8" stroke-width="1.5">
         <animate attributeName="opacity" values="0.65;1;0.65" dur="3.5s" repeatCount="indefinite" />
       </circle>
-      <circle cx="852" cy="132" r="3" fill="#0B1120" stroke="#3B82F6" stroke-width="1.2" />
+      <circle cx="858" cy="138" r="3.2" fill="#0B1120" stroke="#3B82F6" stroke-width="1.2" />
     </g>
 
     <!-- Status Pill -->
-    <g transform="translate(46, 44)">
-      <rect x="0" y="0" width="292" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+    <g transform="translate(46, 40)">
+      <rect x="0" y="0" width="332" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
       <circle cx="16" cy="13" r="3.5" fill="#22D3EE">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
       </circle>
-      <text x="29" y="17" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8">
-        AI SYSTEMS &amp; FULL-STACK ENGINEERING
+      <text x="29" y="17" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.7">
+        IT (AI) &amp; SYSTEMS INNOVATION PORTFOLIO
       </text>
     </g>
 
     <!-- Primary Name -->
-    <text x="46" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">
+    <text x="46" y="110" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="-0.6">
       Arudkumaran Vengadeswaran
     </text>
 
-    <!-- Role Line -->
-    <text x="46" y="146" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="0.3">
-      AI &amp; Agentic Systems
+    <!-- Headline -->
+    <text x="46" y="146" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.2">
+      AI Engineer
       <tspan fill="#475569">  |  </tspan>
-      <tspan fill="#CBD5E1">Full-Stack Engineer</tspan>
+      <tspan fill="#E2E8F0">Software Developer</tspan>
       <tspan fill="#475569">  |  </tspan>
-      <tspan fill="#CBD5E1">Backend Architecture</tspan>
+      <tspan fill="#CBD5E1">Intelligent Systems &amp; Technology Innovation</tspan>
     </text>
 
-    <!-- Tagline -->
-    <text x="46" y="176" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">
-      Building multi-agent workflows, concurrency-safe backends, and production web platforms.
+    <!-- Positioning Line -->
+    <text x="46" y="180" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">
+      Turning concepts into resilient systems across multi-agent AI, transactional backends, and full-stack products.
     </text>
 
-    <rect x="0" y="217" width="900" height="3" fill="url(#sweep-line)" />
+    <rect x="0" y="227" width="900" height="3" fill="url(#sweep-line)" />
   </g>
 
-  <rect x="1" y="1" width="898" height="218" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="228" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2" />
 </svg>

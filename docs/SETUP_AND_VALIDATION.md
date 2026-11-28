@@ -1,76 +1,61 @@
-# GitHub Profile Configuration, Deployment & Validation Guide
+# GitHub Profile Maintenance, Migration & Validation Guide
 
-This guide documents the repository structure, remaining optional profile placeholders, automated snake workflow setup, analytics fallback options, and validation results for `arudkumaran19/arudkumaran19`.
+Documentation for `arudkumaran19/arudkumaran19` — covering repository structure, migrated repositories, external analytics fallbacks, and validation checks.
 
 ---
 
-## 1. Repository Structure
+## 1. Profile Repository Structure
 
 ```text
 .
 ├── .github/
 │   └── workflows/
-│       └── snake.yml            # Daily GitHub Action generating contribution snake SVGs
+│       └── snake.yml                   # Daily GitHub Action generating contribution snake SVGs
 ├── assets/
-│   ├── hero-banner.svg          # Custom dark-navy architectural hero banner
-│   ├── section-divider.svg      # Minimalist cyan/navy hairline section divider
-│   ├── footer-banner.svg        # Closing typography & quote card
-│   ├── icon-aserona.svg         # Aserona architectural case study emblem
-│   ├── icon-artisan-pos.svg     # Unified Multi-Outlet POS emblem
-│   ├── icon-medistock.svg       # MediStock emblem
-│   ├── icon-techloom.svg        # TechLoom Commerce Suite emblem
-│   └── icon-metabolic-atlas.svg # Biochem Metabolic Atlas emblem
+│   ├── hero-banner.svg                 # Dark-navy architectural hero banner
+│   ├── section-divider.svg             # Minimalist cyan/navy section divider
+│   ├── footer-banner.svg               # Closing statement card
+│   ├── arch-medistock-aserona.svg      # MediStock / Aserona architecture diagram
+│   ├── arch-pos-inventory.svg          # POS & Inventory concurrency/audit flow diagram
+│   ├── arch-techloom.svg               # TechLoom dual-architecture comparison diagram
+│   ├── icon-lifedrop.svg               # LifeDrop emblem
+│   ├── icon-erail-lanka.svg            # E-Rail Lanka emblem
+│   └── icon-pedalpower.svg             # PedalPower emblem
 ├── docs/
-│   └── SETUP_AND_VALIDATION.md  # Configuration, setup, and verification guide
-└── README.md                    # Main GitHub-compatible profile README
+│   └── SETUP_AND_VALIDATION.md         # Maintenance & fallback reference
+└── README.md                           # Project-centric GitHub profile README
 ```
 
 ---
 
-## 2. Remaining Editable Placeholders
+## 2. Migrated Public Repositories under `arudkumaran19`
 
-Your GitHub username (`arudkumaran19`), public project repositories, live demo URLs, and Git email (`arudkumaran19@gmail.com`) are already configured. Update these two external profile links when ready:
-
-| Placeholder | Where Used | Replace With |
+| Target Repository | Visibility | Provenance & Sanitization Applied |
 | :--- | :--- | :--- |
-| `YOUR_LINKEDIN_HANDLE` | Hero badge & Connect With Me section | Your LinkedIn profile slug (e.g., `arudkumaran-vengadeswaran`) |
-| `YOUR_PORTFOLIO_URL` | Hero badge & Connect With Me section | Your portfolio domain without `https://` (e.g., `arudkumaran.dev`) |
+| `https://github.com/arudkumaran19/lifedrop` | Public | Clean history-flattened migration from `IT24103530/Lifedrop`, preserving team attribution (Members A–D) and removing team push guide. |
+| `https://github.com/arudkumaran19/erail-lanka` | Public | Migrated from scrubbed local `ERailLanka_Payment_Module`: `target/` and `.idea/` removed, hardcoded SQL Server password replaced with `${DB_PASSWORD}`, `.env.example` added. |
+| `https://github.com/arudkumaran19/pedalpower` | Public | Migrated from scrubbed local `bikerentalsystem` (`IT24103011/BikeRentalAndRideSharing`): `target/`, `.idea/`, stray files, and uploaded JPGs removed; sample `data/*.txt` anonymized; `README.md` added. |
 
 ---
 
-## 3. Enabling & Verifying the Contribution Snake
+## 3. Analytics Endpoints & Fallback Options
 
-`.github/workflows/snake.yml` runs `Platane/snk@v3` on push to `main`, daily at `00:00 UTC`, or via manual `workflow_dispatch`:
-
-1. Confirm **Settings → Actions → General → Workflow permissions** allows **Read and write permissions** (the workflow also declares `permissions: contents: write`).
-2. Check the **Actions** tab for the **Generate Contribution Snake** workflow run.
-3. Once complete, verify the **`output`** branch exists and contains:
-   - `github-contribution-grid-snake.svg`
-   - `github-contribution-grid-snake-dark.svg`
-
----
-
-## 4. Analytics Endpoints & Fallback Options
-
-All analytics widgets in `README.md` are pre-configured for `arudkumaran19` using the `#0B1120` deep-navy / `#38BDF8` cyan palette:
-
-| Widget | Primary Endpoint | Verified Fallback / Self-Host Option |
+| Widget | Primary Endpoint | Fallback / Self-Host Option |
 | :--- | :--- | :--- |
 | **Typing SVG** | `https://readme-typing-svg.herokuapp.com` | Self-host [`DenverCoder1/readme-typing-svg`](https://github.com/DenverCoder1/readme-typing-svg) |
-| **GitHub Stats & Top Langs** | `https://github-readme-stats.vercel.app` | `https://github-readme-stats-fast.vercel.app` or deploy your own Vercel fork of [`anuraghazra/github-readme-stats`](https://github.com/anuraghazra/github-readme-stats) |
+| **GitHub Stats & Top Langs** | `https://github-readme-stats.vercel.app` | `https://github-readme-stats-fast.vercel.app` or fork [`anuraghazra/github-readme-stats`](https://github.com/anuraghazra/github-readme-stats) |
 | **Streak Stats** | `https://streak-stats.demolab.com` | Self-host [`DenverCoder1/github-readme-streak-stats`](https://github.com/DenverCoder1/github-readme-streak-stats) |
-| **Activity Graph** | `https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph` | Deploy your own Cloudflare Worker from [`Ashutosh00710/github-readme-activity-graph`](https://github.com/Ashutosh00710/github-readme-activity-graph) |
-| **Profile Trophies** | `https://github-profile-trophy-eight.vercel.app` | Community mirrors in [`ryo-ma/github-profile-trophy`](https://github.com/ryo-ma/github-profile-trophy) or your own Vercel fork |
-| **Visitor Counter** | `https://komarev.com/ghpvc/` | Optional—remove the footer `<img>` if not needed |
+| **Activity Graph** | `https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph` | Deploy Cloudflare Worker from [`Ashutosh00710/github-readme-activity-graph`](https://github.com/Ashutosh00710/github-readme-activity-graph) |
+| **Profile Trophies** | `https://github-profile-trophy-eight.vercel.app` | Community mirrors in [`ryo-ma/github-profile-trophy`](https://github.com/ryo-ma/github-profile-trophy) |
+| **Contribution Snake** | `.github/workflows/snake.yml` (`output` branch) | Trigger manually via **Actions → Generate Contribution Snake** |
 
 ---
 
-## 5. Validation Checklist
+## 4. Verification Checklist
 
-- [x] Real public repository URLs verified against `https://github.com/arudkumaran19`
-- [x] Live Vercel demos verified returning HTTP `200`
-- [x] Private repositories and excluded projects completely omitted from public `README.md`
-- [x] Custom SVGs validated as clean XML with zero `<script>` or `<foreignObject>` tags
-- [x] GitHub profile repository (`arudkumaran19/arudkumaran19`) created and pushed
-- [x] Contribution snake workflow triggered and `output` branch verified
-- [ ] Optional: Update `YOUR_LINKEDIN_HANDLE` and `YOUR_PORTFOLIO_URL` in `README.md`
+- [x] `arudkumaranv@gmail.com` and `https://www.linkedin.com/in/arudkumaran-vengadeswaran` configured
+- [x] Medistock and Aserona merged into a single showcase entry
+- [x] Zero Duinophile or Zentaro references across README, assets, and migrated repos
+- [x] All public repo URLs (`medistock`, `inventory-management-system`, `pos-ecommerce-systems`, `lifedrop`, `erail-lanka`, `pedalpower`, `biochem-metabolic-atlas`, `IT3012-Pacman-Search-Algorithms`) verified
+- [x] All custom SVGs validated as clean XML with zero `<script>` or `<foreignObject>` tags
+- [x] Contribution snake `output` branch live

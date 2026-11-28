@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" role="img" aria-label="E-Rail Lanka emblem">
+  <rect x="1" y="1" width="46" height="46" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="14" y="11" width="20" height="20" rx="4" fill="#0B1120" stroke="#38BDF8" stroke-width="1.7" />
+  <path d="M18 17 H30 M18 22 H30 M19 31 L15 37 M29 31 L33 37 M17 34 H31" stroke="#3B82F6" stroke-width="1.7" stroke-linecap="round" />
+  <circle cx="19" cy="27" r="1.5" fill="#22D3EE" />
+  <circle cx="29" cy="27" r="1.5" fill="#22D3EE" />
+</svg>
