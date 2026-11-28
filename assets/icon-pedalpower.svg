@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" role="img" aria-label="PedalPower emblem">
-  <rect x="1" y="1" width="46" height="46" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
-  <circle cx="16.5" cy="30" r="5.5" fill="none" stroke="#38BDF8" stroke-width="1.8" />
-  <circle cx="31.5" cy="30" r="5.5" fill="none" stroke="#38BDF8" stroke-width="1.8" />
+  <rect x="1" y="1" width="46" height="46" rx="10" fill="#111827" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.5" />
+  <circle cx="16.5" cy="30" r="5.5" fill="none" stroke="#10B981" stroke-width="1.8" />
+  <circle cx="31.5" cy="30" r="5.5" fill="none" stroke="#10B981" stroke-width="1.8" />
   <path d="M16.5 30 L22 20 H28.5 L31.5 30 M22 20 L25 30 H16.5 M27 17 H30.5" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="25" cy="30" r="1.8" fill="#22D3EE" />
 </svg>

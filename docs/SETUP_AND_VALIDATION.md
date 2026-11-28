@@ -1,6 +1,6 @@
 # GitHub Profile Maintenance, Migration & Validation Guide
 
-Documentation for `arudkumaran19/arudkumaran19` — covering repository structure, migrated repositories, external analytics fallbacks, and validation checks.
+Documentation for `arudkumaran19/arudkumaran19` — covering repository structure, semantic colour system, migrated repositories, analytics fallbacks, and validation checks.
 
 ---
 
@@ -12,23 +12,35 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 │   └── workflows/
 │       └── snake.yml                   # Daily GitHub Action generating contribution snake SVGs
 ├── assets/
-│   ├── hero-banner.svg                 # Dark-navy architectural hero banner
-│   ├── section-divider.svg             # Minimalist cyan/navy section divider
-│   ├── footer-banner.svg               # Closing statement card
-│   ├── arch-medistock-aserona.svg      # MediStock / Aserona architecture diagram
+│   ├── hero-banner.svg                 # Charcoal & multi-accent hero banner (violet/blue/teal/amber)
+│   ├── about-focus-strip.svg           # 4-pillar About Me focus strip
+│   ├── what-i-do-cards.svg             # 5 color-coded engineering capability cards
+│   ├── footer-banner.svg               # Multi-stop closing statement banner
+│   ├── arch-medistock-aserona.svg      # MediStock / Aserona healthcare + LangGraph diagram
 │   ├── arch-pos-inventory.svg          # POS & Inventory concurrency/audit flow diagram
-│   ├── arch-techloom.svg               # TechLoom dual-architecture comparison diagram
-│   ├── icon-lifedrop.svg               # LifeDrop emblem
-│   ├── icon-erail-lanka.svg            # E-Rail Lanka emblem
-│   └── icon-pedalpower.svg             # PedalPower emblem
+│   ├── arch-ecommerce-platform.svg     # E-Commerce Platform storefront/admin/idempotency flow
+│   ├── icon-lifedrop.svg               # LifeDrop coral/teal emblem
+│   ├── icon-erail-lanka.svg            # E-Rail Lanka amber/cyan emblem
+│   └── icon-pedalpower.svg             # PedalPower emerald/cyan emblem
 ├── docs/
 │   └── SETUP_AND_VALIDATION.md         # Maintenance & fallback reference
-└── README.md                           # Project-centric GitHub profile README
+└── README.md                           # Refined multi-accent interactive profile README
 ```
 
 ---
 
-## 2. Migrated Public Repositories under `arudkumaran19`
+## 2. Semantic Colour System
+
+- **Base Surface:** `#090D16` / `#111827` (Charcoal / Near-Black) with `#1E293B` borders
+- **AI & Agentic Systems:** Violet (`#8B5CF6`, `#A78BFA`)
+- **Core Software Engineering:** Electric Blue (`#3B82F6`, `#2563EB`)
+- **Healthcare & Analytics:** Teal & Cyan (`#14B8A6`, `#2DD4BF`, `#38BDF8`)
+- **Achievements, Mobility & Security:** Emerald (`#10B981`, `#34D399`)
+- **Commerce, Research & Innovation:** Amber & Coral (`#F59E0B`, `#FB7185`, `#E11D48`)
+
+---
+
+## 3. Migrated Public Repositories under `arudkumaran19`
 
 | Target Repository | Visibility | Provenance & Sanitization Applied |
 | :--- | :--- | :--- |
@@ -38,7 +50,7 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 
 ---
 
-## 3. Analytics Endpoints & Fallback Options
+## 4. Analytics Endpoints & Fallback Options
 
 | Widget | Primary Endpoint | Fallback / Self-Host Option |
 | :--- | :--- | :--- |
@@ -51,11 +63,11 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 
 ---
 
-## 4. Verification Checklist
+## 5. Verification Checklist
 
+- [x] Newly pushed `arudkumaran19/ecommerce-platform` audited from source and featured with custom architecture diagram
 - [x] `arudkumaranv@gmail.com` and `https://www.linkedin.com/in/arudkumaran-vengadeswaran` configured
 - [x] Medistock and Aserona merged into a single showcase entry
 - [x] Zero Duinophile or Zentaro references across README, assets, and migrated repos
-- [x] All public repo URLs (`medistock`, `inventory-management-system`, `pos-ecommerce-systems`, `lifedrop`, `erail-lanka`, `pedalpower`, `biochem-metabolic-atlas`, `IT3012-Pacman-Search-Algorithms`) verified
-- [x] All custom SVGs validated as clean XML with zero `<script>` or `<foreignObject>` tags
-- [x] Contribution snake `output` branch live
+- [x] All public repo URLs (`medistock`, `inventory-management-system`, `ecommerce-platform`, `lifedrop`, `erail-lanka`, `pedalpower`, `pos-ecommerce-systems`, `biochem-metabolic-atlas`, `IT3012-Pacman-Search-Algorithms`) verified
+- [x] Multi-accent analytics cards, trophies, and contribution snake verified

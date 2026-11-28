@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="MediStock and Aserona Merged Architecture Diagram">
-  <rect x="1" y="1" width="898" height="218" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
-  <text x="24" y="28" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">
-    VERIFIED SYSTEM ARCHITECTURE // MEDISTOCK &amp; ASERONA
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="MediStock and Aserona Healthcare and Multi-Agent AI Architecture">
+  <rect x="1" y="1" width="898" height="218" rx="12" fill="#090D16" stroke="#14B8A6" stroke-opacity="0.5" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="3.5" rx="2" fill="#14B8A6" />
+  <text x="24" y="29" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.7">
+    HEALTHCARE + AGENTIC AI ARCHITECTURE // MEDISTOCK &amp; ASERONA
   </text>
 
-  <!-- Client Tier -->
-  <rect x="24" y="48" width="175" height="66" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <text x="111.5" y="75" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">React Web Portal</text>
-  <text x="111.5" y="95" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">TypeScript · Vite</text>
+  <!-- Clients -->
+  <rect x="24" y="48" width="175" height="66" rx="8" fill="#111827" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1.2" />
+  <text x="111.5" y="75" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">React Web Portal</text>
+  <text x="111.5" y="95" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="11">TypeScript · Vite</text>
 
-  <rect x="24" y="128" width="175" height="66" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <text x="111.5" y="155" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Flutter Mobile Client</text>
-  <text x="111.5" y="175" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Dart · DataMatrix · GPS</text>
+  <rect x="24" y="128" width="175" height="66" rx="8" fill="#111827" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.2" />
+  <text x="111.5" y="155" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Flutter Mobile App</text>
+  <text x="111.5" y="175" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11">Dart · DataMatrix · GPS</text>
 
-  <!-- Authoritative Gateway -->
-  <rect x="260" y="64" width="215" height="114" rx="10" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5" />
-  <text x="367.5" y="94" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">AUTHORITATIVE CORE</text>
-  <text x="367.5" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">ASP.NET Core 8 API</text>
+  <!-- Authoritative Core -->
+  <rect x="260" y="64" width="215" height="114" rx="10" fill="#042F2E" stroke="#14B8A6" stroke-width="1.5" />
+  <text x="367.5" y="94" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="11" font-weight="700">AUTHORITATIVE CORE</text>
+  <text x="367.5" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">ASP.NET Core 8 API</text>
   <text x="367.5" y="140" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">RBAC · Procurement · EF Core</text>
-  <text x="367.5" y="158" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">SignalR Real-Time Hubs</text>
+  <text x="367.5" y="158" text-anchor="middle" fill="#2DD4BF" font-family="ui-monospace, monospace" font-size="11">SignalR Real-Time Hubs</text>
 
-  <!-- Agentic AI Tier -->
-  <rect x="536" y="48" width="336" height="72" rx="9" fill="#0F172A" stroke="#22D3EE" stroke-width="1.4" />
-  <text x="704" y="72" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="11" font-weight="600">FASTAPI + LANGGRAPH ORCHESTRATOR</text>
-  <text x="704" y="92" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Coordinator + Demand · Inventory · Redistribution · Policy</text>
-  <text x="704" y="109" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">Gemini 3-Key Failover · RAG &amp; Pareto (Evolved) · Safety Guards</text>
+  <!-- Agentic AI Tier (Violet) -->
+  <rect x="536" y="48" width="338" height="74" rx="9" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.5" />
+  <text x="705" y="72" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="11" font-weight="700">FASTAPI + LANGGRAPH ORCHESTRATOR</text>
+  <text x="705" y="92" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Coordinator + Demand · Inventory · Redistribution · Policy</text>
+  <text x="705" y="110" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="10.5">Gemini 3-Key Failover · RAG &amp; Pareto (Evolved) · Guards</text>
 
   <!-- Storage & GIS -->
-  <rect x="536" y="134" width="162" height="60" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <text x="617" y="159" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">PostgreSQL 17</text>
-  <text x="617" y="177" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">Single Source of Truth</text>
+  <rect x="536" y="135" width="163" height="59" rx="8" fill="#111827" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2" />
+  <text x="617.5" y="159" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">PostgreSQL 17</text>
+  <text x="617.5" y="177" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5">Source of Truth</text>
 
-  <rect x="710" y="134" width="162" height="60" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <text x="791" y="159" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">GIS Transit Routing</text>
-  <text x="791" y="177" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">OpenRouteService + Haversine</text>
+  <rect x="711" y="135" width="163" height="59" rx="8" fill="#111827" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2" />
+  <text x="792.5" y="159" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">GIS Transit Routing</text>
+  <text x="792.5" y="177" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="10.5">ORS + Haversine Fallback</text>
 
-  <!-- Connectors -->
-  <g stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-opacity="0.7">
-    <path d="M199 81 L260 105" />
-    <path d="M199 161 L260 135" />
-    <path d="M475 102 L536 84" />
-    <path d="M475 130 L536 164" />
-    <path d="M475 148 L710 164" />
+  <g stroke-width="1.5" fill="none" stroke-opacity="0.8">
+    <path d="M199 81 L260 105" stroke="#3B82F6" />
+    <path d="M199 161 L260 135" stroke="#10B981" />
+    <path d="M475 102 L536 84" stroke="#8B5CF6" />
+    <path d="M475 132 L536 164" stroke="#14B8A6" />
+    <path d="M475 148 L711 164" stroke="#F59E0B" />
   </g>
 </svg>
