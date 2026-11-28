@@ -19,9 +19,9 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 │   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph diagram
 │   ├── arch-pos-inventory.svg          # POS & Inventory concurrency/audit flow diagram
 │   ├── arch-ecommerce-platform.svg     # E-Commerce Platform storefront/admin/idempotency flow
-│   ├── icon-lifedrop.svg               # LifeDrop coral/teal emblem
-│   ├── icon-erail-lanka.svg            # E-Rail Lanka amber/cyan emblem
-│   └── icon-pedalpower.svg             # PedalPower emerald/cyan emblem
+│   ├── card-lifedrop.svg               # LifeDrop coral/teal header card
+│   ├── card-erail-lanka.svg            # E-Rail Lanka amber/cyan header card
+│   └── card-pedalpower.svg             # PedalPower emerald/blue header card
 ├── docs/
 │   └── SETUP_AND_VALIDATION.md         # Maintenance & fallback reference
 └── README.md                           # Refined multi-accent interactive profile README

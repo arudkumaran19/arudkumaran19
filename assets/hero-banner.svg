@@ -40,7 +40,6 @@
     <rect width="900" height="240" fill="url(#glow-violet)" />
     <rect width="900" height="240" fill="url(#glow-teal)" />
 
-    <!-- Multi-domain Neural & Systems Graph -->
     <g stroke-width="1.3" fill="none">
       <line x1="650" y1="62" x2="736" y2="102" stroke="#8B5CF6" stroke-opacity="0.45" />
       <line x1="736" y1="102" x2="834" y2="58" stroke="#3B82F6" stroke-opacity="0.45" />
@@ -68,23 +67,20 @@
       <circle cx="858" cy="142" r="3.8" fill="#090D16" stroke="#F59E0B" stroke-width="1.6" />
     </g>
 
-    <!-- Status Pill -->
     <g transform="translate(46, 36)">
       <rect x="0" y="0" width="336" height="27" rx="13.5" fill="#111827" stroke="#263042" stroke-width="1" />
       <circle cx="16" cy="13.5" r="3.8" fill="#10B981">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite" />
       </circle>
       <text x="29" y="17.5" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6">
-        AI SYSTEMS · BACKEND · PRODUCT ENGINEERING
+        AI SYSTEMS &#183; BACKEND &#183; PRODUCT ENGINEERING
       </text>
     </g>
 
-    <!-- Name -->
     <text x="46" y="106" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">
       Arudkumaran Vengadeswaran
     </text>
 
-    <!-- Multi-accent Headline -->
     <text x="46" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">
       <tspan fill="#A78BFA">AI Engineer</tspan>
       <tspan fill="#475569">  |  </tspan>
@@ -93,21 +89,19 @@
       <tspan fill="#2DD4BF">Intelligent Systems &amp; Innovation</tspan>
     </text>
 
-    <!-- Tagline -->
     <text x="46" y="174" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
       Architecting multi-agent AI workflows, concurrency-safe APIs, and resilient full-stack products.
     </text>
 
-    <!-- Quick Domain Chips inside Banner -->
     <g transform="translate(46, 194)" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">
       <rect x="0" y="0" width="114" height="22" rx="6" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.6" />
       <text x="57" y="14.5" text-anchor="middle" fill="#C4B5FD">LANGGRAPH + RAG</text>
 
       <rect x="124" y="0" width="132" height="22" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.6" />
-      <text x="190" y="14.5" text-anchor="middle" fill="#93C5FD">FASTAPI · .NET 8</text>
+      <text x="190" y="14.5" text-anchor="middle" fill="#93C5FD">FASTAPI &#183; .NET 8</text>
 
       <rect x="266" y="0" width="134" height="22" rx="6" fill="#042F2E" stroke="#14B8A6" stroke-opacity="0.6" />
-      <text x="333" y="14.5" text-anchor="middle" fill="#5EEAD4">POSTGRESQL · REACT</text>
+      <text x="333" y="14.5" text-anchor="middle" fill="#5EEAD4">POSTGRESQL &#183; REACT</text>
 
       <rect x="410" y="0" width="128" height="22" rx="6" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.6" />
       <text x="474" y="14.5" text-anchor="middle" fill="#FCD34D">SYSTEMS DESIGN</text>

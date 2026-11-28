@@ -17,16 +17,16 @@
 <!-- INTERACTIVE SECTION NAVIGATION & PRIMARY CTAs -->
 <p>
   <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/Featured_Projects-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white" alt="Jump to Featured Projects" height="29" />
+    <img src="https://img.shields.io/badge/Featured_Projects-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white" alt="Jump to Featured Projects" height="30" />
   </a>
   <a href="https://github.com/arudkumaran19?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Browse GitHub Repositories" height="29" />
+    <img src="https://img.shields.io/badge/Repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Browse GitHub Repositories" height="30" />
   </a>
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
-    <img src="https://img.shields.io/badge/LinkedIn-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="29" />
+    <img src="https://img.shields.io/badge/LinkedIn-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="30" />
   </a>
   <a href="mailto:arudkumaranv@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com" height="29" />
+    <img src="https://img.shields.io/badge/Email_Me-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com" height="30" />
   </a>
 </p>
 
@@ -167,7 +167,6 @@ Working across intelligent computing and physical production systems gives me a 
 ### 4. LifeDrop — Voluntary Blood Donor &amp; Urgent Request Platform
 
 <p>
-  <img src="./assets/icon-lifedrop.svg" width="44" height="44" align="left" alt="LifeDrop emblem" />
   <a href="https://github.com/arudkumaran19/lifedrop">
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Flifedrop-E11D48?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/lifedrop" />
   </a>
@@ -175,7 +174,7 @@ Working across intelligent computing and physical production systems gives me a 
   <img src="https://img.shields.io/badge/Role-4--Person_Team_(Member_A)-1E293B?style=flat-square" alt="4-Person Team Member A" />
 </p>
 
-<br clear="left" />
+<img src="./assets/card-lifedrop.svg" width="100%" alt="LifeDrop — Voluntary Blood Donor and Urgent Request Platform Header" />
 
 **Problem &amp; Contribution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often push families onto fragmented social media feeds. Built in a 4-member team on **MERN + Socket.IO** to connect district-filtered donors with urgency-ranked hospital requests (`Critical > Urgent > Normal`). **My contribution (Member A):** Built the end-to-end **Donor Registration** vertical slice (`DonorRegistration.jsx`, Sri Lankan phone regex validation, `POST /api/donors`, and `Donor.js` schema).
 
@@ -195,7 +194,6 @@ Working across intelligent computing and physical production systems gives me a 
 ### 5. E-Rail Lanka — Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
 
 <p>
-  <img src="./assets/icon-erail-lanka.svg" width="44" height="44" align="left" alt="E-Rail Lanka emblem" />
   <a href="https://github.com/arudkumaran19/erail-lanka">
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Ferail--lanka-D97706?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/erail-lanka" />
   </a>
@@ -203,7 +201,7 @@ Working across intelligent computing and physical production systems gives me a 
   <img src="https://img.shields.io/badge/Stack-Java_21_%2B_Spring_Boot_3.2.5-1E293B?style=flat-square" alt="Java 21 and Spring Boot 3.2.5" />
 </p>
 
-<br clear="left" />
+<img src="./assets/card-erail-lanka.svg" width="100%" alt="E-Rail Lanka — Railway Payment, Strategy Pricing and PDF Receipt Engine Header" />
 
 **Problem &amp; Highlights:** Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment lifecycles, and customer PDF receipts. Implements the **Strategy Design Pattern** (`PricingStrategy` with Standard, Discount, Holiday, and Premium pricing strategies orchestrated by `PricingContext`), **OpenPDF** receipt generation (`ReceiptPdfService`), sales/refund reporting DTOs, and **Microsoft SQL Server** persistence via Spring Data JPA.
 
@@ -223,7 +221,6 @@ Working across intelligent computing and physical production systems gives me a 
 ### 6. PedalPower — Bike Rental &amp; Ride-Sharing Platform
 
 <p>
-  <img src="./assets/icon-pedalpower.svg" width="44" height="44" align="left" alt="PedalPower emblem" />
   <a href="https://github.com/arudkumaran19/pedalpower">
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Fpedalpower-059669?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/pedalpower" />
   </a>
@@ -231,7 +228,7 @@ Working across intelligent computing and physical production systems gives me a 
   <img src="https://img.shields.io/badge/Stack-Java_17_%2B_Spring_Boot_3.4.5-1E293B?style=flat-square" alt="Java 17 and Spring Boot 3.4.5" />
 </p>
 
-<br clear="left" />
+<img src="./assets/card-pedalpower.svg" width="100%" alt="PedalPower — Bike Rental and Ride-Sharing Platform Header" />
 
 **Problem &amp; Highlights:** Coordinates fleet availability, rider tiers, driver dispatch, and booking priorities in a self-contained Spring Boot MVC application. Features polymorphic OOP models (`Bike` → `ElectricBike` / `ManualBike`; `User` → `NormalUser` / `PremiumUser`) paired with custom from-scratch data structures (`CustomQueue<T>`, `CustomSorter`, `RequestSorter`) for FIFO and priority-ordered request handling.
 
@@ -269,7 +266,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td width="24%"><strong>Languages</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=py,java,ts,cs,js,dart&theme=dark" alt="Python, Java, TypeScript, C#, JavaScript, Dart" height="32" />
+          <img src="https://skillicons.dev/icons?i=py,java,ts,cs,js,dart&theme=dark" alt="Python, Java, TypeScript, C#, JavaScript, Dart" height="30" />
         </a>
         <img src="https://img.shields.io/badge/SQL-0D9488?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" height="30" />
       </td>
@@ -288,7 +285,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Backend &amp; Real-Time</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="32" />
+          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="30" />
         </a>
         <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D97706?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2.0" height="30" />
         <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-0284C7?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO and SignalR" height="30" />
@@ -298,7 +295,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Frontend &amp; Mobile</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="32" />
+          <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="30" />
         </a>
         <img src="https://img.shields.io/badge/Thymeleaf-059669?style=for-the-badge&logo=thymeleaf&logoColor=white" alt="Thymeleaf" height="30" />
       </td>
@@ -307,7 +304,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Databases &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB" height="32" />
+          <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB" height="30" />
         </a>
         <img src="https://img.shields.io/badge/MS_SQL_Server-B45309?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" height="30" />
         <img src="https://img.shields.io/badge/Argon2id_%2F_bcrypt_%2F_SHA--256-047857?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Argon2id, bcrypt, and SHA-256" height="30" />
@@ -317,7 +314,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>DevOps &amp; Testing</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="32" />
+          <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="30" />
         </a>
         <img src="https://img.shields.io/badge/Pytest-0369A1?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" height="30" />
       </td>
@@ -406,13 +403,13 @@ Working across intelligent computing and physical production systems gives me a 
 
 <p>
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
-    <img src="https://img.shields.io/badge/LinkedIn-arudkumaran--vengadeswaran-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="31" />
+    <img src="https://img.shields.io/badge/LinkedIn-arudkumaran--vengadeswaran-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="30" />
   </a>
   <a href="https://github.com/arudkumaran19">
-    <img src="https://img.shields.io/badge/GitHub-arudkumaran19-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Follow arudkumaran19 on GitHub" height="31" />
+    <img src="https://img.shields.io/badge/GitHub-arudkumaran19-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Follow arudkumaran19 on GitHub" height="30" />
   </a>
   <a href="mailto:arudkumaranv@gmail.com">
-    <img src="https://img.shields.io/badge/Email-arudkumaranv%40gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com" height="31" />
+    <img src="https://img.shields.io/badge/Email-arudkumaranv%40gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com" height="30" />
   </a>
 </p>
 
