@@ -45,7 +45,50 @@
 
 <br />
 
-<!-- PROJECT 1: UNIFIED MULTI-OUTLET POS & INVENTORY PLATFORM -->
+<!-- PROJECT 1: ASERONA (PRIVATE ARCHITECTURAL CASE STUDY) -->
+<p>
+  <img src="./assets/icon-aserona.svg" width="44" height="44" align="left" alt="Aserona Healthcare Platform emblem" />
+  <strong>Aserona — Healthcare Supply Coordination &amp; Multi-Agent AI Platform</strong> · <sub><code>Solo Engineered</code> · <code>Private Repository</code> · <code>Architectural Case Study</code></sub><br />
+  <sub>Distributed healthcare supply chain and multi-agent cognitive operations platform designed to prevent regional medicine stockouts and automate cold-chain logistics.</sub>
+</p>
+
+<br clear="left" />
+
+<p>
+  <img src="https://img.shields.io/badge/Visibility-Private_Architecture_Case_Study-1E293B?style=flat-square&logo=lock&logoColor=38BDF8" alt="Private Repository — Architectural Case Study" />
+  <img src="https://img.shields.io/badge/Scope-Multi--Agent_AI_%2B_Enterprise_Logistics-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE" alt="Scope: Multi-Agent AI and Enterprise Logistics" />
+</p>
+
+<table>
+  <tbody>
+    <tr>
+      <td width="24%"><strong>Problem Solved</strong></td>
+      <td>Eliminates fragmented hospital supply visibility, unforecasted critical drug deficits, cold-chain thermal excursion risks, and slow manual regulatory approvals across regional networks.</td>
+    </tr>
+    <tr>
+      <td><strong>Core Architecture</strong></td>
+      <td>Decoupled multi-tier monorepo pairing an authoritative <strong>.NET 8 Web API</strong> + <strong>PostgreSQL 17</strong> core with a stateless <strong>FastAPI + LangGraph</strong> specialist agent orchestrator, <strong>React 19</strong> web portal, and <strong>Flutter</strong> field client.</td>
+    </tr>
+    <tr>
+      <td><strong>Tech Stack</strong></td>
+      <td><code>C# (.NET 8)</code> · <code>Python 3.12</code> · <code>FastAPI</code> · <code>LangGraph</code> · <code>RAG</code> · <code>PostgreSQL 17</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Flutter</code> · <code>SignalR</code> · <code>Docker</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+<summary><strong>Architecture &amp; Engineering Deep-Dive</strong> — Agentic Orchestration, RAG &amp; Compliance Boundaries</summary>
+<br />
+<ul>
+  <li><strong>Specialist Agent Swarm &amp; Arbitration:</strong> LangGraph coordinator orchestrating domain sub-agents (demand foresight, FEFO inventory, cold-chain kinetics, recall containment, formulary, and supplier risk) with multi-objective Pareto trade-off evaluation and circuit-breaker resilience.</li>
+  <li><strong>Grounded Knowledge &amp; Safety Guardrails:</strong> Formulary and Good Distribution Practice (GDP) RAG engine paired with structured Pydantic outputs, prompt hash verification, and strict non-clinical input/output/loop safety guards.</li>
+  <li><strong>Governance &amp; Interoperability:</strong> Enforces human-in-the-loop sign-off before state mutations, 21 CFR Part 11 dual-signature auditability, GS1 EPCIS 2.0 / FHIR integration, and resilient GIS routing (OpenRouteService with spherical Haversine fallback).</li>
+</ul>
+</details>
+
+<br />
+
+<!-- PROJECT 2: UNIFIED MULTI-OUTLET POS & INVENTORY PLATFORM -->
 <p>
   <img src="./assets/icon-artisan-pos.svg" width="44" height="44" align="left" alt="Unified Multi-Outlet POS &amp; Inventory Platform emblem" />
   <strong>Unified Multi-Outlet POS &amp; Inventory Platform</strong> · <sub><code>Solo Engineered</code> · <code>102 Commits</code> · <code>Live</code></sub><br />
@@ -254,6 +297,7 @@ Across my repositories, my focus has centered on **multi-agent orchestration (La
       <td>
         <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=38BDF8" alt="LangGraph" height="30" />
         <img src="https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=22D3EE" alt="LangChain" height="30" />
+        <img src="https://img.shields.io/badge/RAG_Pipelines-0F172A?style=for-the-badge&logo=databricks&logoColor=38BDF8" alt="RAG Pipelines" height="30" />
         <img src="https://img.shields.io/badge/Google_Gemini-0F172A?style=for-the-badge&logo=googlegemini&logoColor=38BDF8" alt="Google Gemini" height="30" />
         <img src="https://img.shields.io/badge/Pydantic_v2-0F172A?style=for-the-badge&logo=pydantic&logoColor=38BDF8" alt="Pydantic v2" height="30" />
       </td>

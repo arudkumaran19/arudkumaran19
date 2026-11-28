@@ -15,6 +15,7 @@ This guide documents the repository structure, remaining optional profile placeh
 │   ├── hero-banner.svg          # Custom dark-navy architectural hero banner
 │   ├── section-divider.svg      # Minimalist cyan/navy hairline section divider
 │   ├── footer-banner.svg        # Closing typography & quote card
+│   ├── icon-aserona.svg         # Aserona architectural case study emblem
 │   ├── icon-artisan-pos.svg     # Unified Multi-Outlet POS emblem
 │   ├── icon-medistock.svg       # MediStock emblem
 │   ├── icon-techloom.svg        # TechLoom Commerce Suite emblem
