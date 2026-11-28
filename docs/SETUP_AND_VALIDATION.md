@@ -16,7 +16,7 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 │   ├── about-focus-strip.svg           # 4-pillar About Me focus strip
 │   ├── what-i-do-cards.svg             # 5 color-coded engineering capability cards
 │   ├── footer-banner.svg               # Multi-stop closing statement banner
-│   ├── arch-medistock-aserona.svg      # MediStock / Aserona healthcare + LangGraph diagram
+│   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph diagram
 │   ├── arch-pos-inventory.svg          # POS & Inventory concurrency/audit flow diagram
 │   ├── arch-ecommerce-platform.svg     # E-Commerce Platform storefront/admin/idempotency flow
 │   ├── icon-lifedrop.svg               # LifeDrop coral/teal emblem
@@ -67,7 +67,7 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 
 - [x] Newly pushed `arudkumaran19/ecommerce-platform` audited from source and featured with custom architecture diagram
 - [x] `arudkumaranv@gmail.com` and `https://www.linkedin.com/in/arudkumaran-vengadeswaran` configured
-- [x] Medistock and Aserona merged into a single showcase entry
-- [x] Zero Duinophile or Zentaro references across README, assets, and migrated repos
-- [x] All public repo URLs (`medistock`, `inventory-management-system`, `ecommerce-platform`, `lifedrop`, `erail-lanka`, `pedalpower`, `pos-ecommerce-systems`, `biochem-metabolic-atlas`, `IT3012-Pacman-Search-Algorithms`) verified
+- [x] Aserona Platform showcased cleanly under its own name as a private architectural case study
+- [x] Privacy and scope exclusions verified across README, assets, and migrated repos
+- [x] All public repo URLs (`inventory-management-system`, `ecommerce-platform`, `lifedrop`, `erail-lanka`, `pedalpower`, `pos-ecommerce-systems`, `biochem-metabolic-atlas`, `IT3012-Pacman-Search-Algorithms`) verified
 - [x] Multi-accent analytics cards, trophies, and contribution snake verified

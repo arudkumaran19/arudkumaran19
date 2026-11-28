@@ -78,34 +78,28 @@ Working across intelligent computing and physical production systems gives me a 
 
 <br />
 
-### 1. MediStock / Aserona — AI-Powered Healthcare Supply Coordination
+### 1. Aserona Platform — AI-Powered Healthcare Supply Coordination
 
 <p>
-  <a href="https://medistock-ten.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-medistock--ten.vercel.app-0D9488?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo: MediStock" />
-  </a>
-  <a href="https://github.com/arudkumaran19/medistock">
-    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Fmedistock-111827?style=flat-square&logo=github&logoColor=2DD4BF" alt="Repository: arudkumaran19/medistock" />
-  </a>
+  <img src="https://img.shields.io/badge/Visibility-Private_Repository-1E293B?style=flat-square&logo=github&logoColor=2DD4BF" alt="Private Repository" />
   <img src="https://img.shields.io/badge/Domain-Healthcare_%2B_Agentic_AI-8B5CF6?style=flat-square" alt="Domain: Healthcare and Agentic AI" />
-  <img src="https://img.shields.io/badge/Role-Team_Module_Owner_%2B_Solo_Evolution-1E293B?style=flat-square" alt="Team Module Owner and Solo Evolution" />
+  <img src="https://img.shields.io/badge/Architecture-Multi--Tier_Distributed-0D9488?style=flat-square" alt="Architecture: Multi-Tier Distributed" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
-<img src="./assets/arch-medistock-aserona.svg" width="100%" alt="MediStock and Aserona Healthcare Multi-Agent Architecture Diagram" />
+<img src="./assets/arch-aserona-platform.svg" width="100%" alt="Aserona Platform Multi-Tier Healthcare and Agentic AI Architecture Diagram" />
 
-**Problem &amp; Solution:** Regional hospital networks face unpredicted medicine stockouts, surplus/deficit imbalances across urban depots and rural clinics, and slow manual transfer handoffs. Built as a multi-tier coordination platform uniting an authoritative **ASP.NET Core 8 + PostgreSQL 17** core with a **FastAPI + LangGraph** agent orchestrator, **React** portal, and **Flutter** field app.
+**Problem &amp; Solution:** Regional hospital networks face unpredicted medicine stockouts, supply-demand imbalances between urban hospitals and rural clinics, cold-chain thermal excursion risks, and manual regulatory audit overhead. **Aserona Platform** is a solo-engineered, distributed supply coordination platform uniting an authoritative **ASP.NET Core 8 + PostgreSQL 17** core with a **Python 3.12 / FastAPI / LangGraph** specialist agent orchestrator, **React 19** portal, and **Flutter** field logistics app.
 
-- **Verified Ownership (MediStock — 4-Person Team, `46` User Commits):** Owned the **Procurement &amp; Validation** component (supplier registry, purchase orders, replenishment queues, dynamic stock thresholds, approval workflows) and resolved critical stability issues in the **LangGraph Coordinator, 3-key Gemini failover, and RBAC**.
-- **Solo Evolution (Aserona — Private Architecture):** Extended the architecture with Formulary &amp; GDP RAG knowledge retrieval, multi-objective Pareto trade-off optimization, cold-chain thermal corridor analytics, and 21 CFR Part 11 dual-signature workflows.
-- **Stack:** `C# (.NET 8)` · `Python (FastAPI, LangGraph)` · `RAG` · `PostgreSQL 17` · `React` · `TypeScript` · `Flutter` · `SignalR` · `OpenRouteService`
+- **Stack:** `C# (.NET 8)` · `Python 3.12 (FastAPI, LangGraph)` · `RAG` · `PostgreSQL 17` · `React 19` · `TypeScript` · `Flutter` · `SignalR` · `Docker`
 
 <details>
-<summary><strong>Expand Architecture &amp; Engineering Deep-Dive</strong> — Multi-Agent Swarm, Deterministic Governance &amp; GIS Routing</summary>
+<summary><strong>Expand Architecture &amp; Engineering Deep-Dive</strong> — Multi-Agent Swarm, RAG, Pareto Optimization &amp; Governance</summary>
 <br />
 <ul>
-  <li><strong>Authoritative Core Boundary:</strong> Web and mobile clients communicate exclusively with ASP.NET Core 8; the Python LangGraph microservice is internal and stateless via <code>AgentGateway</code>, ensuring AI proposals cannot mutate inventory without deterministic backend validation and human sign-off.</li>
-  <li><strong>Resilient Failover &amp; Routing:</strong> Three-key Gemini failover with deterministic fallback keeps shortage resolution operational under quota limits; GIS transit routing combines OpenRouteService road distances with spherical Haversine fallback.</li>
-  <li><strong>Real-Time Field Logistics:</strong> SignalR <code>TransferHub</code> pushes live task assignments to Flutter field officers with DataMatrix barcode scanning and immutable status history tracking.</li>
+  <li><strong>Specialist Agent Swarm &amp; Arbitration:</strong> LangGraph <code>CoordinatorAgent</code> orchestrates domain sub-agents (demand foresight, FEFO inventory, cold-chain Arrhenius kinetics, GS1 recall containment, formulary bio-equivalence, and supplier risk) with multi-objective Pareto trade-off evaluation and circuit-breaker resilience.</li>
+  <li><strong>Grounded Knowledge &amp; Safety Guardrails:</strong> Formulary &amp; Good Distribution Practice (GDP) RAG engine paired with strict Pydantic structured outputs, cryptographic prompt content hashes, and non-clinical input/output/loop safety guards preventing autonomous clinical actions.</li>
+  <li><strong>Deterministic Governance &amp; Interoperability:</strong> Authoritative .NET 8 gateway enforces PostgreSQL engine check invariants, human-in-the-loop sign-off, 21 CFR Part 11 dual-signature workflows with SHA-256 HMAC audit seals, GS1 EPCIS 2.0 / FHIR integration, SignalR real-time dispatch, and OpenRouteService routing with spherical Haversine fallback.</li>
 </ul>
 </details>
 
