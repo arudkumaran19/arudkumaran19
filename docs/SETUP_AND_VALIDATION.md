@@ -19,9 +19,9 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 │   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph diagram
 │   ├── arch-pos-inventory.svg          # POS & Inventory concurrency/audit flow diagram
 │   ├── arch-ecommerce-platform.svg     # E-Commerce Platform storefront/admin/idempotency flow
-│   ├── card-lifedrop.svg               # LifeDrop coral/teal header card
 │   ├── card-erail-lanka.svg            # E-Rail Lanka amber/cyan header card
-│   └── card-pedalpower.svg             # PedalPower emerald/blue header card
+│   ├── card-pedalpower.svg             # PedalPower emerald/blue header card
+│   └── card-metabolic-atlas.svg        # Biochem Metabolic Atlas teal/violet header card
 ├── docs/
 │   └── SETUP_AND_VALIDATION.md         # Maintenance & fallback reference
 └── README.md                           # Refined multi-accent interactive profile README
@@ -67,7 +67,7 @@ Documentation for `arudkumaran19/arudkumaran19` — covering repository structur
 
 - [x] Newly pushed `arudkumaran19/ecommerce-platform` audited from source and featured with custom architecture diagram
 - [x] `arudkumaranv@gmail.com` and `https://www.linkedin.com/in/arudkumaran-vengadeswaran` configured
-- [x] Aserona Platform showcased cleanly under its own name as a private architectural case study
+- [x] All featured and additional projects verified as solo-engineered
 - [x] Privacy and scope exclusions verified across README, assets, and migrated repos
-- [x] All public repo URLs (`inventory-management-system`, `ecommerce-platform`, `lifedrop`, `erail-lanka`, `pedalpower`, `pos-ecommerce-systems`, `biochem-metabolic-atlas`, `IT3012-Pacman-Search-Algorithms`) verified
+- [x] All public repo URLs (`inventory-management-system`, `ecommerce-platform`, `erail-lanka`, `pedalpower`, `pos-ecommerce-systems`, `biochem-metabolic-atlas`) verified
 - [x] Multi-accent analytics cards, trophies, and contribution snake verified

@@ -59,7 +59,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 <br />
 
-- **How I Work:** I take ownership from data modeling and API contracts through security hardening, automated testing, and cloud deployment—equally comfortable driving solo builds (`100+` commit systems) and owning critical modules inside multi-person engineering teams.
+- **How I Work:** I take full solo ownership from data modeling and API contracts through security hardening, automated testing, and cloud deployment—consistently shipping complete, production-minded systems (`100+` commit codebases).
 - **Core Interests:** Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, LLMs, Agentic Systems, Computer Vision, Data Science, MLOps, Backend Architecture, and Cloud Technologies.
 
 ---
@@ -164,46 +164,19 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 4. LifeDrop — Voluntary Blood Donor &amp; Urgent Request Platform
-
-<p>
-  <a href="https://github.com/arudkumaran19/lifedrop">
-    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Flifedrop-E11D48?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/lifedrop" />
-  </a>
-  <img src="https://img.shields.io/badge/Domain-Civic_Healthcare_%26_Real--Time-0D9488?style=flat-square" alt="Domain: Civic Healthcare and Real-Time" />
-  <img src="https://img.shields.io/badge/Role-4--Person_Team_(Member_A)-1E293B?style=flat-square" alt="4-Person Team Member A" />
-</p>
-
-<img src="./assets/card-lifedrop.svg" width="100%" alt="LifeDrop — Voluntary Blood Donor and Urgent Request Platform Header" />
-
-**Problem &amp; Contribution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often push families onto fragmented social media feeds. Built in a 4-member team on **MERN + Socket.IO** to connect district-filtered donors with urgency-ranked hospital requests (`Critical > Urgent > Normal`). **My contribution (Member A):** Built the end-to-end **Donor Registration** vertical slice (`DonorRegistration.jsx`, Sri Lankan phone regex validation, `POST /api/donors`, and `Donor.js` schema).
-
-- **Stack:** `MongoDB` · `Express.js` · `React 18` · `Node.js` · `Socket.IO` · `JWT` · `Vite`
-
-<details>
-<summary><strong>Expand Features &amp; Real-Time Architecture</strong></summary>
-<br />
-<ul>
-  <li><strong>Real-Time Alerting:</strong> Socket.IO broadcasts live urgent blood requests and notifications to connected clients alongside district and blood-group filtering across all 25 districts.</li>
-  <li><strong>Eligibility Rule Engine:</strong> Computes indicative donor eligibility from last donation date (&ge; 4 months threshold) with clear medical disclaimers and inline validation.</li>
-</ul>
-</details>
-
----
-
-### 5. E-Rail Lanka — Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
+### 4. E-Rail Lanka — Railway Payment, Strategy Pricing &amp; PDF Receipt Module
 
 <p>
   <a href="https://github.com/arudkumaran19/erail-lanka">
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Ferail--lanka-D97706?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/erail-lanka" />
   </a>
   <img src="https://img.shields.io/badge/Domain-Transport_%26_Design_Patterns-0284C7?style=flat-square" alt="Domain: Transport and Design Patterns" />
-  <img src="https://img.shields.io/badge/Stack-Java_21_%2B_Spring_Boot_3.2.5-1E293B?style=flat-square" alt="Java 21 and Spring Boot 3.2.5" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered_Module-1E293B?style=flat-square" alt="Scope: Solo Engineered Module" />
 </p>
 
 <img src="./assets/card-erail-lanka.svg" width="100%" alt="E-Rail Lanka — Railway Payment, Strategy Pricing and PDF Receipt Engine Header" />
 
-**Problem &amp; Highlights:** Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment lifecycles, and customer PDF receipts. Implements the **Strategy Design Pattern** (`PricingStrategy` with Standard, Discount, Holiday, and Premium pricing strategies orchestrated by `PricingContext`), **OpenPDF** receipt generation (`ReceiptPdfService`), sales/refund reporting DTOs, and **Microsoft SQL Server** persistence via Spring Data JPA.
+**Problem &amp; Highlights:** Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment lifecycles, and customer PDF receipts. Solo-engineered payment and user management module built on **Spring Boot 3.2.5 (Java 21)** and **Microsoft SQL Server**, implementing the **Strategy Design Pattern** (`PricingStrategy` with Standard, Discount, Holiday, and Premium pricing strategies orchestrated by `PricingContext`), **OpenPDF** receipt generation (`ReceiptPdfService`), and sales/refund reporting DTOs.
 
 - **Stack:** `Java 21` · `Spring Boot 3.2.5` · `Spring Data JPA` · `Microsoft SQL Server` · `OpenPDF` · `HTML5 / CSS3 / JS`
 
@@ -218,19 +191,19 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 6. PedalPower — Bike Rental &amp; Ride-Sharing Platform
+### 5. PedalPower — Bike Rental &amp; Ride-Sharing Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/pedalpower">
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Fpedalpower-059669?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/pedalpower" />
   </a>
   <img src="https://img.shields.io/badge/Domain-Mobility_%26_Custom_DSA-2563EB?style=flat-square" alt="Domain: Mobility and Custom DSA" />
-  <img src="https://img.shields.io/badge/Stack-Java_17_%2B_Spring_Boot_3.4.5-1E293B?style=flat-square" alt="Java 17 and Spring Boot 3.4.5" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/card-pedalpower.svg" width="100%" alt="PedalPower — Bike Rental and Ride-Sharing Platform Header" />
 
-**Problem &amp; Highlights:** Coordinates fleet availability, rider tiers, driver dispatch, and booking priorities in a self-contained Spring Boot MVC application. Features polymorphic OOP models (`Bike` → `ElectricBike` / `ManualBike`; `User` → `NormalUser` / `PremiumUser`) paired with custom from-scratch data structures (`CustomQueue<T>`, `CustomSorter`, `RequestSorter`) for FIFO and priority-ordered request handling.
+**Problem &amp; Highlights:** Coordinates fleet availability, rider tiers, driver dispatch, and booking priorities in a self-contained Spring Boot MVC application. Solo-engineered with polymorphic OOP models (`Bike` → `ElectricBike` / `ManualBike`; `User` → `NormalUser` / `PremiumUser`) paired with custom from-scratch data structures (`CustomQueue<T>`, `CustomSorter`, `RequestSorter`) for FIFO and priority-ordered request handling.
 
 - **Stack:** `Java 17` · `Spring Boot 3.4.5` · `Spring Web MVC` · `Thymeleaf` · `Custom DSA` · `Maven`
 
@@ -245,14 +218,39 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
+### 6. Biochem Metabolic Atlas — Interactive Spaced-Repetition SPA
+
+<p>
+  <a href="https://github.com/arudkumaran19/biochem-metabolic-atlas">
+    <img src="https://img.shields.io/badge/Repository-biochem--metabolic--atlas-0D9488?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/biochem-metabolic-atlas" />
+  </a>
+  <img src="https://img.shields.io/badge/Domain-EdTech_%26_Cognitive_Learning-8B5CF6?style=flat-square" alt="Domain: EdTech and Cognitive Learning" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square" alt="Scope: Solo Engineered" />
+</p>
+
+<img src="./assets/card-metabolic-atlas.svg" width="100%" alt="Biochem Metabolic Atlas — Interactive Spaced-Repetition Learning SPA Header" />
+
+**Problem &amp; Highlights:** Helps life-science students master complex metabolic pathways (glycolysis, TCA cycle, beta-oxidation, urea cycle) with active recall and zero installation friction—even running directly via `file://`. Solo-engineered Vanilla JS SPA (`121.8 KB` JS) combining structured clinical datasets with an SM-2 spaced repetition scheduler (`Again / Hard / Good / Easy`), cellular compartment explorer, and schema-safe `localStorage` mastery/streak persistence.
+
+- **Stack:** `JavaScript (ES6)` · `HTML5` · `CSS3` · `SM-2 Spaced Repetition` · `LocalStorage`
+
+<details>
+<summary><strong>Expand Learning Engine &amp; State Design</strong></summary>
+<br />
+<ul>
+  <li><strong>SM-2 Scheduling Engine:</strong> Calculates per-card ease factors and review intervals dynamically across flashcard decks and weak-topic diagnostics.</li>
+  <li><strong>Zero-Build Portability:</strong> Structured plain-script data modules (<code>pathways.js</code>, <code>questions.js</code>, <code>clinicalCases.js</code>, <code>memoryHooks.js</code>, <code>flashcards.js</code>) with forward-compatible state merging.</li>
+</ul>
+</details>
+
+---
+
 ## Additional Projects
 
 | Project | Domain &amp; Engineering Summary | Link / Status |
 | :--- | :--- | :--- |
-| **TechLoom Commerce Suite** | Dual isolated commerce monorepo (POS + E-Commerce precursor) with live Vercel deployments ([POS](https://pos-ecommerce-systems.vercel.app/) · [Storefront](https://pos-ecommerce-systems-zb3q.vercel.app/)). | [arudkumaran19/pos-ecommerce-systems](https://github.com/arudkumaran19/pos-ecommerce-systems) |
-| **Biochem Metabolic Atlas** | Zero-build Vanilla JS SPA (`121.8 KB` JS) featuring an SM-2 spaced-repetition scheduler, compartment explorer, clinical cases, and offline `file://` persistence. | [arudkumaran19/biochem-metabolic-atlas](https://github.com/arudkumaran19/biochem-metabolic-atlas) |
-| **REVALORIS Starter Scaffold** | Contract-first MVP engineering scaffold aligning an AI B2B circular-materials marketplace around canonical JSON Schemas, FastAPI + Vite + Supabase boundaries, and AI safety specs. | `Private Repository` |
-| **IT3012 Pacman Search Algorithms** | Collaborative Python AI coursework implementing foundational graph search algorithms (contributed DFS and BFS solutions via PR #4). | [IT24103156/IT3012-Pacman-Search-Algorithms](https://github.com/IT24103156/IT3012-Pacman-Search-Algorithms) |
+| **Dual POS &amp; E-Commerce Architecture** | Solo-engineered (`25` commits) decoupled commerce systems contrasting terminal POS speed and public internet e-commerce security ([POS Demo](https://pos-ecommerce-systems.vercel.app/) · [Storefront Demo](https://pos-ecommerce-systems-zb3q.vercel.app/)). | [arudkumaran19/pos-ecommerce-systems](https://github.com/arudkumaran19/pos-ecommerce-systems) |
+| **REVALORIS Starter Scaffold** | Solo-initialized (`2` commits) contract-first MVP scaffold defining canonical JSON Schemas, FastAPI + Vite + Supabase boundaries, and AI safety specifications. | `Private Repository` |
 
 ---
 
@@ -285,10 +283,10 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Backend &amp; Real-Time</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="30" />
+          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet&theme=dark" alt="FastAPI, Spring Boot, .NET 8" height="30" />
         </a>
         <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D97706?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2.0" height="30" />
-        <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-0284C7?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO and SignalR" height="30" />
+        <img src="https://img.shields.io/badge/SignalR-0284C7?style=for-the-badge&logo=dotnet&logoColor=white" alt="SignalR" height="30" />
       </td>
     </tr>
     <tr>
@@ -304,7 +302,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Databases &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB" height="30" />
+          <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" height="30" />
         </a>
         <img src="https://img.shields.io/badge/MS_SQL_Server-B45309?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" height="30" />
         <img src="https://img.shields.io/badge/Argon2id_%2F_bcrypt_%2F_SHA--256-047857?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Argon2id, bcrypt, and SHA-256" height="30" />
