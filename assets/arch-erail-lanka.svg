@@ -1,45 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="100%" role="img" aria-label="E-Rail Lanka Spring Boot Strategy Pricing and OpenPDF Architecture">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="100%" role="img" aria-label="E-Rail Lanka Spring Boot Strategy Pricing and OpenPDF Architecture">
   <defs>
     <clipPath id="er-arch-clip">
-      <rect x="1" y="1" width="898" height="183" rx="12" />
+      <rect x="1" y="1" width="898" height="224" rx="12" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#er-arch-clip)">
-    <rect x="1" y="1" width="898" height="183" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="224" fill="#090D16" />
     <rect x="1" y="1" width="898" height="3.5" fill="#F59E0B" />
-    <text x="24" y="29" fill="#FCD34D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.7">
-      PAYMENT &amp; STRATEGY PRICING ENGINE // ERAIL-LANKA (JAVA 21 + SPRING BOOT)
+
+    <!-- Integrated Project Icon + Header -->
+    <g transform="translate(20, 16)">
+      <rect x="0" y="0" width="46" height="46" rx="10" fill="#111827" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.4" />
+      <rect x="13" y="10" width="20" height="20" rx="4" fill="#090D16" stroke="#F59E0B" stroke-width="1.7" />
+      <path d="M17 16 H29 M17 21 H29 M18 30 L14 36 M28 30 L32 36 M16 33 H30" stroke="#38BDF8" stroke-width="1.7" stroke-linecap="round" />
+      <circle cx="18" cy="26" r="1.5" fill="#FCD34D" />
+      <circle cx="28" cy="26" r="1.5" fill="#FCD34D" />
+    </g>
+    <text x="80" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700">
+      E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
     </text>
+    <text x="80" y="54" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      <tspan fill="#FCD34D">TRANSPORT BACKEND</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#38BDF8">JAVA 21 + SPRING BOOT 3.2.5</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#CBD5E1">Strategy Pricing, SQL Server &amp; OpenPDF</tspan>
+    </text>
+    <line x1="20" y1="74" x2="880" y2="74" stroke="#1E293B" stroke-width="1" />
 
-    <rect x="24" y="48" width="188" height="112" rx="9" fill="#111827" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" />
-    <text x="118" y="76" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">REST + Web UI</text>
-    <text x="118" y="98" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Payment &amp; Pricing APIs</text>
-    <text x="118" y="116" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">User &amp; Role Portal</text>
-    <text x="118" y="138" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10.5">HTML5 &#183; CSS3 &#183; Vanilla JS</text>
+    <!-- Architecture Diagram -->
+    <rect x="24" y="90" width="188" height="112" rx="9" fill="#111827" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="118" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">REST + Web UI</text>
+    <text x="118" y="140" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Payment &amp; Pricing APIs</text>
+    <text x="118" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">User &amp; Role Portal</text>
+    <text x="118" y="180" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10.5">HTML5 &#183; CSS3 &#183; Vanilla JS</text>
 
-    <rect x="248" y="48" width="222" height="112" rx="9" fill="#451A03" fill-opacity="0.4" stroke="#F59E0B" stroke-width="1.4" />
-    <text x="359" y="76" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Strategy Pricing Engine</text>
-    <text x="359" y="98" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="10.5">PricingStrategy + Context</text>
-    <text x="359" y="116" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Standard &#183; Discount &#183; Holiday</text>
-    <text x="359" y="138" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, monospace" font-size="10.5">Premium &#183; Class 1 / 2 / 3</text>
+    <rect x="248" y="90" width="222" height="112" rx="9" fill="#451A03" fill-opacity="0.4" stroke="#F59E0B" stroke-width="1.4" />
+    <text x="359" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Strategy Pricing Engine</text>
+    <text x="359" y="140" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="10.5">PricingStrategy + Context</text>
+    <text x="359" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Standard &#183; Discount &#183; Holiday</text>
+    <text x="359" y="180" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, monospace" font-size="10.5">Premium &#183; Class 1 / 2 / 3</text>
 
-    <rect x="506" y="48" width="182" height="112" rx="9" fill="#111827" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.2" />
-    <text x="597" y="76" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Receipts &amp; Reports</text>
-    <text x="597" y="98" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="10.5">OpenPDF Ticket PDF</text>
-    <text x="597" y="116" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Sales &amp; Refund DTOs</text>
-    <text x="597" y="138" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">PaymentState Tracking</text>
+    <rect x="506" y="90" width="182" height="112" rx="9" fill="#111827" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="597" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Receipts &amp; Reports</text>
+    <text x="597" y="140" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="10.5">OpenPDF Ticket PDF</text>
+    <text x="597" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Sales &amp; Refund DTOs</text>
+    <text x="597" y="180" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">PaymentState Tracking</text>
 
-    <rect x="724" y="48" width="152" height="112" rx="9" fill="#111827" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.2" />
-    <text x="800" y="80" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">MS SQL Server</text>
-    <text x="800" y="102" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Spring Data JPA</text>
-    <text x="800" y="124" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5">HikariCP &#183; RBAC Users</text>
+    <rect x="724" y="90" width="152" height="112" rx="9" fill="#111827" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="800" y="122" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">MS SQL Server</text>
+    <text x="800" y="144" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Spring Data JPA</text>
+    <text x="800" y="166" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5">HikariCP &#183; RBAC Users</text>
 
     <g stroke-width="1.6" fill="none">
-      <path d="M212 104 L248 104" stroke="#38BDF8" />
-      <path d="M470 104 L506 104" stroke="#F59E0B" />
-      <path d="M688 104 L724 104" stroke="#3B82F6" />
+      <path d="M212 146 L248 146" stroke="#38BDF8" />
+      <path d="M470 146 L506 146" stroke="#F59E0B" />
+      <path d="M688 146 L724 146" stroke="#3B82F6" />
     </g>
   </g>
-  <rect x="1" y="1" width="898" height="183" rx="12" fill="none" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="224" rx="12" fill="none" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.3" />
 </svg>

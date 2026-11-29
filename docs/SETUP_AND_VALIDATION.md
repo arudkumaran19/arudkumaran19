@@ -16,13 +16,14 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 │   ├── about-focus-strip.svg           # 4-pillar About Me focus strip
 │   ├── what-i-do-cards.svg             # 5 color-coded engineering capability cards
 │   ├── footer-banner.svg               # Multi-stop closing statement banner
-│   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph diagram
-│   ├── arch-canopiq.svg                # CANOPIQ hybrid Rust/Java/PyTorch architecture diagram
-│   ├── arch-pos-inventory.svg          # POS & Inventory concurrency/audit flow diagram
-│   ├── arch-ecommerce-platform.svg     # E-Commerce Platform storefront/admin/idempotency flow
-│   ├── arch-lifedrop.svg               # LifeDrop MERN + Socket.IO architecture diagram
-│   ├── arch-erail-lanka.svg            # E-Rail Lanka Strategy pricing & OpenPDF diagram
-│   └── arch-pedalpower.svg             # PedalPower MVC & custom DSA diagram
+│   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph icon & diagram
+│   ├── arch-canopiq.svg                # CANOPIQ hybrid Rust/Java/PyTorch icon & diagram
+│   ├── arch-urbanflow-ai.svg           # UrbanFlow AI 2-person mobility ML icon & diagram
+│   ├── arch-pos-inventory.svg          # POS & Inventory concurrency/audit icon & diagram
+│   ├── arch-ecommerce-platform.svg     # E-Commerce Platform storefront/idempotency icon & diagram
+│   ├── arch-lifedrop.svg               # LifeDrop MERN + Socket.IO icon & diagram
+│   ├── arch-erail-lanka.svg            # E-Rail Lanka Strategy pricing & OpenPDF icon & diagram
+│   └── arch-pedalpower.svg             # PedalPower MVC & custom DSA icon & diagram
 ├── docs/
 │   └── SETUP_AND_VALIDATION.md         # Maintenance & fallback reference
 └── README.md                           # Unified multi-accent interactive profile README
@@ -66,8 +67,8 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 
 ## 5. Verification Checklist
 
-- [x] Recent repositories (`CANOPIQ`, `ecommerce-platform`) audited from source and featured with unified architecture diagrams
-- [x] All 7 featured projects share one cohesive `900px` dark-charcoal SVG architecture design system
+- [x] Recent repositories (`CANOPIQ`, `ecommerce-platform`, `Sheha-75/UrbanFlow_AI`) audited from source and featured with unified architecture diagrams and collaboration/scope accuracy
+- [x] All 8 featured projects share one cohesive `900px` dark-charcoal SVG architecture design system with integrated domain-specific project SVG icons
 - [x] `arudkumaranv@gmail.com` and `https://www.linkedin.com/in/arudkumaran-vengadeswaran` configured
 - [x] Aserona Platform and CANOPIQ showcased cleanly as private architectural case studies without exposing private URLs
 - [x] Privacy and scope exclusions verified across README, assets, and migrated repos

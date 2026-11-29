@@ -132,7 +132,36 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 3. Unified Multi-Outlet POS &amp; Inventory Platform
+### 3. UrbanFlow AI: Urban Mobility Analytics &amp; Predictive Operations
+
+<p>
+  <a href="https://github.com/Sheha-75/UrbanFlow_AI">
+    <img src="https://img.shields.io/badge/Repository-Sheha--75%2FUrbanFlow__AI-0891B2?style=flat-square&logo=github&logoColor=white" alt="Repository: Sheha-75/UrbanFlow_AI" />
+  </a>
+  <img src="https://img.shields.io/badge/Domain-Urban_Mobility_%26_ML_Analytics-8B5CF6?style=flat-square" alt="Domain: Urban Mobility and ML Analytics" />
+  <img src="https://img.shields.io/badge/Event-SLIIT_Codefest_Datathon_2026-F59E0B?style=flat-square" alt="SLIIT Codefest Datathon 2026" />
+  <img src="https://img.shields.io/badge/Team-2--Person_Collaboration_(Team_Noesis)-1E293B?style=flat-square" alt="2-Person Team Collaboration: Team Noesis" />
+</p>
+
+<img src="./assets/arch-urbanflow-ai.svg" width="100%" alt="UrbanFlow AI Mobility Analytics and Predictive Operations Platform Architecture Diagram" />
+
+**Problem &amp; Solution:** City transport operators need reliable fare estimation, trip duration forecasting, and zone-level demand insights across millions of noisy trip records. Co-engineered in a **2-person team (`Team Noesis`)** for the **SLIIT Codefest Datathon 2026**, **UrbanFlow AI** pairs a chunked `48.6M`-trip data quality and `HistGradientBoostingRegressor` ML pipeline across `265` taxi zones with a **FastAPI** operational API and an interactive **React + TypeScript + Leaflet** dashboard.
+
+- **Stack:** `Python` · `Scikit-learn 1.5` · `Pandas` · `NumPy` · `PyArrow` · `FastAPI` · `React` · `TypeScript` · `Leaflet` · `Recharts` · `Pytest`
+
+<details>
+<summary><strong>Expand ML Pipeline &amp; Full-Stack Deep-Dive:</strong> 48.6M-Record Audit, Gradient Boosting &amp; Operations UI</summary>
+<br />
+<ul>
+  <li><strong>Chunked Data Quality &amp; Zone Joins:</strong> Processed <code>~4.9 GB</code> across 12 monthly files (<code>48.6M</code> records) joined with <code>265</code> zones (<code>src/data_quality.py</code>, <code>src/taxi_zone.py</code>), auditing negative/zero durations, Provider 7 anomalies, and <code>&gt;100 mph</code> outliers without destroying valid financial/zone rows.</li>
+  <li><strong>Leakage-Safe Predictive Models:</strong> Trained three <code>HistGradientBoostingRegressor</code> models excluding post-trip targets: Base Fare (Test <code>MAE 3.9314</code>, <code>R&sup2; 0.7944</code>), <code>log1p</code>-transformed ETA (Test <code>MAE 4.1480 min</code>), and chronological lagged <code>24-72h</code> Zone Demand (Test <code>MAE 22.5144 trips/hr</code>, <code>R&sup2; 0.9394</code>).</li>
+  <li><strong>API &amp; Interactive Console:</strong> Exposed 7 FastAPI routers (<code>dashboard</code>, <code>zones</code>, <code>flows</code>, <code>demand</code>, <code>prediction</code>, <code>allocation</code>, <code>models</code>) with <code>pytest</code>/<code>httpx</code> tests, driving a 7-page React + Leaflet + Recharts operations console.</li>
+</ul>
+</details>
+
+---
+
+### 4. Unified Multi-Outlet POS &amp; Inventory Platform
 
 <p>
   <a href="https://artisan-cafe-pos.vercel.app">
@@ -163,7 +192,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 4. E-Commerce Platform: Hardened Storefront &amp; Admin Console
+### 5. E-Commerce Platform: Hardened Storefront &amp; Admin Console
 
 <p>
   <a href="https://github.com/arudkumaran19/ecommerce-platform">
@@ -192,7 +221,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 5. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
+### 6. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/lifedrop">
@@ -219,7 +248,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 6. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
+### 7. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
 
 <p>
   <a href="https://github.com/arudkumaran19/erail-lanka">
@@ -247,7 +276,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 7. PedalPower: Bike Rental &amp; Ride-Sharing Platform
+### 8. PedalPower: Bike Rental &amp; Ride-Sharing Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/pedalpower">

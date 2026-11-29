@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="100%" role="img" aria-label="UrbanFlow AI Mobility Analytics and Predictive Operations Platform Architecture">
+  <defs>
+    <clipPath id="urbanflow-clip">
+      <rect x="1" y="1" width="898" height="224" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#urbanflow-clip)">
+    <rect x="1" y="1" width="898" height="224" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="3.5" fill="#06B6D4" />
+
+    <!-- Integrated Project Icon + Header -->
+    <g transform="translate(20, 16)">
+      <rect x="0" y="0" width="46" height="46" rx="10" fill="#111827" stroke="#06B6D4" stroke-opacity="0.65" stroke-width="1.4" />
+      <path d="M10 31 C16 20, 26 28, 35 14" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" />
+      <rect x="23" y="31" width="3.5" height="6" rx="1" fill="#8B5CF6" />
+      <rect x="28.5" y="27" width="3.5" height="10" rx="1" fill="#38BDF8" />
+      <rect x="34" y="23" width="3.5" height="14" rx="1" fill="#14B8A6" />
+      <circle cx="10.5" cy="31" r="2.8" fill="#F8FAFC" stroke="#06B6D4" stroke-width="1.4" />
+      <circle cx="22.5" cy="23.5" r="2.6" fill="#090D16" stroke="#22D3EE" stroke-width="1.4" />
+      <circle cx="35" cy="14" r="3" fill="#A78BFA" stroke="#090D16" stroke-width="1.2" />
+    </g>
+    <text x="80" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700">
+      UrbanFlow AI: Urban Mobility Analytics &amp; Predictive Operations
+    </text>
+    <text x="80" y="54" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      <tspan fill="#22D3EE">2-PERSON TEAM (TEAM NOESIS)</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#C4B5FD">SCIKIT-LEARN + FASTAPI</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#CBD5E1">48.6M Trips, 265 Zones &amp; Leaflet UI</tspan>
+    </text>
+    <line x1="20" y1="74" x2="880" y2="74" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Pipeline Nodes -->
+    <rect x="24" y="90" width="190" height="112" rx="9" fill="#111827" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="119" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Data Quality Pipeline</text>
+    <text x="119" y="140" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="10.5">48.6M Trips (4.9 GB)</text>
+    <text x="119" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Chunked Anomaly Audits</text>
+    <text x="119" y="180" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="10.5">265 Taxi Zones &#183; OD Flows</text>
+
+    <rect x="252" y="90" width="214" height="112" rx="9" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.5" />
+    <text x="359" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">HistGradientBoosting ML</text>
+    <text x="359" y="140" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10.5">Fare (R2 0.79) &#183; ETA (log1p)</text>
+    <text x="359" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">24-72h Demand (R2 0.94)</text>
+    <text x="359" y="180" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="10.5">Chronological Lag Splits</text>
+
+    <rect x="504" y="90" width="180" height="112" rx="9" fill="#083344" fill-opacity="0.5" stroke="#06B6D4" stroke-width="1.4" />
+    <text x="594" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">FastAPI Service</text>
+    <text x="594" y="140" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="10.5">7 Operational Routers</text>
+    <text x="594" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Inference &amp; Allocation</text>
+    <text x="594" y="180" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="10.5">Pytest + HTTPX Verified</text>
+
+    <rect x="722" y="90" width="154" height="112" rx="9" fill="#111827" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="799" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">React + TS UI</text>
+    <text x="799" y="140" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5">Leaflet Zone Maps</text>
+    <text x="799" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Recharts Forecasts</text>
+    <text x="799" y="180" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="10.5">7 Command Views</text>
+
+    <g stroke-width="1.6" fill="none">
+      <path d="M214 146 L252 146" stroke="#06B6D4" />
+      <path d="M466 146 L504 146" stroke="#8B5CF6" />
+      <path d="M684 146 L722 146" stroke="#3B82F6" />
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="224" rx="12" fill="none" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.3" />
+</svg>
