@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="100%" role="img" aria-label="PedalPower Spring Boot MVC and Custom DSA Architecture">
+  <defs>
+    <clipPath id="pp-arch-clip">
+      <rect x="1" y="1" width="898" height="183" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pp-arch-clip)">
+    <rect x="1" y="1" width="898" height="183" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="3.5" fill="#10B981" />
+    <text x="24" y="29" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.7">
+      MVC &amp; CUSTOM DSA ARCHITECTURE // PEDALPOWER (JAVA 17 + SPRING BOOT)
+    </text>
+
+    <rect x="24" y="48" width="190" height="112" rx="9" fill="#111827" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="119" y="76" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Thymeleaf Portals</text>
+    <text x="119" y="98" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Rider &amp; Driver Views</text>
+    <text x="119" y="116" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Fleet &amp; Admin Dashboards</text>
+    <text x="119" y="138" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="10.5">Spring Web MVC</text>
+
+    <rect x="250" y="48" width="218" height="112" rx="9" fill="#064E3B" fill-opacity="0.35" stroke="#10B981" stroke-width="1.4" />
+    <text x="359" y="76" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Polymorphic Domain</text>
+    <text x="359" y="98" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5">Bike &#8594; Electric / Manual</text>
+    <text x="359" y="116" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">User &#8594; Normal / Premium</text>
+    <text x="359" y="138" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="10.5">Rides &#183; Drivers &#183; Feedback</text>
+
+    <rect x="504" y="48" width="184" height="112" rx="9" fill="#111827" stroke="#3B82F6" stroke-opacity="0.6" stroke-width="1.3" />
+    <text x="596" y="76" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Custom DSA Engine</text>
+    <text x="596" y="98" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5">CustomQueue&lt;T&gt; FIFO</text>
+    <text x="596" y="116" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">CustomSorter &amp; Priority</text>
+    <text x="596" y="138" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="10.5">Zero External Queue Libs</text>
+
+    <rect x="724" y="48" width="152" height="112" rx="9" fill="#111827" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="800" y="80" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">File Persistence</text>
+    <text x="800" y="102" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Structured Data Store</text>
+    <text x="800" y="124" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10.5">Spring Services Layer</text>
+
+    <g stroke-width="1.6" fill="none">
+      <path d="M214 104 L250 104" stroke="#22D3EE" />
+      <path d="M468 104 L504 104" stroke="#10B981" />
+      <path d="M688 104 L724 104" stroke="#3B82F6" />
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="183" rx="12" fill="none" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.3" />
+</svg>

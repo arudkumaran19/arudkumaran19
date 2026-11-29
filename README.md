@@ -6,7 +6,7 @@
 <br /><br />
 
 <a href="https://github.com/arudkumaran19">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3100&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&height=40&lines=AI+Engineer+%26+Multi-Agent+Systems+Builder;Full-Stack+Developer+(FastAPI+%C2%B7+.NET+8+%C2%B7+React);Designing+Concurrency-Safe+%26+Intelligent+Products;BSc+IT+(AI)+%2B+Food+Production+%26+Tech+Management" alt="Animated typing introduction of Arudkumaran Vengadeswaran" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3100&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=40&lines=AI+Engineer+%26+Multi-Agent+Systems+Builder;Full-Stack+%26+Systems+Developer+(Rust+%C2%B7+Java+%C2%B7+Python);Designing+Concurrency-Safe+%26+Intelligent+Products;BSc+IT+(AI)+%2B+Food+Production+%26+Tech+Management" alt="Animated typing introduction of Arudkumaran Vengadeswaran" />
 </a>
 
 <p>
@@ -74,7 +74,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ## Featured Projects
 
-> Click **Live Demo** to test deployed applications directly, or open any expandable **Architecture &amp; Engineering Deep-Dive** drawer below to inspect database design, concurrency guarantees, and API internals.
+> Every featured project below follows a unified architectural blueprint grounded directly in implemented source code. Expand any **Architecture &amp; Engineering Deep-Dive** drawer for database design, concurrency controls, and API internals.
 
 <br />
 
@@ -105,7 +105,34 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 2. Unified Multi-Outlet POS &amp; Inventory Platform
+### 2. CANOPIQ: Global Agricultural Intelligence Platform
+
+<p>
+  <img src="https://img.shields.io/badge/Visibility-Private_Repository-1E293B?style=flat-square&logo=github&logoColor=34D399" alt="Private Repository" />
+  <img src="https://img.shields.io/badge/Domain-AgriTech_%2B_Computer_Vision-10B981?style=flat-square" alt="Domain: AgriTech and Computer Vision" />
+  <img src="https://img.shields.io/badge/Status-Active_Development_(Phase_3)-F59E0B?style=flat-square" alt="Active Development Phase 3" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
+</p>
+
+<img src="./assets/arch-canopiq.svg" width="100%" alt="CANOPIQ Hybrid Rust, Java, Python AI and Supabase Architecture Diagram" />
+
+**Problem &amp; Solution:** Crop disease diagnostics and farmer-advisory workflows require strict image validation, leakage-free ML datasets, traceable expert escalation, and fail-closed predictions. **CANOPIQ** is an active-development hybrid platform combining a **Java 21 / Spring Boot 3.5** modular core, a **Rust (`Axum` + `Tokio`)** media inspector, and a **Python / FastAPI / PyTorch / OpenCV** AI and dataset-provenance pipeline targeting **Supabase**, **React 19**, and **Flutter**.
+
+- **Stack:** `Java 21 (Spring Boot 3.5)` · `Rust (Axum, Tokio)` · `Python (FastAPI, PyTorch, OpenCV)` · `Pandas` · `NumPy` · `Scikit-learn` · `Flyway` · `React 19` · `Flutter` · `Docker`
+
+<details>
+<summary><strong>Expand Architecture &amp; Engineering Deep-Dive:</strong> Hybrid Rust/Java/Python Boundaries &amp; Phase 3 Data Pipeline</summary>
+<br />
+<ul>
+  <li><strong>Java Orchestrator &amp; Security Core:</strong> 14 modular domain packages (<code>crop</code>, <code>diagnosis</code>, <code>expert</code>, <code>farm</code>, <code>recommendation</code>, <code>audit</code>) with Flyway SQL migrations, fail-closed OAuth2 JWT security, and <code>X-Correlation-ID</code> request tracing.</li>
+  <li><strong>Rust Media &amp; Batch Inspector:</strong> Dedicated <code>canopiq-media-inspector</code> HTTP service and batch CLI verifying image magic bytes, header dimensions, pixel bounds, and SHA-256 checksums without duplicating Java business logic.</li>
+  <li><strong>Dataset Provenance &amp; Fail-Closed AI:</strong> Phase 3 pipeline audited 196,206 raw images down to 59,557 clean candidates with SHA-256 deduplication, canonical label mapping, EDA, and leakage-safe splitting; inference contracts return fail-closed <code>503 model_unavailable</code> until trained models pass evaluation gates.</li>
+</ul>
+</details>
+
+---
+
+### 3. Unified Multi-Outlet POS &amp; Inventory Platform
 
 <p>
   <a href="https://artisan-cafe-pos.vercel.app">
@@ -136,7 +163,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 3. E-Commerce Platform: Hardened Storefront &amp; Admin Console
+### 4. E-Commerce Platform: Hardened Storefront &amp; Admin Console
 
 <p>
   <a href="https://github.com/arudkumaran19/ecommerce-platform">
@@ -165,7 +192,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 4. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
+### 5. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/lifedrop">
@@ -175,14 +202,14 @@ Working across intelligent computing and physical production systems gives me a 
   <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
-<img src="./assets/card-lifedrop.svg" width="100%" alt="LifeDrop: Voluntary Blood Donor and Urgent Request Platform Header" />
+<img src="./assets/arch-lifedrop.svg" width="100%" alt="LifeDrop MERN and Socket.IO Real-Time Blood Donor Architecture Diagram" />
 
 **Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media posts. I solo-engineered **LifeDrop** end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts, complete with JWT authentication, real-time notifications, and automated donor eligibility checks.
 
 - **Stack:** `MongoDB` · `Express.js` · `React 18` · `Node.js` · `Socket.IO` · `JWT` · `Vite`
 
 <details>
-<summary><strong>Expand Features &amp; Full-Stack Architecture</strong></summary>
+<summary><strong>Expand Architecture &amp; Full-Stack Deep-Dive:</strong> Real-Time Alerts, Eligibility &amp; District Matching</summary>
 <br />
 <ul>
   <li><strong>End-to-End Platform Modules:</strong> Engineered donor registration with Sri Lankan phone validation, blood-group &times; district donor discovery, urgency-ranked hospital request feeds (<code>Critical &gt; Urgent &gt; Normal</code>), and profile/auth flows.</li>
@@ -192,7 +219,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 5. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
+### 6. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
 
 <p>
   <a href="https://github.com/arudkumaran19/erail-lanka">
@@ -203,14 +230,14 @@ Working across intelligent computing and physical production systems gives me a 
   <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
-<img src="./assets/card-erail-lanka.svg" width="100%" alt="E-Rail Lanka: Railway Payment, Strategy Pricing and PDF Receipt Engine Header" />
+<img src="./assets/arch-erail-lanka.svg" width="100%" alt="E-Rail Lanka Spring Boot Strategy Pricing and OpenPDF Architecture Diagram" />
 
-**Problem &amp; Highlights:** Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment lifecycles, and customer PDF receipts. Solo-engineered on **Spring Boot 3.2.5 (Java 21)** and **Microsoft SQL Server**, implementing the **Strategy Design Pattern** (`PricingStrategy` with Standard, Discount, Holiday, and Premium strategies orchestrated by `PricingContext`), **OpenPDF** receipt generation (`ReceiptPdfService`), sales/refund reporting DTOs, and role-based user management.
+**Problem &amp; Solution:** Railway ticketing requires extensible fare calculation across classes and seasonal rules, auditable payment lifecycles, and customer PDF receipts. Solo-engineered on **Spring Boot 3.2.5 (Java 21)** and **Microsoft SQL Server**, implementing the **Strategy Design Pattern** (`PricingStrategy` with Standard, Discount, Holiday, and Premium strategies orchestrated by `PricingContext`), **OpenPDF** receipt generation (`ReceiptPdfService`), sales/refund reporting DTOs, and role-based user management.
 
 - **Stack:** `Java 21` · `Spring Boot 3.2.5` · `Spring Data JPA` · `Microsoft SQL Server` · `OpenPDF` · `HTML5 / CSS3 / JS`
 
 <details>
-<summary><strong>Expand Module Architecture &amp; Pricing Design</strong></summary>
+<summary><strong>Expand Module Architecture &amp; Pricing Design:</strong> Strategy Pattern, PDF Receipts &amp; Analytics</summary>
 <br />
 <ul>
   <li><strong>Strategy Pattern Pricing:</strong> Decouples fare rules behind <code>PricingStrategy</code> and <code>TicketPricingService</code> so seasonal, concession, and class multipliers stay extensible without modifying payment controllers.</li>
@@ -220,7 +247,7 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-### 6. PedalPower: Bike Rental &amp; Ride-Sharing Platform
+### 7. PedalPower: Bike Rental &amp; Ride-Sharing Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/pedalpower">
@@ -231,14 +258,14 @@ Working across intelligent computing and physical production systems gives me a 
   <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
-<img src="./assets/card-pedalpower.svg" width="100%" alt="PedalPower: Bike Rental and Ride-Sharing Platform Header" />
+<img src="./assets/arch-pedalpower.svg" width="100%" alt="PedalPower Spring Boot MVC and Custom DSA Architecture Diagram" />
 
-**Problem &amp; Highlights:** Coordinates fleet availability, rider tiers, driver dispatch, and booking priorities in a self-contained Spring Boot MVC application. Features polymorphic OOP models (`Bike` → `ElectricBike` / `ManualBike`; `User` → `NormalUser` / `PremiumUser`) paired with custom from-scratch data structures (`CustomQueue<T>`, `CustomSorter`, `RequestSorter`) for FIFO and priority-ordered request handling.
+**Problem &amp; Solution:** Coordinates fleet availability, rider tiers, driver dispatch, and booking priorities in a self-contained Spring Boot MVC application. Features polymorphic OOP models (`Bike` → `ElectricBike` / `ManualBike`; `User` → `NormalUser` / `PremiumUser`) paired with custom from-scratch data structures (`CustomQueue<T>`, `CustomSorter`, `RequestSorter`) for FIFO and priority-ordered request handling.
 
 - **Stack:** `Java 17` · `Spring Boot 3.4.5` · `Spring Web MVC` · `Thymeleaf` · `Custom DSA` · `Maven`
 
 <details>
-<summary><strong>Expand Domain &amp; DSA Implementation Details</strong></summary>
+<summary><strong>Expand Domain &amp; DSA Implementation Details:</strong> Custom Queue, Sorters &amp; Polymorphic Models</summary>
 <br />
 <ul>
   <li><strong>From-Scratch Data Structures (<code>dsa/</code>):</strong> Implements an array-backed circular <code>CustomQueue&lt;T&gt;</code> and custom sorting routines (<code>CustomSorter</code>, <code>RequestSorter</code>) rather than delegating scheduling to standard library queues.</li>
@@ -269,18 +296,20 @@ Working across intelligent computing and physical production systems gives me a 
       <td width="24%"><strong>Languages</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=py,java,ts,cs,js,dart&theme=dark" alt="Python, Java, TypeScript, C#, JavaScript, Dart" height="30" />
+          <img src="https://skillicons.dev/icons?i=py,java,rust,ts,cs,js,dart&theme=dark" alt="Python, Java, Rust, TypeScript, C#, JavaScript, Dart" height="30" />
         </a>
         <img src="https://img.shields.io/badge/SQL-0D9488?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" height="30" />
       </td>
     </tr>
     <tr>
-      <td><strong>AI &amp; Intelligent Systems</strong></td>
+      <td><strong>AI, ML &amp; Vision</strong></td>
       <td>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV, Scikit-learn" height="30" />
+        </a>
         <img src="https://img.shields.io/badge/LangGraph-6D28D9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" height="30" />
-        <img src="https://img.shields.io/badge/LangChain-7C3AED?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" height="30" />
         <img src="https://img.shields.io/badge/RAG_Pipelines-0F766E?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG Pipelines" height="30" />
-        <img src="https://img.shields.io/badge/Google_Gemini-2563EB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" height="30" />
+        <img src="https://img.shields.io/badge/Pandas_%2F_NumPy-2563EB?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas and NumPy" height="30" />
         <img src="https://img.shields.io/badge/Pydantic_v2-0891B2?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic v2" height="30" />
       </td>
     </tr>
@@ -290,7 +319,8 @@ Working across intelligent computing and physical production systems gives me a 
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="30" />
         </a>
-        <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D97706?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2.0" height="30" />
+        <img src="https://img.shields.io/badge/Axum_%2F_Tokio-B45309?style=for-the-badge&logo=rust&logoColor=white" alt="Rust Axum and Tokio" height="30" />
+        <img src="https://img.shields.io/badge/SQLAlchemy_%2F_Flyway-D97706?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy and Flyway" height="30" />
         <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-0284C7?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO and SignalR" height="30" />
       </td>
     </tr>
@@ -307,7 +337,7 @@ Working across intelligent computing and physical production systems gives me a 
       <td><strong>Databases &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB" height="30" />
+          <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&theme=dark" alt="PostgreSQL, MongoDB, Supabase" height="30" />
         </a>
         <img src="https://img.shields.io/badge/MS_SQL_Server-B45309?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" height="30" />
         <img src="https://img.shields.io/badge/Argon2id_%2F_bcrypt_%2F_SHA--256-047857?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Argon2id, bcrypt, and SHA-256" height="30" />
@@ -319,7 +349,7 @@ Working across intelligent computing and physical production systems gives me a 
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="30" />
         </a>
-        <img src="https://img.shields.io/badge/Pytest-0369A1?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" height="30" />
+        <img src="https://img.shields.io/badge/Pytest_%2F_Cargo_Test-0369A1?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest and Cargo Test" height="30" />
       </td>
     </tr>
   </tbody>
@@ -385,14 +415,14 @@ Working across intelligent computing and physical production systems gives me a 
   <img src="https://img.shields.io/badge/Agentic_AI-6D28D9?style=flat-square" alt="Agentic AI" />
   <img src="https://img.shields.io/badge/LLM_Applications-2563EB?style=flat-square" alt="LLM Applications" />
   <img src="https://img.shields.io/badge/RAG_Evaluation-0D9488?style=flat-square" alt="RAG Evaluation" />
+  <img src="https://img.shields.io/badge/Computer_Vision_%26_PyTorch-10B981?style=flat-square" alt="Computer Vision and PyTorch" />
   <img src="https://img.shields.io/badge/MLOps_%26_Observability-D97706?style=flat-square" alt="MLOps and Observability" />
-  <img src="https://img.shields.io/badge/Intelligent_Automation-059669?style=flat-square" alt="Intelligent Automation" />
   <img src="https://img.shields.io/badge/Production_AI_Systems-E11D48?style=flat-square" alt="Production AI Systems" />
 </p>
 
 - **Agentic AI &amp; Guardrails:** Multi-agent routing policies, tool-permission boundaries, circuit breakers, and human-in-the-loop sign-off.
-- **LLMs &amp; RAG Systems:** Schema-constrained structured outputs, hybrid retrieval, and domain-faithful evaluation suites.
-- **MLOps &amp; Production AI:** Containerized inference, multi-provider failover, telemetry, and deterministic fallback engineering.
+- **Computer Vision &amp; Dataset Provenance:** SHA-256 deduplication, leakage-safe splitting, calibration, and PyTorch evaluation pipelines.
+- **MLOps &amp; Hybrid Systems:** Containerized inference, Rust/Java/Python service boundaries, multi-provider failover, and fail-closed API contracts.
 
 ---
 

@@ -90,21 +90,21 @@
     </text>
 
     <text x="46" y="174" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
-      Architecting multi-agent AI workflows, concurrency-safe APIs, and resilient full-stack products.
+      Architecting multi-agent AI workflows, high-integrity APIs, and resilient full-stack products.
     </text>
 
     <g transform="translate(46, 194)" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">
-      <rect x="0" y="0" width="114" height="22" rx="6" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.6" />
-      <text x="57" y="14.5" text-anchor="middle" fill="#C4B5FD">LANGGRAPH + RAG</text>
+      <rect x="0" y="0" width="128" height="22" rx="6" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.6" />
+      <text x="64" y="14.5" text-anchor="middle" fill="#C4B5FD">LANGGRAPH &#183; PYTORCH</text>
 
-      <rect x="124" y="0" width="132" height="22" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.6" />
-      <text x="190" y="14.5" text-anchor="middle" fill="#93C5FD">FASTAPI &#183; .NET 8</text>
+      <rect x="138" y="0" width="142" height="22" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.6" />
+      <text x="209" y="14.5" text-anchor="middle" fill="#93C5FD">RUST &#183; JAVA &#183; FASTAPI</text>
 
-      <rect x="266" y="0" width="134" height="22" rx="6" fill="#042F2E" stroke="#14B8A6" stroke-opacity="0.6" />
-      <text x="333" y="14.5" text-anchor="middle" fill="#5EEAD4">POSTGRESQL &#183; REACT</text>
+      <rect x="290" y="0" width="134" height="22" rx="6" fill="#042F2E" stroke="#14B8A6" stroke-opacity="0.6" />
+      <text x="357" y="14.5" text-anchor="middle" fill="#5EEAD4">POSTGRESQL &#183; REACT</text>
 
-      <rect x="410" y="0" width="128" height="22" rx="6" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.6" />
-      <text x="474" y="14.5" text-anchor="middle" fill="#FCD34D">SYSTEMS DESIGN</text>
+      <rect x="434" y="0" width="122" height="22" rx="6" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.6" />
+      <text x="495" y="14.5" text-anchor="middle" fill="#FCD34D">SYSTEMS DESIGN</text>
     </g>
 
     <rect x="0" y="236.5" width="900" height="3.5" fill="url(#accent-bar)" />
