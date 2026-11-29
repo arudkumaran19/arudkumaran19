@@ -387,45 +387,34 @@ Working across intelligent computing and physical production systems gives me a 
 
 ## GitHub Analytics
 
+> Live engineering telemetry combining verified public + private repository metrics, uninterrupted commit streaks, 30-day velocity, and animated contribution history.
+
 <div align="center">
 
 <p>
   <a href="https://github.com/arudkumaran19">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=arudkumaran19&show_icons=true&bg_color=090D16&title_color=A78BFA&text_color=E2E8F0&icon_color=14B8A6&border_color=1E293B" alt="GitHub statistics card for arudkumaran19" />
+    <img width="100%" src="./assets/analytics-telemetry.svg" alt="Verified GitHub Engineering Telemetry across 18 Public and Private Repositories" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/arudkumaran19">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=arudkumaran19&show_icons=true&hide_rank=true&hide=stars,issues&custom_title=Public%20Activity%20Snapshot&line_height=38&card_width=445&border_radius=12&bg_color=090D16&title_color=A78BFA&text_color=E2E8F0&icon_color=14B8A6&border_color=1E293B" alt="Public GitHub Activity Snapshot for arudkumaran19" />
   </a>
   &nbsp;
   <a href="https://github.com/arudkumaran19">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arudkumaran19&layout=compact&bg_color=090D16&title_color=2DD4BF&text_color=E2E8F0&border_color=1E293B" alt="Most-used programming languages for arudkumaran19" />
+    <img width="48%" src="https://streak-stats.demolab.com?user=arudkumaran19&background=090D16&border=1E293B&stroke=1E293B&ring=10B981&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=34D399&sideLabels=94A3B8&dates=64748B&border_radius=12&card_width=445" alt="GitHub contribution streak statistics for arudkumaran19" />
   </a>
 </p>
-
-<br />
 
 <p>
   <a href="https://github.com/arudkumaran19">
-    <img width="66%" src="https://streak-stats.demolab.com?user=arudkumaran19&background=090D16&border=1E293B&stroke=1E293B&ring=10B981&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=34D399&sideLabels=94A3B8&dates=64748B" alt="GitHub contribution streak statistics for arudkumaran19" />
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arudkumaran19&bg_color=090D16&color=94A3B8&title_color=2DD4BF&line=14B8A6&point=F59E0B&area=true&area_color=134E4A&border_color=1E293B&radius=12&height=280&custom_title=30-Day%20Contribution%20Velocity" alt="30-Day Contribution Velocity graph for arudkumaran19" />
   </a>
 </p>
 
-<br />
-
 <p>
-  <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arudkumaran19&bg_color=090D16&color=2DD4BF&line=14B8A6&point=F59E0B&area=true&area_color=134E4A&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph for arudkumaran19" />
-  </a>
-</p>
-
-<br />
-
-<p>
-  <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="https://github-profile-trophy-eight.vercel.app/?username=arudkumaran19&theme=onedark&no-bg=true&row=1&column=6" alt="GitHub profile trophies for arudkumaran19" />
-  </a>
-</p>
-
-<br />
-
-<p>
+  <sub><strong>CONTRIBUTION GRID VISUALIZATION</strong> &nbsp;·&nbsp; Automated Daily via GitHub Actions</sub><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arudkumaran19/arudkumaran19/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arudkumaran19/arudkumaran19/output/github-contribution-grid-snake.svg" />

@@ -15,6 +15,7 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 │   ├── hero-banner.svg                 # Charcoal & multi-accent hero banner (violet/blue/teal/amber)
 │   ├── about-focus-strip.svg           # 4-pillar About Me focus strip
 │   ├── what-i-do-cards.svg             # 5 color-coded engineering capability cards
+│   ├── analytics-telemetry.svg         # Verified public + private KPI & polyglot telemetry Bento card
 │   ├── footer-banner.svg               # Multi-stop closing statement banner
 │   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph icon & diagram
 │   ├── arch-canopiq.svg                # CANOPIQ hybrid Rust/Java/PyTorch icon & diagram
@@ -60,7 +61,7 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 | **GitHub Stats & Top Langs** | `https://github-readme-stats.vercel.app` | `https://github-readme-stats-fast.vercel.app` or fork [`anuraghazra/github-readme-stats`](https://github.com/anuraghazra/github-readme-stats) |
 | **Streak Stats** | `https://streak-stats.demolab.com` | Self-host [`DenverCoder1/github-readme-streak-stats`](https://github.com/DenverCoder1/github-readme-streak-stats) |
 | **Activity Graph** | `https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph` | Deploy Cloudflare Worker from [`Ashutosh00710/github-readme-activity-graph`](https://github.com/Ashutosh00710/github-readme-activity-graph) |
-| **Profile Trophies** | `https://github-profile-trophy-eight.vercel.app` | Community mirrors in [`ryo-ma/github-profile-trophy`](https://github.com/ryo-ma/github-profile-trophy) |
+| **Profile Trophies** | Removed (`Newbie`/`0pt` clutter replaced by `./assets/analytics-telemetry.svg`) | Custom Bento telemetry SVG synced with GraphQL metrics |
 | **Contribution Snake** | `.github/workflows/snake.yml` (`output` branch) | Trigger manually via **Actions -> Generate Contribution Snake** |
 
 ---
