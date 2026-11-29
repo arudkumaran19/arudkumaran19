@@ -67,7 +67,7 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 
 ## 5. Verification Checklist
 
-- [x] Recent repositories (`CANOPIQ`, `ecommerce-platform`, `Sheha-75/UrbanFlow_AI`) audited from source and featured with unified architecture diagrams and collaboration/scope accuracy
+- [x] Recent repositories (`CANOPIQ` Phase 6 backend & PostgreSQL 18 RLS, `ecommerce-platform`, `Sheha-75/UrbanFlow_AI`) audited from source and deleted repositories pruned
 - [x] All 8 featured projects share one cohesive `900px` dark-charcoal SVG architecture design system with integrated domain-specific project SVG icons
 - [x] `arudkumaranv@gmail.com` and `https://www.linkedin.com/in/arudkumaran-vengadeswaran` configured
 - [x] Aserona Platform and CANOPIQ showcased cleanly as private architectural case studies without exposing private URLs

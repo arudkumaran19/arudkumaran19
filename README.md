@@ -110,23 +110,23 @@ Working across intelligent computing and physical production systems gives me a 
 <p>
   <img src="https://img.shields.io/badge/Visibility-Private_Repository-1E293B?style=flat-square&logo=github&logoColor=34D399" alt="Private Repository" />
   <img src="https://img.shields.io/badge/Domain-AgriTech_%2B_Computer_Vision-10B981?style=flat-square" alt="Domain: AgriTech and Computer Vision" />
-  <img src="https://img.shields.io/badge/Status-Active_Development_(Phase_3)-F59E0B?style=flat-square" alt="Active Development Phase 3" />
+  <img src="https://img.shields.io/badge/Status-Phase_6_Backend_Complete-059669?style=flat-square" alt="Status: Phase 6 Backend Complete" />
   <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-canopiq.svg" width="100%" alt="CANOPIQ Hybrid Rust, Java, Python AI and Supabase Architecture Diagram" />
 
-**Problem &amp; Solution:** Crop disease diagnostics and farmer-advisory workflows require strict image validation, leakage-free ML datasets, traceable expert escalation, and fail-closed predictions. **CANOPIQ** is an active-development hybrid platform combining a **Java 21 / Spring Boot 3.5** modular core, a **Rust (`Axum` + `Tokio`)** media inspector, and a **Python / FastAPI / PyTorch / OpenCV** AI and dataset-provenance pipeline targeting **Supabase**, **React 19**, and **Flutter**.
+**Problem &amp; Solution:** Crop disease diagnostics and farmer-advisory workflows require strict binary image validation, leakage-free ML datasets, traceable expert escalation, and fail-closed predictions. **CANOPIQ** completes its **Phase 6** end-to-end backend diagnosis workflow, combining a **Java 21 / Spring Boot 3.5** modular core (`Flyway V1-V12` + **PostgreSQL 18 RLS**), a **Rust (`Axum` + `Tokio`)** media inspector, and a **Python / FastAPI / PyTorch / OpenCV** calibrated AI runtime with **React 19** and **Flutter** client shells (hosted cloud Supabase &amp; Phase 7 UIs next).
 
-- **Stack:** `Java 21 (Spring Boot 3.5)` · `Rust (Axum, Tokio)` · `Python (FastAPI, PyTorch, OpenCV)` · `Pandas` · `NumPy` · `Scikit-learn` · `Flyway` · `React 19` · `Flutter` · `Docker`
+- **Stack:** `Java 21 (Spring Boot 3.5)` · `Rust (Axum, Tokio)` · `Python (FastAPI, PyTorch, OpenCV)` · `PostgreSQL 18 (RLS)` · `Flyway (V1-V12)` · `Pandas / NumPy` · `Scikit-learn` · `React 19` · `Flutter` · `Docker`
 
 <details>
-<summary><strong>Expand Architecture &amp; Engineering Deep-Dive:</strong> Hybrid Rust/Java/Python Boundaries &amp; Phase 3 Data Pipeline</summary>
+<summary><strong>Expand Architecture &amp; Engineering Deep-Dive:</strong> Phase 6 State Machine, PostgreSQL RLS, Rust Media &amp; Calibrated PyTorch</summary>
 <br />
 <ul>
-  <li><strong>Java Orchestrator &amp; Security Core:</strong> 14 modular domain packages (<code>crop</code>, <code>diagnosis</code>, <code>expert</code>, <code>farm</code>, <code>recommendation</code>, <code>audit</code>) with Flyway SQL migrations, fail-closed OAuth2 JWT security, and <code>X-Correlation-ID</code> request tracing.</li>
-  <li><strong>Rust Media &amp; Batch Inspector:</strong> Dedicated <code>canopiq-media-inspector</code> HTTP service and batch CLI verifying image magic bytes, header dimensions, pixel bounds, and SHA-256 checksums without duplicating Java business logic.</li>
-  <li><strong>Dataset Provenance &amp; Fail-Closed AI:</strong> Phase 3 pipeline audited 196,206 raw images down to 59,557 clean candidates with SHA-256 deduplication, canonical label mapping, EDA, and leakage-safe splitting; inference contracts return fail-closed <code>503 model_unavailable</code> until trained models pass evaluation gates.</li>
+  <li><strong>Phase 6 Diagnosis &amp; Expert Core:</strong> Java 21 backend (<code>mvn test</code>: 14 passed) enforces explicit <code>DiagnosisStateMachine</code> transitions, idempotent case submission, DB-backed AI orchestration, immutable versioned <code>ai_assessments</code> and <code>expert_diagnoses</code>, expert review queues, dosage-guarded recommendations, outbox notifications, and Flyway <code>V1-V12</code> <code>FORCE ROW LEVEL SECURITY</code> verified under non-owner PostgreSQL 18.4 roles.</li>
+  <li><strong>Rust Media Inspector:</strong> Selective <code>Axum + Tokio</code> service (<code>canopiq-media-inspector</code> HTTP API &amp; <code>canopiq-media-batch</code> CLI; <code>cargo test</code>: 3 passed, clippy/fmt clean) verifying magic bytes, image dimensions, pixel bounds, and SHA-256 checksums.</li>
+  <li><strong>Calibrated PyTorch Runtime &amp; Leakage-Free R&amp;D:</strong> FastAPI runtime (<code>pytest</code>: 22 passed) serves SHA-256 verified Phase 4 checkpoints with temperature scaling, crop-scope enforcement, and default fail-closed <code>503 model_unavailable</code> experimental gating over leakage-audited splits from 196,206 raw images.</li>
 </ul>
 </details>
 
@@ -308,7 +308,6 @@ Working across intelligent computing and physical production systems gives me a 
 
 | Project | Domain &amp; Engineering Summary | Link / Status |
 | :--- | :--- | :--- |
-| **Dual Commerce Systems (POS &amp; Storefront)** | Solo-engineered dual isolated commerce monorepo (POS + E-Commerce) with live Vercel deployments ([POS](https://pos-ecommerce-systems.vercel.app/) · [Storefront](https://pos-ecommerce-systems-zb3q.vercel.app/)). | [arudkumaran19/pos-ecommerce-systems](https://github.com/arudkumaran19/pos-ecommerce-systems) |
 | **Biochem Metabolic Atlas** | Solo-engineered zero-build Vanilla JS SPA (`121.8 KB` JS) featuring an SM-2 spaced-repetition scheduler, compartment explorer, clinical cases, and offline `file://` persistence. | [arudkumaran19/biochem-metabolic-atlas](https://github.com/arudkumaran19/biochem-metabolic-atlas) |
 | **REVALORIS Starter Scaffold** | Contract-first MVP engineering scaffold aligning an AI B2B circular-materials marketplace around canonical JSON Schemas, FastAPI + Vite + Supabase boundaries, and AI safety specs. | `Private Repository` |
 | **IT3012 Pacman Search Algorithms** | Python AI graph search implementations (DFS and BFS solutions). | [IT24103156/IT3012-Pacman-Search-Algorithms](https://github.com/IT24103156/IT3012-Pacman-Search-Algorithms) |
