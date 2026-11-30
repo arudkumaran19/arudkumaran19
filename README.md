@@ -468,4 +468,8 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <img src="./assets/footer-banner.svg" width="100%" alt="Systems of consequence pair intelligent automation with deterministic governance | Arudkumaran Vengadeswaran" />
 
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=arudkumaran19&label=PROFILE+VIEWS&color=10B981&style=flat-square" alt="GitHub profile visitor counter for arudkumaran19" />
+
 </div>
