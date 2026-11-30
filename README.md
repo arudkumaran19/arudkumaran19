@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <!-- HERO / EXECUTIVE POSITIONING -->
 <img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran | AI Engineer, Enterprise Systems Architect, Technical Partner" />
@@ -324,7 +324,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 <table>
   <tbody>
     <tr>
-      <td width="28%"><strong>01 · Languages &amp; Runtimes</strong></td>
+      <td width="28%"><strong>01 &middot; Languages &amp; Runtimes</strong></td>
       <td>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=py,java,rust,ts,cs,js,dart&theme=dark" alt="Python, Java, Rust, TypeScript, C#, JavaScript, Dart" height="28" />
@@ -333,7 +333,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       </td>
     </tr>
     <tr>
-      <td><strong>02 · AI, Agents &amp; Vision</strong></td>
+      <td><strong>02 &middot; AI, Agents &amp; Vision</strong></td>
       <td>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV, Scikit-learn" height="28" />
@@ -345,7 +345,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       </td>
     </tr>
     <tr>
-      <td><strong>03 · Backends &amp; Real-Time</strong></td>
+      <td><strong>03 &middot; Backends &amp; Real-Time</strong></td>
       <td>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="28" />
@@ -356,7 +356,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       </td>
     </tr>
     <tr>
-      <td><strong>04 · Client Platforms</strong></td>
+      <td><strong>04 &middot; Client Platforms</strong></td>
       <td>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="28" />
@@ -365,7 +365,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       </td>
     </tr>
     <tr>
-      <td><strong>05 · Persistence &amp; Security</strong></td>
+      <td><strong>05 &middot; Persistence &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&theme=dark" alt="PostgreSQL, MongoDB, Supabase" height="28" />
@@ -375,7 +375,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       </td>
     </tr>
     <tr>
-      <td><strong>06 · DevOps &amp; Verification</strong></td>
+      <td><strong>06 &middot; DevOps &amp; Verification</strong></td>
       <td>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="28" />
@@ -390,7 +390,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ## Engineering Telemetry &amp; Governance Metrics
 
-> Self-contained GraphQL analytics suite across public and private repositories (forks and archived repos excluded), pairing actual calendar telemetry with derived cadence insights and daily contribution history.
+> Automated GraphQL analytics refreshed on a schedule — contributions, language composition, and cadence intelligence across public and private repositories (forks and archived repos excluded).
 
 <div align="center">
 
