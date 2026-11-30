@@ -389,35 +389,25 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ## Engineering Telemetry &amp; Governance Metrics
 
-> Verified engineering telemetry spanning public and private repositories, coding-rhythm analytics, and 30-day commit velocity.
+> Self-contained GraphQL analytics suite across public and private repositories (forks and archived repos excluded), pairing actual calendar telemetry with derived cadence insights and daily contribution history.
 
 <div align="center">
 
 <p>
   <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="./assets/analytics-telemetry.svg" alt="Live GitHub Engineering Telemetry across 18 Public and Private Repositories" />
+    <img width="100%" src="./assets/analytics-telemetry.svg" alt="Executive GitHub Overview and Repository Language Composition" />
   </a>
 </p>
 
 <p>
   <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="./assets/analytics-insights.svg" alt="Engineering Insights: Monthly Build Momentum and Weekly Coding Rhythm" />
+    <img width="100%" src="./assets/analytics-insights.svg" alt="Contribution Intelligence: Streaks, Consistency, Monthly Trends and Weekly Rhythm" />
   </a>
 </p>
 
 <p>
   <a href="https://github.com/arudkumaran19">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=arudkumaran19&show_icons=true&hide_rank=true&hide=stars,issues&custom_title=Public%20Activity%20Snapshot&line_height=38&card_width=445&border_radius=12&bg_color=090D16&title_color=A78BFA&text_color=E2E8F0&icon_color=14B8A6&border_color=1E293B" alt="Public GitHub Activity Snapshot for arudkumaran19" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/arudkumaran19">
-    <img width="48%" src="https://streak-stats.demolab.com?user=arudkumaran19&background=090D16&border=1E293B&stroke=1E293B&ring=10B981&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=34D399&sideLabels=94A3B8&dates=64748B&border_radius=12&card_width=445" alt="GitHub contribution streak statistics for arudkumaran19" />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arudkumaran19&bg_color=090D16&color=94A3B8&title_color=2DD4BF&line=14B8A6&point=F59E0B&area=true&area_color=134E4A&border_color=1E293B&radius=12&height=280&custom_title=30-Day%20Contribution%20Velocity" alt="30-Day Contribution Velocity graph for arudkumaran19" />
+    <img width="100%" src="./assets/analytics-repositories.svg" alt="Repository Portfolio Analytics: Quarterly Growth and Active Public Repositories" />
   </a>
 </p>
 

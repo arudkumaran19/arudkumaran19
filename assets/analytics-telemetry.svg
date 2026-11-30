@@ -1,13 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="GitHub Engineering Telemetry Dashboard across 18 Public and Private Repositories">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across 18 active repositories">
+  <title>GitHub Executive Overview &amp; Language Composition</title>
+  <desc>Total contributions (396), active repositories (18), stars (0), forks (1), pull requests (13), and repository language byte composition.</desc>
   <defs>
-    <linearGradient id="tel-top-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B5CF6" />
-      <stop offset="35%" stop-color="#3B82F6" />
-      <stop offset="70%" stop-color="#14B8A6" />
-      <stop offset="100%" stop-color="#10B981" />
-    </linearGradient>
     <clipPath id="tel-card-clip">
-      <rect x="1" y="1" width="898" height="248" rx="12" />
+      <rect x="1" y="1" width="898" height="272" rx="12" />
     </clipPath>
     <clipPath id="lang-bar-clip">
       <rect x="40" y="182" width="820" height="10" rx="5" />
@@ -15,74 +11,69 @@
   </defs>
 
   <g clip-path="url(#tel-card-clip)">
-    <rect x="1" y="1" width="898" height="248" fill="#090D16" />
-    <rect x="1" y="1" width="898" height="3.5" fill="url(#tel-top-grad)" />
+    <rect x="1" y="1" width="898" height="272" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="3" fill="#14B8A6" />
 
-    <!-- Eyebrow & Sync Pill -->
-    <text x="24" y="31" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">
-      LIVE ENGINEERING TELEMETRY // PUBLIC + PRIVATE GITHUB ACTIVITY
+    <text x="24" y="31" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+      EXECUTIVE OVERVIEW // GITHUB METRICS &amp; LANGUAGE COMPOSITION
     </text>
-    <rect x="702" y="15" width="174" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <circle cx="716" cy="26" r="3.5" fill="#10B981" />
-    <text x="727" y="30" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">SYNCED 2026-11-30</text>
+    <rect x="618" y="15" width="258" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="631" cy="26" r="3" fill="#10B981" />
+    <text x="641" y="30" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">PUBLIC + PRIVATE &#183; 2026-11-30 UTC</text>
 
-    <!-- KPI 1: Total Contributions -->
-    <g>
-      <rect x="24" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="24" y="48" width="4" height="86" rx="2" fill="#8B5CF6" />
-      <text x="40" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">TOTAL CONTRIBUTIONS</text>
-      <text x="40" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">393</text>
-      <text x="40" y="121" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10.5">171 Public &#183; 198 Private</text>
-    </g>
+    <!-- KPI 1: Contributions -->
+    <rect x="24" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="24" y="48" width="3.5" height="86" rx="1.5" fill="#8B5CF6" />
+    <text x="38" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
+    <text x="38" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">396</text>
+    <text x="38" y="121" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10">174 Public commits &#183; 198 Private</text>
 
     <!-- KPI 2: Repositories -->
-    <g>
-      <rect x="241" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="241" y="48" width="4" height="86" rx="2" fill="#14B8A6" />
-      <text x="257" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">REPOSITORIES</text>
-      <text x="257" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">18</text>
-      <text x="257" y="121" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10.5">12 Public &#183; 6 Private</text>
-    </g>
+    <rect x="241" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="241" y="48" width="3.5" height="86" rx="1.5" fill="#14B8A6" />
+    <text x="255" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">ACTIVE REPOSITORIES</text>
+    <text x="255" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">18</text>
+    <text x="255" y="121" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10">12 Public &#183; 6 Private (non-fork)</text>
 
-    <!-- KPI 3: Peak Day Velocity -->
-    <g>
-      <rect x="458" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="458" y="48" width="4" height="86" rx="2" fill="#10B981" />
-      <text x="474" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">PEAK SINGLE-DAY</text>
-      <text x="474" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">104</text>
-      <text x="474" y="121" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5">37 Active Days &#183; Nov 29</text>
-    </g>
+    <!-- KPI 3: Stars & Forks -->
+    <rect x="458" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="458" y="48" width="3.5" height="86" rx="1.5" fill="#3B82F6" />
+    <text x="472" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STARS &amp; FORKS RECEIVED</text>
+    <text x="472" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">0 Stars <tspan fill="#93C5FD" font-size="17">&#183; 1 Fork</tspan></text>
+    <text x="472" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Verified GraphQL repo totals</text>
 
-    <!-- KPI 4: Active Streak & PRs -->
-    <g>
-      <rect x="675" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="675" y="48" width="4" height="86" rx="2" fill="#F59E0B" />
-      <text x="691" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">STREAK &amp; PULL REQUESTS</text>
-      <text x="691" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">11d <tspan fill="#FCD34D" font-size="18" font-weight="700">&#183; 13 PRs</tspan></text>
-      <text x="691" y="121" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="10.5">Longest 11d &#183; 10 Repos New</text>
-    </g>
+    <!-- KPI 4: PRs, Issues & Reviews -->
+    <rect x="675" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="675" y="48" width="3.5" height="86" rx="1.5" fill="#A78BFA" />
+    <text x="689" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">PRS, ISSUES &amp; REVIEWS</text>
+    <text x="689" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">13 PRs <tspan fill="#C4B5FD" font-size="16">&#183; 0 Iss &#183; 0 Rev</tspan></text>
+    <text x="689" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">10 new repositories created</text>
 
-    <!-- Full-Width Polyglot Language Footprint Strip -->
-    <rect x="24" y="148" width="852" height="84" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="40" y="170" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">
-      POLYGLOT CODEBASE FOOTPRINT ACROSS ALL 18 OWNED &amp; COLLABORATIVE REPOSITORIES
+    <!-- Language Distribution Strip -->
+    <rect x="24" y="148" width="852" height="106" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="40" y="170" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">
+      REPOSITORY LANGUAGE COMPOSITION (BYTES ACROSS 18 NON-FORK, NON-ARCHIVED REPOS)
     </text>
 
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="40" y="182" width="271" height="10" fill="#3B82F6" /><rect x="311" y="182" width="158" height="10" fill="#8B5CF6" /><rect x="469" y="182" width="135" height="10" fill="#10B981" /><rect x="604" y="182" width="81" height="10" fill="#14B8A6" /><rect x="685" y="182" width="71" height="10" fill="#F59E0B" /><rect x="756" y="182" width="56" height="10" fill="#06B6D4" /><rect x="812" y="182" width="29" height="10" fill="#FB7185" /><rect x="841" y="182" width="19" height="10" fill="#A78BFA" />
+      <rect x="40" y="182" width="270" height="10" fill="#3B82F6" /><rect x="310" y="182" width="158" height="10" fill="#8B5CF6" /><rect x="468" y="182" width="136" height="10" fill="#10B981" /><rect x="604" y="182" width="81" height="10" fill="#14B8A6" /><rect x="685" y="182" width="71" height="10" fill="#F59E0B" /><rect x="756" y="182" width="55" height="10" fill="#06B6D4" /><rect x="811" y="182" width="29" height="10" fill="#FB7185" /><rect x="840" y="182" width="20" height="10" fill="#A78BFA" />
     </g>
 
     <g font-family="ui-monospace, monospace" font-size="10">
       <circle cx="44.0" cy="212" r="4" fill="#3B82F6" />
       <text x="54.0" y="216" fill="#E2E8F0">TypeScript <tspan fill="#94A3B8">33.0%</tspan></text>      <circle cx="176.6" cy="212" r="4" fill="#8B5CF6" />
       <text x="186.6" y="216" fill="#E2E8F0">C# <tspan fill="#94A3B8">19.3%</tspan></text>      <circle cx="261.1" cy="212" r="4" fill="#10B981" />
-      <text x="271.1" y="216" fill="#E2E8F0">Python <tspan fill="#94A3B8">16.5%</tspan></text>      <circle cx="369.7" cy="212" r="4" fill="#14B8A6" />
+      <text x="271.1" y="216" fill="#E2E8F0">Python <tspan fill="#94A3B8">16.6%</tspan></text>      <circle cx="369.7" cy="212" r="4" fill="#14B8A6" />
       <text x="379.7" y="216" fill="#E2E8F0">Dart <tspan fill="#94A3B8">9.8%</tspan></text>      <circle cx="460.3" cy="212" r="4" fill="#F59E0B" />
       <text x="470.3" y="216" fill="#E2E8F0">Jupyter <tspan fill="#94A3B8">8.7%</tspan></text>      <circle cx="568.9" cy="212" r="4" fill="#06B6D4" />
       <text x="578.9" y="216" fill="#E2E8F0">CSS/HTML <tspan fill="#94A3B8">6.8%</tspan></text>      <circle cx="683.4" cy="212" r="4" fill="#FB7185" />
       <text x="693.4" y="216" fill="#E2E8F0">Java <tspan fill="#94A3B8">3.6%</tspan></text>      <circle cx="774.0" cy="212" r="4" fill="#A78BFA" />
       <text x="784.0" y="216" fill="#E2E8F0">JS/Rust <tspan fill="#94A3B8">2.3%</tspan></text>
     </g>
+
+    <text x="40" y="239" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="10">
+      Note: Reflects actual repository language byte share rather than individual proficiency; forks and archived repositories are excluded.
+    </text>
   </g>
-  <rect x="1" y="1" width="898" height="248" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="272" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>

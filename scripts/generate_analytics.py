@@ -1,20 +1,27 @@
 #!/usr/bin/env python3
-"""Generate dark-charcoal GitHub Analytics & Insights SVGs from live GraphQL data.
+"""Generate dark-navy GitHub Analytics & Repository Portfolio SVGs from GraphQL.
 
-Queries GitHub's GraphQL API for public + private contribution counts, monthly
-cadence, weekday rhythm, streak metrics, and repository language byte totals,
-then renders:
-  - assets/analytics-telemetry.svg
-  - assets/analytics-insights.svg
+Reads genuine GitHub metrics using paginated GraphQL queries with retry/backoff
+and strict credential hygiene, validates every SVG as XML without script/foreignObject
+elements or secret leaks, and writes atomically via temp-file replace to:
+  - assets/analytics-telemetry.svg     (Executive overview & language composition)
+  - assets/analytics-insights.svg      (Streaks, monthly/weekly cadence & insights)
+  - assets/analytics-repositories.svg  (Non-fork repository portfolio & commit depth)
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
+import re
 import subprocess
 import sys
+import tempfile
+import time
+import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -25,24 +32,62 @@ USERNAME = os.environ.get("GITHUB_ACTOR_OVERRIDE") or "arudkumaran19"
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT_DIR / "assets"
 
-GRAPHQL_QUERY = """
+# Repositories excluded from public portfolio tables (private, empty scaffolds, or legacy).
+EXCLUDED_PUBLIC_REPOS = {
+    "medistock",
+    "zentaro-technologies",
+    "duinophile",
+    "techloom",
+    "lab-test",
+    "mateos",
+    "campuseats-task-tracker",
+    "arudkumaran19",
+}
+
+SECRET_PATTERNS = (
+    re.compile(r"gh[opsu]_[A-Za-z0-9_]{10,}"),
+    re.compile(r"github_pat_[A-Za-z0-9_]{15,}"),
+    re.compile(r"Bearer\s+[A-Za-z0-9._\-]{12,}", re.IGNORECASE),
+)
+
+USER_BASE_QUERY = """
 query($login: String!) {
   user(login: $login) {
     createdAt
-    repositories(first: 100, ownerAffiliations: [OWNER, COLLABORATOR]) {
+    repositories(
+      first: 100
+      ownerAffiliations: [OWNER, COLLABORATOR]
+      orderBy: {field: PUSHED_AT, direction: DESC}
+    ) {
       totalCount
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
       nodes {
         name
+        nameWithOwner
         isPrivate
+        isFork
+        isArchived
         stargazerCount
         forkCount
+        pushedAt
+        createdAt
+        issues { totalCount }
+        pullRequests { totalCount }
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              history { totalCount }
+            }
+          }
+        }
+        primaryLanguage { name }
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
-            node {
-              name
-              color
-            }
+            node { name }
           }
         }
       }
@@ -52,6 +97,7 @@ query($login: String!) {
       restrictedContributionsCount
       totalPullRequestContributions
       totalIssueContributions
+      totalPullRequestReviewContributions
       totalRepositoryContributions
       contributionCalendar {
         totalContributions
@@ -60,6 +106,51 @@ query($login: String!) {
             date
             weekday
             contributionCount
+          }
+        }
+      }
+    }
+  }
+}
+"""
+
+REPOS_PAGE_QUERY = """
+query($login: String!, $cursor: String!) {
+  user(login: $login) {
+    repositories(
+      first: 100
+      after: $cursor
+      ownerAffiliations: [OWNER, COLLABORATOR]
+      orderBy: {field: PUSHED_AT, direction: DESC}
+    ) {
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
+      nodes {
+        name
+        nameWithOwner
+        isPrivate
+        isFork
+        isArchived
+        stargazerCount
+        forkCount
+        pushedAt
+        createdAt
+        issues { totalCount }
+        pullRequests { totalCount }
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              history { totalCount }
+            }
+          }
+        }
+        primaryLanguage { name }
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges {
+            size
+            node { name }
           }
         }
       }
@@ -91,55 +182,153 @@ MONTH_ABBR = {
 }
 
 
+class AnalyticsFetchError(RuntimeError):
+    """Raised when GitHub API telemetry cannot be fetched safely."""
+
+
 def resolve_token() -> str:
-    """Resolve a GitHub API token from env vars or local gh CLI."""
+    """Resolve a GitHub API token from environment variables or gh CLI."""
     for key in ("PROFILE_STATS_TOKEN", "GH_TOKEN", "GITHUB_TOKEN"):
         val = os.environ.get(key, "").strip()
         if val:
             return val
-    res = subprocess.run(
-        ["gh", "auth", "token"],
-        capture_output=True,
-        text=True,
-        check=True,
+    try:
+        res = subprocess.run(
+            ["gh", "auth", "token"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        tok = res.stdout.strip()
+        if tok:
+            return tok
+    except Exception as exc:
+        raise AnalyticsFetchError(f"Unable to resolve GitHub token: {exc}") from exc
+    raise AnalyticsFetchError("Empty GitHub token resolved.")
+
+
+def _post_graphql(
+    token: str,
+    login: str,
+    query: str,
+    variables: dict[str, Any],
+    max_retries: int = 3,
+    sleep_fn=time.sleep,
+    opener=urllib.request.urlopen,
+) -> dict[str, Any]:
+    """POST a GraphQL query with rate-limit and transient error retry/backoff."""
+    payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+    last_err: Exception | None = None
+
+    for attempt in range(max_retries):
+        req = urllib.request.Request(
+            "https://api.github.com/graphql",
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json",
+                "User-Agent": f"{login}-profile-analytics",
+            },
+            method="POST",
+        )
+        try:
+            with opener(req, timeout=20) as resp:
+                raw = resp.read().decode("utf-8")
+                data = json.loads(raw)
+                remaining = resp.headers.get("X-RateLimit-Remaining")
+                if remaining is not None and int(remaining) == 0:
+                    raise AnalyticsFetchError("GitHub GraphQL rate limit exhausted (remaining=0).")
+        except urllib.error.HTTPError as exc:
+            last_err = exc
+            retryable = exc.code in (403, 429, 500, 502, 503, 504)
+            if retryable and attempt < max_retries - 1:
+                retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                delay = min(10.0, float(retry_after)) if retry_after and retry_after.isdigit() else (1.5 * (2 ** attempt))
+                sleep_fn(delay)
+                continue
+            raise AnalyticsFetchError(f"GitHub GraphQL HTTP {exc.code}: {exc.reason}") from exc
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+            last_err = exc
+            if attempt < max_retries - 1:
+                sleep_fn(1.5 * (2 ** attempt))
+                continue
+            raise AnalyticsFetchError(f"GitHub GraphQL request failed: {exc}") from exc
+
+        if not isinstance(data, dict) or "errors" in data or "data" not in data or not data["data"].get("user"):
+            errs = data.get("errors") if isinstance(data, dict) else "malformed payload"
+            raise AnalyticsFetchError(f"GitHub GraphQL error response: {errs}")
+        return data["data"]["user"]
+
+    raise AnalyticsFetchError(f"Exhausted retries querying GraphQL: {last_err}")
+
+
+def fetch_user_with_pagination(
+    token: str,
+    login: str,
+    max_retries: int = 3,
+    sleep_fn=time.sleep,
+    opener=urllib.request.urlopen,
+) -> dict[str, Any]:
+    """Fetch complete user GraphQL metrics, paginating across all repositories."""
+    user = _post_graphql(
+        token=token,
+        login=login,
+        query=USER_BASE_QUERY,
+        variables={"login": login},
+        max_retries=max_retries,
+        sleep_fn=sleep_fn,
+        opener=opener,
     )
-    return res.stdout.strip()
+    repo_conn = user["repositories"]
+    all_nodes = list(repo_conn["nodes"])
+    page_info = repo_conn["pageInfo"]
+
+    while page_info.get("hasNextPage"):
+        cursor = page_info.get("endCursor")
+        if not cursor:
+            break
+        next_user = _post_graphql(
+            token=token,
+            login=login,
+            query=REPOS_PAGE_QUERY,
+            variables={"login": login, "cursor": cursor},
+            max_retries=max_retries,
+            sleep_fn=sleep_fn,
+            opener=opener,
+        )
+        next_conn = next_user["repositories"]
+        all_nodes.extend(next_conn["nodes"])
+        page_info = next_conn["pageInfo"]
+
+    user["repositories"]["nodes"] = all_nodes
+    return user
 
 
-def fetch_graphql(token: str, login: str) -> dict[str, Any]:
-    """Execute the GitHub GraphQL user metrics query."""
-    payload = json.dumps({"query": GRAPHQL_QUERY, "variables": {"login": login}}).encode("utf-8")
-    req = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=payload,
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-            "User-Agent": f"{login}-profile-analytics",
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    if "errors" in data:
-        raise RuntimeError(f"GraphQL errors: {data['errors']}")
-    return data["data"]["user"]
-
-
-def compute_streaks(days: list[dict[str, Any]]) -> tuple[int, int]:
-    """Return (current_streak_days, longest_streak_days) sorted chronologically."""
+def compute_streaks(days: list[dict[str, Any]]) -> tuple[int, int, str | None, str | None]:
+    """Return (current_streak, longest_streak, longest_start, longest_end) sorted by date."""
+    if not days:
+        return 0, 0, None, None
     ordered = sorted(days, key=lambda d: d["date"])
+
     longest = 0
+    longest_start: str | None = None
+    longest_end: str | None = None
     running = 0
+    run_start: str | None = None
+
     for d in ordered:
         if d["contributionCount"] > 0:
+            if running == 0:
+                run_start = d["date"]
             running += 1
-            if running > longest:
+            if running >= longest:
                 longest = running
+                longest_start = run_start
+                longest_end = d["date"]
         else:
             running = 0
+            run_start = None
 
-    # Current streak allows today (last item) to still be 0 if yesterday had activity
     current = 0
     idx = len(ordered) - 1
     if idx >= 0 and ordered[idx]["contributionCount"] == 0:
@@ -147,44 +336,63 @@ def compute_streaks(days: list[dict[str, Any]]) -> tuple[int, int]:
     while idx >= 0 and ordered[idx]["contributionCount"] > 0:
         current += 1
         idx -= 1
-    return current, longest
+    return current, longest, longest_start, longest_end
 
 
-def compute_metrics(user: dict[str, Any]) -> dict[str, Any]:
-    """Aggregate KPI, language, monthly, and weekday metrics from GraphQL payload."""
-    repos = user["repositories"]["nodes"]
-    public_repos = sum(1 for r in repos if not r["isPrivate"])
-    private_repos = sum(1 for r in repos if r["isPrivate"])
+def _fmt_short_date(date_str: str | None) -> str:
+    """Format YYYY-MM-DD as 'Mon D' cleanly."""
+    if not date_str:
+        return "N/A"
+    dt = datetime.strptime(date_str[:10], "%Y-%m-%d")
+    return f"{dt.strftime('%b')} {dt.day}"
+
+
+def compute_metrics(user: dict[str, Any], now_utc: datetime | None = None) -> dict[str, Any]:
+    """Compute validated metrics, excluding forks/archived repos cleanly."""
+    now = now_utc or datetime.now(timezone.utc)
+    all_nodes = user["repositories"]["nodes"]
+
+    # Exclude forks and archived repositories for core portfolio composition
+    active_repos = [r for r in all_nodes if not r.get("isFork") and not r.get("isArchived")]
+    fork_or_archived = len(all_nodes) - len(active_repos)
+
+    public_repos = [r for r in active_repos if not r.get("isPrivate")]
+    private_repos = [r for r in active_repos if r.get("isPrivate")]
+
+    total_stars = sum(int(r.get("stargazerCount") or 0) for r in active_repos)
+    total_forks = sum(int(r.get("forkCount") or 0) for r in active_repos)
 
     contrib = user["contributionsCollection"]
     cal = contrib["contributionCalendar"]
-    days = [d for w in cal["weeks"] for d in w["contributionDays"]]
-    days.sort(key=lambda d: d["date"])
+    days = sorted((d for w in cal["weeks"] for d in w["contributionDays"]), key=lambda d: d["date"])
+
+    account_created = (user.get("createdAt") or days[0]["date"])[:10] if days else now.strftime("%Y-%m-%d")
+    tracked_days = [d for d in days if d["date"] >= account_created]
+    tracked_window_len = max(1, len(tracked_days))
 
     active_days = sum(1 for d in days if d["contributionCount"] > 0)
-    peak_day = max(days, key=lambda d: d["contributionCount"])
-    current_streak, longest_streak = compute_streaks(days)
+    consistency_pct = round((active_days / tracked_window_len) * 100.0, 1)
+    peak_day = max(days, key=lambda d: d["contributionCount"]) if days else {"date": now.strftime("%Y-%m-%d"), "contributionCount": 0}
+    current_streak, longest_streak, longest_start, longest_end = compute_streaks(days)
+    avg_per_active_day = round(int(cal["totalContributions"]) / max(1, active_days), 1)
 
-    # Monthly aggregation (keep up to last 9 months ending at latest non-empty or current month)
+    # Monthly aggregation across active account period (up to last 10 months)
     monthly_map: dict[str, int] = defaultdict(int)
-    for d in days:
-        ym = d["date"][:7]
-        monthly_map[ym] += d["contributionCount"]
+    for d in tracked_days:
+        monthly_map[d["date"][:7]] += int(d["contributionCount"])
     sorted_months = sorted(monthly_map.items())
-    first_non_zero = next((i for i, (_, v) in enumerate(sorted_months) if v > 0), 0)
-    active_months = sorted_months[max(0, first_non_zero):]
-    if len(active_months) > 10:
-        active_months = active_months[-10:]
+    first_nz = next((i for i, (_, v) in enumerate(sorted_months) if v > 0), 0)
+    active_months = sorted_months[max(0, first_nz):][-10:]
 
-    # Weekday totals (0=Sun..6=Sat)
-    weekday_map: dict[int, int] = defaultdict(int)
+    # Weekday aggregation (0=Sun..6=Sat)
+    weekday_map: dict[int, int] = {i: 0 for i in range(7)}
     for d in days:
-        weekday_map[int(d["weekday"])] += d["contributionCount"]
+        weekday_map[int(d["weekday"])] += int(d["contributionCount"])
 
-    # Language bytes grouped cleanly
+    # Language bytes across non-fork, non-archived repos
     raw_langs: dict[str, int] = defaultdict(int)
-    for r in repos:
-        for edge in r["languages"]["edges"]:
+    for r in active_repos:
+        for edge in r.get("languages", {}).get("edges", []):
             raw_langs[edge["node"]["name"]] += int(edge["size"])
 
     total_lang_bytes = sum(raw_langs.values()) or 1
@@ -198,74 +406,120 @@ def compute_metrics(user: dict[str, Any]) -> dict[str, Any]:
             grouped_langs.append((lang, size, LANG_PALETTE.get(lang, "#94A3B8")))
         else:
             other_bytes += size
-
     if web_bytes > 0:
         grouped_langs.append(("CSS/HTML", web_bytes, "#06B6D4"))
     if other_bytes > 0:
         grouped_langs.append(("JS/Rust", other_bytes, "#A78BFA"))
     grouped_langs.sort(key=lambda item: item[1], reverse=True)
-
-    # Trim legend cleanly to at most 8 segments
     if len(grouped_langs) > 8:
         head = grouped_langs[:7]
-        tail_sum = sum(x[1] for x in grouped_langs[7:])
-        head.append(("Other", tail_sum, "#94A3B8"))
+        head.append(("Other", sum(x[1] for x in grouped_langs[7:]), "#94A3B8"))
         grouped_langs = head
 
-    lang_segments = []
-    for label, size, color in grouped_langs:
-        pct = round((size / total_lang_bytes) * 100.0, 1)
-        lang_segments.append({"label": label, "bytes": size, "pct": pct, "color": color})
+    lang_segments = [
+        {"label": lbl, "bytes": sz, "pct": round((sz / total_lang_bytes) * 100.0, 1), "color": col}
+        for lbl, sz, col in grouped_langs
+    ]
 
-    peak_weekday_idx = max(range(7), key=lambda w: weekday_map[w])
+    # Repository quarterly creation breakdown (across active non-fork repos)
+    quarter_counts = {"Q1": 0, "Q2": 0, "Q3": 0, "Q4": 0}
+    target_year = now.strftime("%Y")
+    for r in active_repos:
+        created_at = (r.get("createdAt") or "")[:10]
+        if created_at.startswith(target_year) and len(created_at) >= 7:
+            month_num = int(created_at[5:7])
+            q = f"Q{((month_num - 1) // 3) + 1}"
+            quarter_counts[q] += 1
+
+    # Top public non-excluded repositories (strictly never expose private or excluded repos)
+    portfolio_rows = []
+    for r in public_repos:
+        short_name = r["name"].lower()
+        if short_name in EXCLUDED_PUBLIC_REPOS:
+            continue
+        commits = int(((r.get("defaultBranchRef") or {}).get("target") or {}).get("history", {}).get("totalCount") or 0)
+        primary_lang = ((r.get("primaryLanguage") or {}).get("name") or "Mixed").replace("Jupyter Notebook", "Jupyter")
+        portfolio_rows.append(
+            {
+                "name": r["name"],
+                "nameWithOwner": r["nameWithOwner"],
+                "lang": primary_lang,
+                "commits": commits,
+                "stars": int(r.get("stargazerCount") or 0),
+                "forks": int(r.get("forkCount") or 0),
+                "prs": int((r.get("pullRequests") or {}).get("totalCount") or 0),
+                "pushed": (r.get("pushedAt") or "")[:10],
+            }
+        )
+    portfolio_rows.sort(key=lambda x: (x["commits"], x["pushed"]), reverse=True)
+    top_public_repos = portfolio_rows[:6]
+
+    peak_wd_idx = max(range(7), key=lambda w: weekday_map[w])
     weekend_total = weekday_map[0] + weekday_map[6]
     total_cal = max(1, int(cal["totalContributions"]))
-    private_count = int(contrib["restrictedContributionsCount"])
-    public_commits = int(contrib["totalCommitContributions"])
+    private_count = int(contrib.get("restrictedContributionsCount") or 0)
+    public_commits = int(contrib.get("totalCommitContributions") or 0)
 
-    # Recent active month momentum calculation (ignore empty partial leading month)
-    mom_label = "ACTIVE BUILD PHASE"
+    mom_label = "ACTIVE BUILD CADENCE"
     non_zero_months = [(ym, v) for ym, v in active_months if v > 0]
-    if len(non_zero_months) >= 2:
+    if len(non_zero_months) >= 2 and non_zero_months[-2][1] > 0:
         prev_v = non_zero_months[-2][1]
         curr_v = non_zero_months[-1][1]
         growth = round(((curr_v - prev_v) / prev_v) * 100)
         sign = "+" if growth >= 0 else ""
         m_abbr = MONTH_ABBR.get(non_zero_months[-1][0][5:], "").upper()
-        mom_label = f"{m_abbr} SURGE: {sign}{growth}% MO/MO"
+        mom_label = f"{m_abbr} VELOCITY: {sign}{growth}% MO/MO"
 
-    peak_dt = datetime.strptime(peak_day["date"], "%Y-%m-%d")
-    peak_date_str = f"{peak_dt.strftime('%b')} {peak_dt.day}"
+    longest_range = (
+        f"{_fmt_short_date(longest_start)} - {_fmt_short_date(longest_end)}"
+        if longest_start and longest_end
+        else "N/A"
+    )
+
+    auth_scope = "PUBLIC + PRIVATE" if (private_count > 0 or len(private_repos) > 0) else "PUBLIC ONLY"
 
     return {
+        "auth_scope": auth_scope,
         "total_contributions": int(cal["totalContributions"]),
         "public_commits": public_commits,
         "private_contributions": private_count,
-        "total_repos": int(user["repositories"]["totalCount"]),
-        "public_repos": public_repos,
-        "private_repos": private_repos,
+        "total_repos": len(active_repos),
+        "public_repos": len(public_repos),
+        "private_repos": len(private_repos),
+        "fork_or_archived": fork_or_archived,
+        "total_stars": total_stars,
+        "total_forks": total_forks,
+        "pull_requests": int(contrib.get("totalPullRequestContributions") or 0),
+        "issues": int(contrib.get("totalIssueContributions") or 0),
+        "reviews": int(contrib.get("totalPullRequestReviewContributions") or 0),
+        "repos_created": int(contrib.get("totalRepositoryContributions") or 0),
         "active_days": active_days,
+        "tracked_window_len": tracked_window_len,
+        "consistency_pct": consistency_pct,
+        "avg_per_active_day": avg_per_active_day,
         "peak_day_count": int(peak_day["contributionCount"]),
-        "peak_day_date": peak_date_str,
+        "peak_day_date": f"{_fmt_short_date(peak_day['date'])}, {peak_day['date'][:4]}",
         "current_streak": current_streak,
         "longest_streak": longest_streak,
-        "pull_requests": int(contrib["totalPullRequestContributions"]),
-        "repos_created": int(contrib["totalRepositoryContributions"]),
+        "longest_range": longest_range,
         "lang_segments": lang_segments,
         "total_lang_bytes": total_lang_bytes,
         "monthly": active_months,
         "weekday": weekday_map,
-        "peak_weekday_name": WEEKDAY_FULL[peak_weekday_idx],
-        "peak_weekday_pct": round((weekday_map[peak_weekday_idx] / total_cal) * 100),
+        "peak_weekday_name": WEEKDAY_FULL[peak_wd_idx],
+        "peak_weekday_pct": round((weekday_map[peak_wd_idx] / total_cal) * 100),
         "weekend_pct": round((weekend_total / total_cal) * 100),
         "private_pct": round((private_count / total_cal) * 100),
         "mom_label": mom_label,
-        "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "quarter_counts": quarter_counts,
+        "target_year": target_year,
+        "top_public_repos": top_public_repos,
+        "updated_utc": now.strftime("%Y-%m-%d UTC"),
     }
 
 
 def render_telemetry_svg(m: dict[str, Any]) -> str:
-    """Render assets/analytics-telemetry.svg (900x250)."""
+    """Render assets/analytics-telemetry.svg (900x274): Executive overview & languages."""
     bar_x = 40
     bar_w = 820
     cursor = bar_x
@@ -273,14 +527,10 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
     segs = m["lang_segments"]
     total_bytes = m["total_lang_bytes"]
     for idx, seg in enumerate(segs):
-        if idx == len(segs) - 1:
-            w = max(4, (bar_x + bar_w) - cursor)
-        else:
-            w = max(6, round((seg["bytes"] / total_bytes) * bar_w))
+        w = max(4, (bar_x + bar_w) - cursor) if idx == len(segs) - 1 else max(6, round((seg["bytes"] / total_bytes) * bar_w))
         bar_rects.append(f'<rect x="{cursor}" y="182" width="{w}" height="10" fill="{seg["color"]}" />')
         cursor += w
 
-    # Compute proportional x offsets across 820px for crisp spacing
     legend_svg = []
     short_labels = [seg["label"].replace("Jupyter Notebook", "Jupyter") for seg in segs]
     widths = [18 + (len(lbl) + len(f"{seg['pct']}%") + 1) * 6.0 for lbl, seg in zip(short_labels, segs)]
@@ -290,29 +540,31 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
     for lbl, seg, w_est in zip(short_labels, segs, widths):
         cx = round(lx + 4, 1)
         tx = round(lx + 14, 1)
-        pct_str = f"{seg['pct']}%"
         legend_svg.append(
             f'<circle cx="{cx}" cy="212" r="4" fill="{seg["color"]}" />\n'
-            f'      <text x="{tx}" y="216" fill="#E2E8F0">{escape(lbl)} <tspan fill="#94A3B8">{pct_str}</tspan></text>'
+            f'      <text x="{tx}" y="216" fill="#E2E8F0">{escape(lbl)} <tspan fill="#94A3B8">{seg["pct"]}%</tspan></text>'
         )
         lx += w_est + extra_gap
 
-    private_note = (
-        f'{m["public_commits"]} Public &#183; {m["private_contributions"]} Private'
+    scope_sub = (
+        f'{m["public_commits"]} Public commits &#183; {m["private_contributions"]} Private'
         if m["private_contributions"] > 0
-        else f'{m["public_commits"]} Public Commits'
+        else f'{m["public_commits"]} Public commits (public scope)'
     )
+    repo_sub = (
+        f'{m["public_repos"]} Public &#183; {m["private_repos"]} Private'
+        if m["private_repos"] > 0
+        else f'{m["public_repos"]} Public non-fork'
+    )
+    star_word = "Star" if m["total_stars"] == 1 else "Stars"
+    fork_word = "Fork" if m["total_forks"] == 1 else "Forks"
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="GitHub Engineering Telemetry Dashboard across {m["total_repos"]} Public and Private Repositories">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across {m["total_repos"]} active repositories">
+  <title>GitHub Executive Overview &amp; Language Composition</title>
+  <desc>Total contributions ({m["total_contributions"]}), active repositories ({m["total_repos"]}), stars ({m["total_stars"]}), forks ({m["total_forks"]}), pull requests ({m["pull_requests"]}), and repository language byte composition.</desc>
   <defs>
-    <linearGradient id="tel-top-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B5CF6" />
-      <stop offset="35%" stop-color="#3B82F6" />
-      <stop offset="70%" stop-color="#14B8A6" />
-      <stop offset="100%" stop-color="#10B981" />
-    </linearGradient>
     <clipPath id="tel-card-clip">
-      <rect x="1" y="1" width="898" height="248" rx="12" />
+      <rect x="1" y="1" width="898" height="272" rx="12" />
     </clipPath>
     <clipPath id="lang-bar-clip">
       <rect x="{bar_x}" y="182" width="{bar_w}" height="10" rx="5" />
@@ -320,57 +572,48 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
   </defs>
 
   <g clip-path="url(#tel-card-clip)">
-    <rect x="1" y="1" width="898" height="248" fill="#090D16" />
-    <rect x="1" y="1" width="898" height="3.5" fill="url(#tel-top-grad)" />
+    <rect x="1" y="1" width="898" height="272" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="3" fill="#14B8A6" />
 
-    <!-- Eyebrow & Sync Pill -->
-    <text x="24" y="31" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">
-      LIVE ENGINEERING TELEMETRY // PUBLIC + PRIVATE GITHUB ACTIVITY
+    <text x="24" y="31" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+      EXECUTIVE OVERVIEW // GITHUB METRICS &amp; LANGUAGE COMPOSITION
     </text>
-    <rect x="702" y="15" width="174" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <circle cx="716" cy="26" r="3.5" fill="#10B981" />
-    <text x="727" y="30" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">SYNCED {escape(m["updated_utc"])}</text>
+    <rect x="618" y="15" width="258" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="631" cy="26" r="3" fill="#10B981" />
+    <text x="641" y="30" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
-    <!-- KPI 1: Total Contributions -->
-    <g>
-      <rect x="24" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="24" y="48" width="4" height="86" rx="2" fill="#8B5CF6" />
-      <text x="40" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">TOTAL CONTRIBUTIONS</text>
-      <text x="40" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">{m["total_contributions"]}</text>
-      <text x="40" y="121" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10.5">{private_note}</text>
-    </g>
+    <!-- KPI 1: Contributions -->
+    <rect x="24" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="24" y="48" width="3.5" height="86" rx="1.5" fill="#8B5CF6" />
+    <text x="38" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
+    <text x="38" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{m["total_contributions"]}</text>
+    <text x="38" y="121" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10">{scope_sub}</text>
 
     <!-- KPI 2: Repositories -->
-    <g>
-      <rect x="241" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="241" y="48" width="4" height="86" rx="2" fill="#14B8A6" />
-      <text x="257" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">REPOSITORIES</text>
-      <text x="257" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">{m["total_repos"]}</text>
-      <text x="257" y="121" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10.5">{m["public_repos"]} Public &#183; {m["private_repos"]} Private</text>
-    </g>
+    <rect x="241" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="241" y="48" width="3.5" height="86" rx="1.5" fill="#14B8A6" />
+    <text x="255" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">ACTIVE REPOSITORIES</text>
+    <text x="255" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{m["total_repos"]}</text>
+    <text x="255" y="121" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10">{repo_sub} (non-fork)</text>
 
-    <!-- KPI 3: Peak Day Velocity -->
-    <g>
-      <rect x="458" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="458" y="48" width="4" height="86" rx="2" fill="#10B981" />
-      <text x="474" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">PEAK SINGLE-DAY</text>
-      <text x="474" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">{m["peak_day_count"]}</text>
-      <text x="474" y="121" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5">{m["active_days"]} Active Days &#183; {escape(m["peak_day_date"])}</text>
-    </g>
+    <!-- KPI 3: Stars & Forks -->
+    <rect x="458" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="458" y="48" width="3.5" height="86" rx="1.5" fill="#3B82F6" />
+    <text x="472" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STARS &amp; FORKS RECEIVED</text>
+    <text x="472" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">{m["total_stars"]} {star_word} <tspan fill="#93C5FD" font-size="17">&#183; {m["total_forks"]} {fork_word}</tspan></text>
+    <text x="472" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Verified GraphQL repo totals</text>
 
-    <!-- KPI 4: Active Streak & PRs -->
-    <g>
-      <rect x="675" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="675" y="48" width="4" height="86" rx="2" fill="#F59E0B" />
-      <text x="691" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">STREAK &amp; PULL REQUESTS</text>
-      <text x="691" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800">{m["current_streak"]}d <tspan fill="#FCD34D" font-size="18" font-weight="700">&#183; {m["pull_requests"]} PRs</tspan></text>
-      <text x="691" y="121" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="10.5">Longest {m["longest_streak"]}d &#183; {m["repos_created"]} Repos New</text>
-    </g>
+    <!-- KPI 4: PRs, Issues & Reviews -->
+    <rect x="675" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="675" y="48" width="3.5" height="86" rx="1.5" fill="#A78BFA" />
+    <text x="689" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">PRS, ISSUES &amp; REVIEWS</text>
+    <text x="689" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">{m["pull_requests"]} PRs <tspan fill="#C4B5FD" font-size="16">&#183; {m["issues"]} Iss &#183; {m["reviews"]} Rev</tspan></text>
+    <text x="689" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">{m["repos_created"]} new repositories created</text>
 
-    <!-- Full-Width Polyglot Language Footprint Strip -->
-    <rect x="24" y="148" width="852" height="84" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="40" y="170" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">
-      POLYGLOT CODEBASE FOOTPRINT ACROSS ALL {m["total_repos"]} OWNED &amp; COLLABORATIVE REPOSITORIES
+    <!-- Language Distribution Strip -->
+    <rect x="24" y="148" width="852" height="106" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="40" y="170" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">
+      REPOSITORY LANGUAGE COMPOSITION (BYTES ACROSS {m["total_repos"]} NON-FORK, NON-ARCHIVED REPOS)
     </text>
 
     <g clip-path="url(#lang-bar-clip)">
@@ -380,25 +623,28 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
     <g font-family="ui-monospace, monospace" font-size="10">
       {'      '.join(legend_svg)}
     </g>
+
+    <text x="40" y="239" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="10">
+      Note: Reflects actual repository language byte share rather than individual proficiency; forks and archived repositories are excluded.
+    </text>
   </g>
-  <rect x="1" y="1" width="898" height="248" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="272" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
 '''
 
 
 def render_insights_svg(m: dict[str, Any]) -> str:
-    """Render assets/analytics-insights.svg (900x246) with monthly bars & weekday rhythm."""
+    """Render assets/analytics-insights.svg (900x284): Streaks, monthly/weekly cadence & insights."""
     months = m["monthly"]
     max_month = max((v for _, v in months), default=1) or 1
 
-    # Left panel chart area: x=42..416 (width=374), y=92..182 (max bar height=82)
     chart_left = 44
     chart_w = 370
     n_m = max(1, len(months))
     step = chart_w / n_m
     bar_w = min(28, max(14, round(step * 0.56)))
-    base_y = 178
-    max_bar_h = 80
+    base_y = 210
+    max_bar_h = 74
 
     month_bars = []
     for idx, (ym, val) in enumerate(months):
@@ -406,8 +652,8 @@ def render_insights_svg(m: dict[str, Any]) -> str:
         bh = 3 if val == 0 else max(6, round((val / max_month) * max_bar_h))
         by = base_y - bh
         is_peak = val == max_month and val > 0
-        fill = "url(#bar-peak-grad)" if is_peak else ("#3B82F6" if val >= 25 else "#1E293B")
-        op = "1" if val > 0 else "0.65"
+        fill = "#14B8A6" if is_peak else ("#6366F1" if val >= 25 else "#1E293B")
+        op = "1" if val > 0 else "0.7"
         lbl = MONTH_ABBR.get(ym[5:], ym[5:])
         cx = round(bx + bar_w / 2, 1)
         val_txt = ""
@@ -416,24 +662,23 @@ def render_insights_svg(m: dict[str, Any]) -> str:
             val_txt = f'<text x="{cx}" y="{by - 5}" text-anchor="middle" fill="{v_color}" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{val}</text>'
         month_bars.append(
             f'{val_txt}\n'
-            f'      <rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="3.5" fill="{fill}" fill-opacity="{op}" />\n'
-            f'      <text x="{cx}" y="194" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">{lbl}</text>'
+            f'      <rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="3" fill="{fill}" fill-opacity="{op}" />\n'
+            f'      <text x="{cx}" y="226" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">{lbl}</text>'
         )
 
-    # Right panel weekday bars: x=480..856, 7 rows y=82..188
     weekday = m["weekday"]
     max_wd = max(weekday.values(), default=1) or 1
     wd_rows = []
     track_x = 516
     track_w = 296
     for row_i, wd in enumerate(DISPLAY_WEEKDAY_ORDER):
-        ry = 80 + row_i * 17
+        ry = 114 + row_i * 17
         val = weekday[wd]
         bw = 4 if val == 0 else max(8, round((val / max_wd) * track_w))
         is_top = val == max_wd and val > 0
-        bar_col = "#10B981" if is_top else ("#8B5CF6" if val >= max_wd * 0.25 else "#38BDF8")
+        bar_col = "#14B8A6" if is_top else ("#8B5CF6" if val >= max_wd * 0.25 else "#3B82F6")
         name_col = "#F8FAFC" if is_top else "#94A3B8"
-        val_col = "#6EE7B7" if is_top else "#CBD5E1"
+        val_col = "#5EEAD4" if is_top else "#CBD5E1"
         wd_rows.append(
             f'<text x="476" y="{ry + 9}" fill="{name_col}" font-family="ui-monospace, monospace" font-size="10" font-weight="600">{WEEKDAY_NAMES[wd]}</text>\n'
             f'      <rect x="{track_x}" y="{ry}" width="{track_w}" height="10" rx="5" fill="#090D16" />\n'
@@ -441,81 +686,261 @@ def render_insights_svg(m: dict[str, Any]) -> str:
             f'      <text x="858" y="{ry + 9}" text-anchor="end" fill="{val_col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{val}</text>'
         )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="Engineering Insights: Monthly Contribution Momentum and Weekday Build Rhythm">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="100%" role="img" aria-label="Contribution Intelligence: Streaks, Consistency, Monthly Momentum and Weekly Coding Rhythm">
+  <title>Contribution Intelligence &amp; Engineering Activity Insights</title>
+  <desc>Current streak {m["current_streak"]} days, longest streak {m["longest_streak"]} days, {m["consistency_pct"]}% active-day consistency, peak day {m["peak_day_count"]} contributions, monthly trends, and Mon-Sun rhythm.</desc>
   <defs>
-    <linearGradient id="ins-top-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14B8A6" />
-      <stop offset="50%" stop-color="#3B82F6" />
-      <stop offset="100%" stop-color="#8B5CF6" />
-    </linearGradient>
-    <linearGradient id="bar-peak-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#2DD4BF" />
-      <stop offset="100%" stop-color="#0D9488" />
-    </linearGradient>
     <clipPath id="ins-card-clip">
-      <rect x="1" y="1" width="898" height="248" rx="12" />
+      <rect x="1" y="1" width="898" height="282" rx="12" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#ins-card-clip)">
-    <rect x="1" y="1" width="898" height="248" fill="#090D16" />
-    <rect x="1" y="1" width="898" height="3.5" fill="url(#ins-top-grad)" />
+    <rect x="1" y="1" width="898" height="282" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="3" fill="#8B5CF6" />
 
-    <text x="24" y="31" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">
-      ENGINEERING INSIGHTS // VELOCITY TRAJECTORY &amp; CODING RHYTHM
+    <text x="24" y="31" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+      CONTRIBUTION INTELLIGENCE // STREAKS, CADENCE &amp; CODING RHYTHM
+    </text>
+    <rect x="650" y="15" width="226" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <text x="763" y="29.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">
+      CONSISTENCY: {m["active_days"]}/{m["tracked_window_len"]} DAYS ({m["consistency_pct"]}%)
     </text>
 
+    <!-- 4 Compact Actual Contribution Metric Pills -->
+    <rect x="24" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
+    <text x="36" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">CURRENT STREAK <tspan fill="#5EEAD4" font-weight="700">{m["current_streak"]}d</tspan></text>
+
+    <rect x="241" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
+    <text x="253" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">LONGEST <tspan fill="#F8FAFC" font-weight="700">{m["longest_streak"]}d</tspan> <tspan fill="#64748B">({escape(m["longest_range"])})</tspan></text>
+
+    <rect x="458" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
+    <text x="470" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">ACTIVE DAY AVG <tspan fill="#C4B5FD" font-weight="700">{m["avg_per_active_day"]}</tspan> <tspan fill="#64748B">/day</tspan></text>
+
+    <rect x="675" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
+    <text x="687" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">PEAK UTC DAY <tspan fill="#5EEAD4" font-weight="700">{m["peak_day_count"]}</tspan> <tspan fill="#64748B">({escape(m["peak_day_date"][:6])})</tspan></text>
+
     <!-- Left Card: Monthly Momentum -->
-    <rect x="24" y="46" width="418" height="160" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="40" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">Monthly Build Momentum (2026)</text>
-    <line x1="40" y1="178" x2="424" y2="178" stroke="#1E293B" stroke-width="1" />
-    <line x1="40" y1="138" x2="424" y2="138" stroke="#1E293B" stroke-dasharray="3 3" stroke-width="0.9" />
+    <rect x="24" y="84" width="418" height="152" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="40" y="104" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Monthly Contribution Trend (Actual Calendar)</text>
+    <line x1="40" y1="210" x2="424" y2="210" stroke="#1E293B" stroke-width="1" />
+    <line x1="40" y1="173" x2="424" y2="173" stroke="#1E293B" stroke-dasharray="3 3" stroke-width="0.9" />
     {''.join(month_bars)}
 
     <!-- Right Card: Weekday Engineering Rhythm -->
-    <rect x="458" y="46" width="418" height="160" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="476" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">Weekly Engineering Rhythm (Mon-Sun)</text>
+    <rect x="458" y="84" width="418" height="152" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="476" y="104" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Weekly Activity Distribution (Mon-Sun UTC)</text>
     {''.join(wd_rows)}
 
-    <!-- Bottom Behavioral Insight Pills (3 across 852px -> each 274px, gap 15px) -->
-    <rect x="24" y="216" width="274" height="22" rx="6" fill="#042F2E" fill-opacity="0.65" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1" />
-    <text x="161" y="230.5" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PEAK DAY: {escape(m["peak_weekday_name"].upper())} ({m["peak_weekday_pct"]}% SHARE)</text>
+    <!-- Bottom Derived Insights (Explicitly Labeled) -->
+    <text x="24" y="258" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DERIVED INSIGHTS:</text>
 
-    <rect x="313" y="216" width="274" height="22" rx="6" fill="#1E1B4B" fill-opacity="0.7" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1" />
-    <text x="450" y="230.5" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{escape(m["mom_label"])}</text>
+    <rect x="132" y="244" width="236" height="22" rx="6" fill="#042F2E" fill-opacity="0.55" stroke="#14B8A6" stroke-opacity="0.4" stroke-width="1" />
+    <text x="250" y="258.5" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PEAK DAY: {escape(m["peak_weekday_name"].upper())} ({m["peak_weekday_pct"]}% SHARE)</text>
 
-    <rect x="602" y="216" width="274" height="22" rx="6" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
-    <text x="739" y="230.5" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">DEEP PRIVATE R&amp;D: {m["private_pct"]}% &#183; WEEKEND {m["weekend_pct"]}%</text>
+    <rect x="380" y="244" width="236" height="22" rx="6" fill="#1E1B4B" fill-opacity="0.65" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1" />
+    <text x="498" y="258.5" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{escape(m["mom_label"])}</text>
+
+    <rect x="628" y="244" width="248" height="22" rx="6" fill="#111827" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1" />
+    <text x="752" y="258.5" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PRIVATE R&amp;D: {m["private_pct"]}% &#183; WEEKEND {m["weekend_pct"]}%</text>
   </g>
-  <rect x="1" y="1" width="898" height="248" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="282" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
 '''
 
 
-def main() -> int:
-    token = resolve_token()
-    user = fetch_graphql(token, USERNAME)
+def render_repositories_svg(m: dict[str, Any]) -> str:
+    """Render assets/analytics-repositories.svg (900x268): Repository growth & public activity."""
+    q_counts = m["quarter_counts"]
+    max_q = max(q_counts.values(), default=1) or 1
+    q_bars = []
+    q_keys = ["Q1", "Q2", "Q3", "Q4"]
+    q_colors = ["#334155", "#3B82F6", "#8B5CF6", "#14B8A6"]
+    for idx, qk in enumerate(q_keys):
+        qv = q_counts[qk]
+        bx = 42 + idx * 62
+        bh = 4 if qv == 0 else max(8, round((qv / max_q) * 48))
+        by = 192 - bh
+        q_bars.append(
+            f'<text x="{bx + 18}" y="{by - 4}" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{qv}</text>\n'
+            f'      <rect x="{bx}" y="{by}" width="36" height="{bh}" rx="4" fill="{q_colors[idx]}" />\n'
+            f'      <text x="{bx + 18}" y="206" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">{qk}</text>'
+        )
+
+    rows_svg = []
+    top_repos = m["top_public_repos"]
+    for idx, r in enumerate(top_repos):
+        ry = 104 + idx * 24
+        bg = "#0F172A" if idx % 2 == 0 else "#111827"
+        name = r["name"]
+        if len(name) > 27:
+            name = name[:25] + ".."
+        lang = r["lang"][:11]
+        commits_lbl = f'{r["commits"]} commits' if r["commits"] != 1 else "1 commit"
+        extra = f' &#183; {r["prs"]} PRs' if r["prs"] > 0 else (f' &#183; {r["forks"]} fork' if r["forks"] > 0 else "")
+        rows_svg.append(
+            f'<rect x="338" y="{ry - 14}" width="526" height="21" rx="4" fill="{bg}" />\n'
+            f'      <text x="348" y="{ry}" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">{escape(name)}</text>\n'
+            f'      <text x="560" y="{ry}" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">{escape(lang)}</text>\n'
+            f'      <text x="668" y="{ry}" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{commits_lbl}{extra}</text>\n'
+            f'      <text x="854" y="{ry}" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">{escape(r["pushed"])}</text>'
+        )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="100%" role="img" aria-label="Repository Portfolio Analytics: Quarterly Growth and Most Active Public Repositories">
+  <title>Repository Portfolio &amp; Development Activity</title>
+  <desc>Quarterly repository creation trends across {m["target_year"]} and public non-fork repository activity separating commit depth from last pushed dates.</desc>
+  <defs>
+    <clipPath id="rep-card-clip">
+      <rect x="1" y="1" width="898" height="266" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rep-card-clip)">
+    <rect x="1" y="1" width="898" height="266" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="3" fill="#3B82F6" />
+
+    <text x="24" y="31" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+      REPOSITORY PORTFOLIO // PUBLIC PROJECT ACTIVITY &amp; GROWTH TRENDS
+    </text>
+    <rect x="650" y="15" width="226" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <text x="763" y="29.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">FILTER: NON-FORK &#183; NON-ARCHIVED</text>
+
+    <!-- Left Panel: Creation Growth & Portfolio Breakdown -->
+    <rect x="24" y="46" width="286" height="196" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="40" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Repository Growth ({escape(m["target_year"])})</text>
+    <text x="40" y="88" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
+      Active: <tspan fill="#F8FAFC" font-weight="700">{m["total_repos"]}</tspan> ({m["public_repos"]} Pub / {m["private_repos"]} Priv)
+    </text>
+    <text x="40" y="105" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
+      Forks/Archived: <tspan fill="#CBD5E1">{m["fork_or_archived"]}</tspan> &#183; Stars: <tspan fill="#CBD5E1">{m["total_stars"]}</tspan>
+    </text>
+    <line x1="40" y1="192" x2="294" y2="192" stroke="#1E293B" stroke-width="1" />
+    {''.join(q_bars)}
+    <text x="40" y="227" fill="#64748B" font-family="system-ui, sans-serif" font-size="9.5">
+      Private repo totals aggregated; names withheld.
+    </text>
+
+    <!-- Right Panel: Featured & Active Public Repositories -->
+    <rect x="324" y="46" width="552" height="196" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="342" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Active Public Repositories (Commit Depth vs Last Push)</text>
+    <text x="348" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">REPOSITORY</text>
+    <text x="560" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">STACK</text>
+    <text x="668" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">DEFAULT BRANCH</text>
+    <text x="854" y="85" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">LAST PUSH</text>
+    {''.join(rows_svg)}
+
+    <text x="24" y="256" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="10">
+      Note: Last push dates include clean releases and migrations; default-branch commit counts reflect sustained commit history.
+    </text>
+  </g>
+  <rect x="1" y="1" width="898" height="266" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
+</svg>
+'''
+
+
+def validate_svg_safe(svg_text: str, forbidden_tokens: tuple[str, ...] = ()) -> None:
+    """Validate XML well-formedness and ensure zero scripts or leaked tokens exist."""
+    lower = svg_text.lower()
+    if "<script" in lower or "<foreignobject" in lower:
+        raise ValueError("Forbidden SVG element detected (<script> or <foreignObject>).")
+    for pat in SECRET_PATTERNS:
+        if pat.search(svg_text):
+            raise ValueError("Potential GitHub credential pattern detected inside rendered SVG.")
+    for secret in forbidden_tokens:
+        if secret and secret in svg_text:
+            raise ValueError("Resolved credential string leaked into SVG output.")
+    ET.fromstring(svg_text)
+
+
+def atomic_write_text(target: Path, content: str) -> bool:
+    """Atomically write text file via temp file if content changed; return True if updated."""
+    if target.exists():
+        existing = target.read_text(encoding="utf-8")
+        if existing == content:
+            return False
+
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_path = tempfile.mkstemp(prefix=f".{target.stem}-", suffix=".tmp", dir=str(target.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(content)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp_path, target)
+    except Exception:
+        if os.path.exists(tmp_path):
+            os.unlink(tmp_path)
+        raise
+    return True
+
+
+def run_generation(
+    assets_dir: Path = ASSETS_DIR,
+    soft_fail: bool = False,
+    allow_public_only: bool = False,
+    dry_run: bool = False,
+) -> int:
+    """Execute end-to-end GraphQL telemetry fetch, validation, and atomic SVG rendering."""
+    try:
+        token = resolve_token()
+        user = fetch_user_with_pagination(token, USERNAME)
+    except AnalyticsFetchError as exc:
+        print(f"[analytics] Fetch warning: {exc}", file=sys.stderr)
+        if soft_fail:
+            print("[analytics] Preserving existing validated SVG assets (--soft-fail).", file=sys.stderr)
+            return 0
+        return 1
+
     metrics = compute_metrics(user)
 
-    has_private_scope = os.environ.get("PROFILE_STATS_TOKEN", "").strip() != "" or os.environ.get("GITHUB_ACTIONS", "") != "true"
-    if os.environ.get("GITHUB_ACTIONS", "") == "true" and not has_private_scope and metrics["private_contributions"] == 0:
-        print("Skipping overwrite: running in Actions without PROFILE_STATS_TOKEN and existing SVGs hold private-inclusive counts.")
+    running_in_actions = os.environ.get("GITHUB_ACTIONS", "") == "true"
+    has_private_token = bool(os.environ.get("PROFILE_STATS_TOKEN", "").strip())
+    if running_in_actions and not has_private_token and not allow_public_only and metrics["auth_scope"] == "PUBLIC ONLY":
+        print("[analytics] Preserving private-inclusive SVG baseline (no PROFILE_STATS_TOKEN in Actions).")
         return 0
 
-    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
-    telemetry_path = ASSETS_DIR / "analytics-telemetry.svg"
-    insights_path = ASSETS_DIR / "analytics-insights.svg"
+    rendered = {
+        "analytics-telemetry.svg": render_telemetry_svg(metrics),
+        "analytics-insights.svg": render_insights_svg(metrics),
+        "analytics-repositories.svg": render_repositories_svg(metrics),
+    }
 
-    telemetry_path.write_text(render_telemetry_svg(metrics), encoding="utf-8")
-    insights_path.write_text(render_insights_svg(metrics), encoding="utf-8")
+    for name, svg in rendered.items():
+        validate_svg_safe(svg, forbidden_tokens=(token,))
 
+    if dry_run:
+        print(f"[analytics] Dry run validated 3 SVGs ({metrics['auth_scope']}, repos={metrics['total_repos']}).")
+        return 0
+
+    updated_files = []
+    for name, svg in rendered.items():
+        path = assets_dir / name
+        if atomic_write_text(path, svg):
+            updated_files.append(f"{name} ({path.stat().st_size} B)")
+
+    changed_msg = ", ".join(updated_files) if updated_files else "no content diff"
     print(
-        f"Generated telemetry ({telemetry_path.stat().st_size} B) & insights ({insights_path.stat().st_size} B): "
-        f"total={metrics['total_contributions']}, repos={metrics['total_repos']}, "
-        f"streak={metrics['current_streak']}d/{metrics['longest_streak']}d, peak={metrics['peak_day_count']} ({metrics['peak_day_date']})"
+        f"[analytics] scope={metrics['auth_scope']} | total={metrics['total_contributions']} | "
+        f"repos={metrics['total_repos']} | streak={metrics['current_streak']}d/{metrics['longest_streak']}d | "
+        f"updated=[{changed_msg}]"
     )
     return 0
 
 
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Generate GitHub Analytics SVGs.")
+    parser.add_argument("--soft-fail", action="store_true", help="Exit 0 and preserve previous SVGs if API fails.")
+    parser.add_argument("--allow-public-only", action="store_true", help="Allow overwriting private-inclusive SVGs when private data is absent.")
+    parser.add_argument("--dry-run", action="store_true", help="Validate GraphQL payload and SVG XML without writing files.")
+    return parser.parse_args(argv)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    args = parse_args()
+    sys.exit(
+        run_generation(
+            soft_fail=args.soft_fail,
+            allow_public_only=args.allow_public_only,
+            dry_run=args.dry_run,
+        )
+    )
