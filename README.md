@@ -6,15 +6,15 @@
 <br />
 
 <p>
-  <strong>AI Engineer</strong> &nbsp;·&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;·&nbsp; <strong>Full-Stack Developer</strong><br />
-  <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;·&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub><br />
-  <sub><strong>Available for Hire:</strong> AI &amp; Software Engineering &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; Strategic Collaborations</sub>
+  <strong>AI Engineer</strong> &nbsp;&middot;&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;&middot;&nbsp; <strong>Full-Stack Developer</strong><br />
+  <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;&middot;&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub><br />
+  <sub><strong>Open to Collaborate:</strong> AI &amp; Software Engineering &nbsp;&middot;&nbsp; Full-Time Roles &nbsp;&middot;&nbsp; Technical Partnerships &nbsp;&middot;&nbsp; Strategic Collaborations</sub>
 </p>
 
 <!-- PRIMARY EXECUTIVE CTAS & NAVIGATION -->
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Hiring%20%2F%20Technical%20Partnership%20Inquiry">
-    <img src="https://img.shields.io/badge/Hire_Me-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Hire Arudkumaran Vengadeswaran via Email" height="28" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Collaboration%20%2F%20Technical%20Partnership%20Inquiry">
+    <img src="https://img.shields.io/badge/Let's_Collaborate-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email Arudkumaran Vengadeswaran to collaborate or partner" height="28" />
   </a>
   &nbsp;
   <a href="#featured-projects">
@@ -38,7 +38,7 @@
     <a href="#additional-engineering-work">Additional Work</a> &nbsp;·&nbsp;
     <a href="#enterprise-technology-matrix">Technology Matrix</a> &nbsp;·&nbsp;
     <a href="#engineering-telemetry--governance-metrics">Telemetry</a> &nbsp;·&nbsp;
-    <a href="#hire-me--strategic-partnerships">Hire Me</a>
+    <a href="#lets-work-together">Collaborate</a>
   </sub>
 </p>
 
@@ -436,9 +436,9 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-## Hire Me &amp; Strategic Partnerships
+## Let's Work Together
 
-> Available for engineering hires, technical partnerships, and high-impact collaborations: building reliable AI platforms and distributed backend systems.
+> Open to full-time engineering roles, technical partnerships, and high-impact collaborations — building reliable AI platforms, distributed backend systems, and audit-grade software products.
 
 <div align="center">
 
@@ -447,12 +447,12 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 </p>
 
 <p>
-  <strong>Available For:</strong> Hiring (AI &amp; Software Engineering) &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; Startup &amp; Enterprise Collaborations
+  <strong>Open For:</strong> Full-Time Roles (AI &amp; Software Engineering) &nbsp;&middot;&nbsp; Technical Partnerships &nbsp;&middot;&nbsp; Startup &amp; Enterprise Collaborations &nbsp;&middot;&nbsp; Contract Engagements
 </p>
 
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Hiring%20%2F%20Technical%20Partnership%20Inquiry">
-    <img src="https://img.shields.io/badge/Hire_Me-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to hire or partner" height="30" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Collaboration%20%2F%20Technical%20Partnership%20Inquiry">
+    <img src="https://img.shields.io/badge/Let's_Collaborate-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to collaborate or partner" height="30" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
