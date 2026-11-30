@@ -7,13 +7,14 @@
 
 <p>
   <strong>AI Engineer</strong> &nbsp;·&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;·&nbsp; <strong>Full-Stack Technical Partner</strong><br />
-  <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;·&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub>
+  <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;·&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub><br />
+  <sub><strong>Open to Work:</strong> Software &amp; AI Engineering Roles &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; R&amp;D Collaborations</sub>
 </p>
 
 <!-- PRIMARY EXECUTIVE CTAS & NAVIGATION -->
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Enterprise%20Engineering%20Inquiry">
-    <img src="https://img.shields.io/badge/Initiate_Partnership-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Initiate Technical Partnership via Email" height="28" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Engineering%20Role%20%2F%20Technical%20Partnership%20Inquiry">
+    <img src="https://img.shields.io/badge/Roles_%26_Partnerships-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email regarding Engineering Roles, Technical Partnerships or Collaborations" height="28" />
   </a>
   &nbsp;
   <a href="#flagship-architectural-case-studies">
@@ -437,7 +438,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ## Executive Engagement &amp; Strategic Partnerships
 
-> Partnering with founders, engineering organizations, and R&amp;D teams on high-impact AI architectures, zero-to-one product builds, and resilient backend systems.
+> Open to work across full-time engineering roles, technical partnerships, and high-impact collaborations: architecting reliable AI platforms and distributed backend systems.
 
 <div align="center">
 
@@ -446,12 +447,12 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 </p>
 
 <p>
-  <strong>Engagement Scope:</strong> AI &amp; Systems Architecture &nbsp;·&nbsp; Founding Full-Stack Engineering &nbsp;·&nbsp; Enterprise R&amp;D Collaborations
+  <strong>Open to Work &amp; Engagement:</strong> AI &amp; Software Engineering Roles &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; Startup &amp; Enterprise Collaborations
 </p>
 
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Enterprise%20Engineering%20Inquiry">
-    <img src="https://img.shields.io/badge/Initiate_Partnership-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to initiate partnership" height="30" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Engineering%20Role%20%2F%20Technical%20Partnership%20Inquiry">
+    <img src="https://img.shields.io/badge/Roles_%26_Partnerships-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com regarding roles, partnerships or collaborations" height="30" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
