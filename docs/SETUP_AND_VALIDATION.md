@@ -110,6 +110,6 @@ The scheduled workflow template is stored at [`docs/workflows/analytics.yml`](wo
 
 - [x] `python -m unittest discover -s tests -v` (`7` unit tests covering pagination, exclusions, streaks, XML/secret guards, atomic preservation, and rate-limit retries)
 - [x] Live GraphQL SVG generation (`analytics-telemetry.svg`, `analytics-insights.svg`, `analytics-repositories.svg`) validated as well-formed XML without `<script>` or `<foreignObject>`
-- [x] Redundant third-party stats cards removed from `README.md` while keeping Hero, Executive Summary, Flagship Case Studies, Technology Matrix, and Partnership sections intact
+- [x] Redundant third-party stats cards removed from `README.md` while keeping Hero, Executive Summary, Featured Projects, Technology Matrix, and Hire Me / Partnership sections intact
 - [x] Recent repositories (`CANOPIQ` Phase 6 backend & PostgreSQL 18 RLS, `ecommerce-platform`, `Sheha-75/UrbanFlow_AI`) audited from source and deleted entries removed
 - [x] Public profile (`https://github.com/arudkumaran19`) live at HTTP `200` and `.github/workflows/snake.yml` scheduled runs green

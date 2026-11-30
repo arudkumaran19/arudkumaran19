@@ -6,19 +6,19 @@
 <br />
 
 <p>
-  <strong>AI Engineer</strong> &nbsp;·&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;·&nbsp; <strong>Full-Stack Technical Partner</strong><br />
+  <strong>AI Engineer</strong> &nbsp;·&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;·&nbsp; <strong>Full-Stack Developer</strong><br />
   <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;·&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub><br />
-  <sub><strong>Open to Work:</strong> Software &amp; AI Engineering Roles &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; R&amp;D Collaborations</sub>
+  <sub><strong>Available for Hire:</strong> AI &amp; Software Engineering &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; Strategic Collaborations</sub>
 </p>
 
 <!-- PRIMARY EXECUTIVE CTAS & NAVIGATION -->
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Engineering%20Role%20%2F%20Technical%20Partnership%20Inquiry">
-    <img src="https://img.shields.io/badge/Roles_%26_Partnerships-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email regarding Engineering Roles, Technical Partnerships or Collaborations" height="28" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Hiring%20%2F%20Technical%20Partnership%20Inquiry">
+    <img src="https://img.shields.io/badge/Hire_Me-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Hire Arudkumaran Vengadeswaran via Email" height="28" />
   </a>
   &nbsp;
-  <a href="#flagship-architectural-case-studies">
-    <img src="https://img.shields.io/badge/Architectural_Case_Studies-1E293B?style=flat-square&logo=blueprint&logoColor=2DD4BF" alt="View Flagship Architectural Case Studies" height="28" />
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/Featured_Projects-1E293B?style=flat-square&logo=rocket&logoColor=2DD4BF" alt="View Featured Projects" height="28" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
@@ -34,11 +34,11 @@
   <sub>
     <a href="#executive-summary">Executive Summary</a> &nbsp;·&nbsp;
     <a href="#core-capabilities--architectural-domains">Capabilities</a> &nbsp;·&nbsp;
-    <a href="#flagship-architectural-case-studies">Case Studies</a> &nbsp;·&nbsp;
+    <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
     <a href="#additional-engineering-work">Additional Work</a> &nbsp;·&nbsp;
     <a href="#enterprise-technology-matrix">Technology Matrix</a> &nbsp;·&nbsp;
     <a href="#engineering-telemetry--governance-metrics">Telemetry</a> &nbsp;·&nbsp;
-    <a href="#executive-engagement--strategic-partnerships">Partnerships</a>
+    <a href="#hire-me--strategic-partnerships">Hire Me</a>
   </sub>
 </p>
 
@@ -75,9 +75,9 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-## Flagship Architectural Case Studies
+## Featured Projects
 
-> Each case study below documents the operational constraints, system topology, and verification controls derived directly from implemented source codebases. Expand any technical deep-dive drawer to inspect database schemas, locking semantics, and API boundaries.
+> Production-grade software and AI systems engineered for reliability, concurrency safety, and real-world impact. Expand any technical drawer for schema design, locking behavior, and API internals.
 
 <br />
 
@@ -436,9 +436,9 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-## Executive Engagement &amp; Strategic Partnerships
+## Hire Me &amp; Strategic Partnerships
 
-> Open to work across full-time engineering roles, technical partnerships, and high-impact collaborations: architecting reliable AI platforms and distributed backend systems.
+> Available for engineering hires, technical partnerships, and high-impact collaborations: building reliable AI platforms and distributed backend systems.
 
 <div align="center">
 
@@ -447,12 +447,12 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 </p>
 
 <p>
-  <strong>Open to Work &amp; Engagement:</strong> AI &amp; Software Engineering Roles &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; Startup &amp; Enterprise Collaborations
+  <strong>Available For:</strong> Hiring (AI &amp; Software Engineering) &nbsp;·&nbsp; Technical Partnerships &nbsp;·&nbsp; Startup &amp; Enterprise Collaborations
 </p>
 
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Engineering%20Role%20%2F%20Technical%20Partnership%20Inquiry">
-    <img src="https://img.shields.io/badge/Roles_%26_Partnerships-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com regarding roles, partnerships or collaborations" height="30" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Hiring%20%2F%20Technical%20Partnership%20Inquiry">
+    <img src="https://img.shields.io/badge/Hire_Me-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to hire or partner" height="30" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
