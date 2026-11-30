@@ -5,16 +5,16 @@
     <clipPath id="pm3"><rect x="611" y="1" width="288" height="182" rx="12" /></clipPath>
   </defs>
 
-  <!-- Card 1: Zero-to-One Builds -->
+  <!-- Card 1: Enterprise 0-to-1 Architecture -->
   <g clip-path="url(#pm1)">
     <rect x="1" y="1" width="288" height="182" fill="#090D16" />
     <rect x="1" y="1" width="288" height="3.5" fill="#8B5CF6" />
-    <text x="20" y="34" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="0.6">01 // ZERO-TO-ONE BUILDS</text>
-    <text x="20" y="60" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Founding &amp; Full-Stack Partner</text>
-    <text x="20" y="88" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">Turn complex product ideas into shipped</text>
-    <text x="20" y="106" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">systems: schema, API, UI, CI/CD &amp; deploy.</text>
+    <text x="20" y="34" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="0.6">01 // ENTERPRISE ARCHITECTURE</text>
+    <text x="20" y="60" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Zero-to-One System Builds</text>
+    <text x="20" y="88" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">Full architectural ownership from ADRs</text>
+    <text x="20" y="106" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">and DB invariants to CI/CD &amp; cloud launch.</text>
     <rect x="20" y="132" width="248" height="32" rx="7" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.35" />
-    <text x="32" y="152" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">PROOF: 8 SYSTEMS + LIVE DEPLOYMENTS</text>
+    <text x="32" y="152" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">DELIVERY: 8 SYSTEMS + LIVE DEPLOY</text>
   </g>
   <rect x="1" y="1" width="288" height="182" rx="12" fill="none" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.2" />
 

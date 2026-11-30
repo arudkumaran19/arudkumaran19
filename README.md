@@ -1,45 +1,43 @@
 <div align="center">
 
-<!-- HERO / INTRODUCTION -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran | AI Engineer, Software Developer, Intelligent Systems &amp; Technology Innovation" />
+<!-- HERO / EXECUTIVE POSITIONING -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran | AI Engineer, Enterprise Systems Architect, Technical Partner" />
 
-<br /><br />
-
-<a href="https://github.com/arudkumaran19">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3100&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=40&lines=AI+Engineer+%26+Multi-Agent+Systems+Builder;Full-Stack+%26+Systems+Developer+(Rust+%C2%B7+Java+%C2%B7+Python);Designing+Concurrency-Safe+%26+Intelligent+Products;BSc+IT+(AI)+%2B+Food+Production+%26+Tech+Management" alt="Animated typing introduction of Arudkumaran Vengadeswaran" />
-</a>
+<br />
 
 <p>
-  <sub><strong>AI Engineer</strong> · <strong>Software Developer</strong> · <strong>Intelligent Systems &amp; Technology Innovation</strong></sub><br />
-  <sub>SLIIT Malabe (BSc Hons IT: Artificial Intelligence) &nbsp;·&nbsp; Wayamba University (BSc Food Production &amp; Technology Management)</sub>
+  <strong>AI Engineer</strong> &nbsp;·&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;·&nbsp; <strong>Full-Stack Technical Partner</strong><br />
+  <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;·&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub>
 </p>
 
-<!-- INTERACTIVE SECTION NAVIGATION & PRIMARY CTAs -->
+<!-- PRIMARY EXECUTIVE CTAS & NAVIGATION -->
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Collaboration%20Inquiry">
-    <img src="https://img.shields.io/badge/Partner_With_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Partner With Me via Email" height="30" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Enterprise%20Engineering%20Inquiry">
+    <img src="https://img.shields.io/badge/Initiate_Partnership-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Initiate Technical Partnership via Email" height="28" />
   </a>
-  <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/Featured_Systems-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Jump to Featured Systems" height="30" />
+  &nbsp;
+  <a href="#flagship-architectural-case-studies">
+    <img src="https://img.shields.io/badge/Architectural_Case_Studies-1E293B?style=flat-square&logo=blueprint&logoColor=2DD4BF" alt="View Flagship Architectural Case Studies" height="28" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
-    <img src="https://img.shields.io/badge/LinkedIn-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="30" />
+    <img src="https://img.shields.io/badge/LinkedIn_Profile-0F766E?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="28" />
   </a>
+  &nbsp;
   <a href="https://github.com/arudkumaran19?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="Browse GitHub Repositories" height="30" />
+    <img src="https://img.shields.io/badge/Source_Repositories-111827?style=flat-square&logo=github&logoColor=93C5FD" alt="Browse GitHub Repositories" height="28" />
   </a>
 </p>
 
 <p>
   <sub>
-    <a href="#about-me">Why Partner With Me</a> &nbsp;·&nbsp;
-    <a href="#what-i-do">Capabilities</a> &nbsp;·&nbsp;
-    <a href="#featured-projects">Featured Systems</a> &nbsp;·&nbsp;
-    <a href="#additional-projects">More Builds</a> &nbsp;·&nbsp;
-    <a href="#technical-expertise">Stack</a> &nbsp;·&nbsp;
-    <a href="#github-analytics">Live Telemetry</a> &nbsp;·&nbsp;
-    <a href="#currently-exploring">Focus</a> &nbsp;·&nbsp;
-    <a href="#partner-with-me">Start a Build</a>
+    <a href="#executive-summary">Executive Summary</a> &nbsp;·&nbsp;
+    <a href="#core-capabilities--architectural-domains">Capabilities</a> &nbsp;·&nbsp;
+    <a href="#flagship-architectural-case-studies">Case Studies</a> &nbsp;·&nbsp;
+    <a href="#additional-engineering-work">Additional Work</a> &nbsp;·&nbsp;
+    <a href="#enterprise-technology-matrix">Technology Matrix</a> &nbsp;·&nbsp;
+    <a href="#engineering-telemetry--governance-metrics">Telemetry</a> &nbsp;·&nbsp;
+    <a href="#executive-engagement--strategic-partnerships">Partnerships</a>
   </sub>
 </p>
 
@@ -47,27 +45,28 @@
 
 ---
 
-## About Me
+## Executive Summary
 
-> **"Most AI demos break the moment real users, messy data, or concurrent traffic hit them. I engineer complete systems that hold up under all three."**
+> **Designing software for regulated, data-intensive, and high-concurrency environments requires architectural restraint, explicit invariants, and verifiable delivery.**
 
-I partner with founders, product teams, and technical collaborators to turn ambitious AI and domain workflows into **fault-tolerant, audit-grade production software** across multi-agent orchestration, computer vision, distributed backends, and responsive web/mobile clients.
+I collaborate with founders, engineering leaders, and institutional teams to architect and deliver **production-grade AI platforms, distributed backends, and full-stack software products** from initial system specification through automated testing and cloud rollout.
 
-Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT Malabe) with a **BSc in Food Production &amp; Technology Management** (Wayamba University) gives me an uncommon systems edge: I design software around real operational, biological, and regulatory constraints rather than toy assumptions.
+Holding dual specialization in **Information Technology (Artificial Intelligence)** at SLIIT Malabe and **Food Production &amp; Technology Management** at Wayamba University anchors every system design in operational reality: thermal cold-chain constraints, agricultural diagnostic traceability, multi-outlet transactional integrity, and human-in-the-loop governance.
 
 <div align="center">
-  <img src="./assets/about-focus-strip.svg" width="100%" alt="Core Focus Areas: AI and Agentic Systems, Backend and Full-Stack, Cross-Disciplinary Rigor, Product Execution" />
+  <img src="./assets/about-focus-strip.svg" width="100%" alt="Executive Architectural Pillars: Agentic AI and Safety, Transactional Cores, Domain Rigor, Delivery Governance" />
 </div>
 
 <br />
 
-- **Full-Lifecycle Ownership (0 to Production):** I take end-to-end accountability across PostgreSQL schema invariants, Rust/Java/FastAPI service boundaries, React/Flutter UX, automated tests, and CI/CD pipelines.
-- **Built for High-Stakes Reliability:** Proven patterns across live projects include pessimistic `SELECT ... FOR UPDATE` inventory locks, SHA-256 tamper-evident audit chains, fail-closed `503` AI safety contracts, and PostgreSQL `FORCE ROW LEVEL SECURITY`.
-- **Solo Depth + High-Velocity Team Execution:** Equally comfortable solo-architecting `8`-subsystem platforms (`102+` commit POS systems, hybrid Rust/Java/PyTorch pipelines) or shipping `48.6M`-record datathon ML products inside focused 2-person teams.
+- **Architectural Governance &amp; Traceability:** Formalize system boundaries with Architecture Decision Records (ADRs), strict schema migrations (Alembic / Flyway `V1-V12`), and automated test suites (`pytest`, `cargo test`, `mvn test`).
+- **Concurrency &amp; Security Controls:** Enforce pessimistic row locking (`SELECT ... FOR UPDATE`), idempotency keys, SHA-256 forward-chained audit ledgers, Argon2id/CSRF hardening, and non-owner PostgreSQL `FORCE ROW LEVEL SECURITY`.
+- **Fail-Closed AI &amp; ML Discipline:** Couple `LangGraph` orchestration, RAG citation guardrails, and calibrated `PyTorch` / `HistGradientBoosting` pipelines with explicit validation gates and fail-closed `503` inference contracts.
+- **Full-Cycle Accountability:** Equally effective operating as sole lead architect on multi-language platforms (`Rust + Java 21 + Python + .NET 8`) or delivering `48.6M`-record analytical products inside focused two-engineer teams.
 
 ---
 
-## What I Do
+## Core Capabilities &amp; Architectural Domains
 
 <div align="center">
   <img src="./assets/what-i-do-cards.svg" width="100%" alt="Five Engineering Pillars: AI Engineering, Software Development, Intelligent Systems, Research and Innovation, Technology and Product Development" />
@@ -75,9 +74,9 @@ Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT 
 
 ---
 
-## Featured Projects
+## Flagship Architectural Case Studies
 
-> Every featured project below follows a unified architectural blueprint grounded directly in implemented source code. Expand any **Architecture &amp; Engineering Deep-Dive** drawer for database design, concurrency controls, and API internals.
+> Each case study below documents the operational constraints, system topology, and verification controls derived directly from implemented source codebases. Expand any technical deep-dive drawer to inspect database schemas, locking semantics, and API boundaries.
 
 <br />
 
@@ -236,7 +235,7 @@ Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT 
 
 <img src="./assets/arch-lifedrop.svg" width="100%" alt="LifeDrop MERN and Socket.IO Real-Time Blood Donor Architecture Diagram" />
 
-**Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media posts. I solo-engineered **LifeDrop** end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts, complete with JWT authentication, real-time notifications, and automated donor eligibility checks.
+**Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media channels. **LifeDrop** was architected and delivered solo end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts, complete with JWT authentication, real-time notifications, and automated donor eligibility checks.
 
 - **Stack:** `MongoDB` · `Express.js` · `React 18` · `Node.js` · `Socket.IO` · `JWT` · `Vite`
 
@@ -307,9 +306,9 @@ Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT 
 
 ---
 
-## Additional Projects
+## Additional Engineering Work
 
-| Project | Domain &amp; Engineering Summary | Link / Status |
+| Project | Domain &amp; Architectural Scope | Link / Status |
 | :--- | :--- | :--- |
 | **Biochem Metabolic Atlas** | Solo-engineered zero-build Vanilla JS SPA (`121.8 KB` JS) featuring an SM-2 spaced-repetition scheduler, compartment explorer, clinical cases, and offline `file://` persistence. | [arudkumaran19/biochem-metabolic-atlas](https://github.com/arudkumaran19/biochem-metabolic-atlas) |
 | **REVALORIS Starter Scaffold** | Contract-first MVP engineering scaffold aligning an AI B2B circular-materials marketplace around canonical JSON Schemas, FastAPI + Vite + Supabase boundaries, and AI safety specs. | `Private Repository` |
@@ -317,70 +316,70 @@ Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT 
 
 ---
 
-## Technical Expertise
+## Enterprise Technology Matrix
 
-> Click any icon strip or badge group to explore technologies verified directly across my repositories.
+> Production technologies organized by architectural tier and verified across live repositories.
 
 <table>
   <tbody>
     <tr>
-      <td width="24%"><strong>Languages</strong></td>
+      <td width="28%"><strong>01 · Languages &amp; Runtimes</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=py,java,rust,ts,cs,js,dart&theme=dark" alt="Python, Java, Rust, TypeScript, C#, JavaScript, Dart" height="30" />
+          <img src="https://skillicons.dev/icons?i=py,java,rust,ts,cs,js,dart&theme=dark" alt="Python, Java, Rust, TypeScript, C#, JavaScript, Dart" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/SQL-0D9488?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" height="30" />
+        <img src="https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=2DD4BF" alt="SQL" height="28" />
       </td>
     </tr>
     <tr>
-      <td><strong>AI, ML &amp; Vision</strong></td>
+      <td><strong>02 · AI, Agents &amp; Vision</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV, Scikit-learn" height="30" />
+          <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV, Scikit-learn" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/LangGraph-6D28D9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" height="30" />
-        <img src="https://img.shields.io/badge/RAG_Pipelines-0F766E?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG Pipelines" height="30" />
-        <img src="https://img.shields.io/badge/Pandas_%2F_NumPy-2563EB?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas and NumPy" height="30" />
-        <img src="https://img.shields.io/badge/Pydantic_v2-0891B2?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic v2" height="30" />
+        <img src="https://img.shields.io/badge/LangGraph-1E293B?style=flat-square&logo=langchain&logoColor=A78BFA" alt="LangGraph" height="28" />
+        <img src="https://img.shields.io/badge/RAG_Pipelines-1E293B?style=flat-square&logo=databricks&logoColor=2DD4BF" alt="RAG Pipelines" height="28" />
+        <img src="https://img.shields.io/badge/Pandas_%2F_NumPy-1E293B?style=flat-square&logo=pandas&logoColor=60A5FA" alt="Pandas and NumPy" height="28" />
+        <img src="https://img.shields.io/badge/Pydantic_v2-1E293B?style=flat-square&logo=pydantic&logoColor=38BDF8" alt="Pydantic v2" height="28" />
       </td>
     </tr>
     <tr>
-      <td><strong>Backend &amp; Real-Time</strong></td>
+      <td><strong>03 · Backends &amp; Real-Time</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="30" />
+          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Axum_%2F_Tokio-B45309?style=for-the-badge&logo=rust&logoColor=white" alt="Rust Axum and Tokio" height="30" />
-        <img src="https://img.shields.io/badge/SQLAlchemy_%2F_Flyway-D97706?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy and Flyway" height="30" />
-        <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-0284C7?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO and SignalR" height="30" />
+        <img src="https://img.shields.io/badge/Axum_%2F_Tokio-1E293B?style=flat-square&logo=rust&logoColor=F59E0B" alt="Rust Axum and Tokio" height="28" />
+        <img src="https://img.shields.io/badge/SQLAlchemy_%2F_Flyway-1E293B?style=flat-square&logo=sqlalchemy&logoColor=FCD34D" alt="SQLAlchemy and Flyway" height="28" />
+        <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-1E293B?style=flat-square&logo=socketdotio&logoColor=38BDF8" alt="Socket.IO and SignalR" height="28" />
       </td>
     </tr>
     <tr>
-      <td><strong>Frontend &amp; Mobile</strong></td>
+      <td><strong>04 · Client Platforms</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="30" />
+          <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Thymeleaf-059669?style=for-the-badge&logo=thymeleaf&logoColor=white" alt="Thymeleaf" height="30" />
+        <img src="https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square&logo=thymeleaf&logoColor=34D399" alt="Thymeleaf" height="28" />
       </td>
     </tr>
     <tr>
-      <td><strong>Databases &amp; Security</strong></td>
+      <td><strong>05 · Persistence &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&theme=dark" alt="PostgreSQL, MongoDB, Supabase" height="30" />
+          <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&theme=dark" alt="PostgreSQL, MongoDB, Supabase" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/MS_SQL_Server-B45309?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" height="30" />
-        <img src="https://img.shields.io/badge/Argon2id_%2F_bcrypt_%2F_SHA--256-047857?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Argon2id, bcrypt, and SHA-256" height="30" />
+        <img src="https://img.shields.io/badge/MS_SQL_Server-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=F59E0B" alt="Microsoft SQL Server" height="28" />
+        <img src="https://img.shields.io/badge/Argon2id_%2F_RLS_%2F_SHA--256-1E293B?style=flat-square&logo=letsencrypt&logoColor=34D399" alt="Argon2id, PostgreSQL RLS, and SHA-256" height="28" />
       </td>
     </tr>
     <tr>
-      <td><strong>DevOps &amp; Testing</strong></td>
+      <td><strong>06 · DevOps &amp; Verification</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="30" />
+          <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Pytest_%2F_Cargo_Test-0369A1?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest and Cargo Test" height="30" />
+        <img src="https://img.shields.io/badge/Pytest_%2F_Cargo_%2F_JUnit-1E293B?style=flat-square&logo=pytest&logoColor=60A5FA" alt="Pytest, Cargo Test, and JUnit" height="28" />
       </td>
     </tr>
   </tbody>
@@ -388,9 +387,9 @@ Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT 
 
 ---
 
-## GitHub Analytics
+## Engineering Telemetry &amp; Governance Metrics
 
-> Engineering telemetry &amp; coding-rhythm insights spanning all public and private repositories, paired with live streaks, 30-day velocity, and daily contribution snake.
+> Verified engineering telemetry spanning public and private repositories, coding-rhythm analytics, and 30-day commit velocity.
 
 <div align="center">
 
@@ -422,68 +421,60 @@ Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT 
   </a>
 </p>
 
-<p>
-  <sub><strong>CONTRIBUTION GRID VISUALIZATION</strong> &nbsp;·&nbsp; Automated Daily via GitHub Actions</sub><br />
+</div>
+
+<details>
+<summary><strong>Expand Daily Contribution Grid Visualization</strong> (Automated via GitHub Actions)</summary>
+<br />
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arudkumaran19/arudkumaran19/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arudkumaran19/arudkumaran19/output/github-contribution-grid-snake.svg" />
     <img width="100%" src="https://raw.githubusercontent.com/arudkumaran19/arudkumaran19/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph snake" />
   </picture>
-</p>
-
 </div>
+</details>
 
 ---
 
-## Currently Exploring
+## Research &amp; Engineering Priorities
 
-<p>
-  <img src="https://img.shields.io/badge/Agentic_AI-6D28D9?style=flat-square" alt="Agentic AI" />
-  <img src="https://img.shields.io/badge/LLM_Applications-2563EB?style=flat-square" alt="LLM Applications" />
-  <img src="https://img.shields.io/badge/RAG_Evaluation-0D9488?style=flat-square" alt="RAG Evaluation" />
-  <img src="https://img.shields.io/badge/Computer_Vision_%26_PyTorch-10B981?style=flat-square" alt="Computer Vision and PyTorch" />
-  <img src="https://img.shields.io/badge/MLOps_%26_Observability-D97706?style=flat-square" alt="MLOps and Observability" />
-  <img src="https://img.shields.io/badge/Production_AI_Systems-E11D48?style=flat-square" alt="Production AI Systems" />
-</p>
-
-- **Agentic AI &amp; Guardrails:** Multi-agent routing policies, tool-permission boundaries, circuit breakers, and human-in-the-loop sign-off.
-- **Computer Vision &amp; Dataset Provenance:** SHA-256 deduplication, leakage-safe splitting, calibration, and PyTorch evaluation pipelines.
-- **MLOps &amp; Hybrid Systems:** Containerized inference, Rust/Java/Python service boundaries, multi-provider failover, and fail-closed API contracts.
+- **Agentic AI &amp; Governance:** Multi-agent routing policies, tool-permission boundaries, circuit breakers, and mandatory human-in-the-loop sign-off.
+- **Computer Vision &amp; Data Provenance:** SHA-256 deduplication, leakage-safe splitting, temperature calibration, and PyTorch evaluation pipelines.
+- **Distributed &amp; Hybrid Systems:** Containerized inference, Rust/Java/Python service boundaries, PostgreSQL RLS isolation, and fail-closed API contracts.
 
 ---
 
-## Partner With Me
+## Executive Engagement &amp; Strategic Partnerships
 
-> Looking for a technical co-builder, AI &amp; systems architect, or full-stack founding engineer who ships reliable end-to-end products? Let's build something measurable.
+> Partnering with founders, engineering organizations, and R&amp;D teams on high-impact AI architectures, zero-to-one product builds, and resilient backend systems.
 
 <div align="center">
 
 <p>
-  <img src="./assets/partnership-models.svg" width="100%" alt="Ways to Partner: Zero-to-One Full-Stack Builds, Guarded AI and ML Engineering, Backend and Security Hardening" />
+  <img src="./assets/partnership-models.svg" width="100%" alt="Engagement Models: Zero-to-One System Builds, Guarded AI and ML Engineering, Backend and Security Hardening" />
 </p>
 
 <p>
-  <strong>Open for:</strong> Founding / Full-Stack Engineering Roles &nbsp;·&nbsp; AI &amp; Agentic Product Builds &nbsp;·&nbsp; High-Impact Startup &amp; R&amp;D Collaborations
+  <strong>Engagement Scope:</strong> AI &amp; Systems Architecture &nbsp;·&nbsp; Founding Full-Stack Engineering &nbsp;·&nbsp; Enterprise R&amp;D Collaborations
 </p>
 
 <p>
-  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Collaboration%20Inquiry">
-    <img src="https://img.shields.io/badge/Start_a_Conversation-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to start a partnership" height="32" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Enterprise%20Engineering%20Inquiry">
+    <img src="https://img.shields.io/badge/Initiate_Partnership-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to initiate partnership" height="30" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="32" />
+    <img src="https://img.shields.io/badge/LinkedIn_Executive_Profile-0F766E?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="30" />
   </a>
+  &nbsp;
   <a href="https://github.com/arudkumaran19?tab=repositories">
-    <img src="https://img.shields.io/badge/Inspect_Codebases-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Browse arudkumaran19 repositories" height="32" />
+    <img src="https://img.shields.io/badge/Inspect_Source_Codebases-1E293B?style=flat-square&logo=github&logoColor=93C5FD" alt="Browse arudkumaran19 repositories" height="30" />
   </a>
 </p>
 
 <br />
 
-<img src="./assets/footer-banner.svg" width="100%" alt="Great systems turn complex intelligence into quiet reliability | Arudkumaran Vengadeswaran" />
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=arudkumaran19&label=PROFILE+VIEWS&color=10B981&style=flat-square" alt="GitHub profile visitor counter for arudkumaran19" />
+<img src="./assets/footer-banner.svg" width="100%" alt="Systems of consequence pair intelligent automation with deterministic governance | Arudkumaran Vengadeswaran" />
 
 </div>
