@@ -15,7 +15,8 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 │   ├── hero-banner.svg                 # Charcoal & multi-accent hero banner (violet/blue/teal/amber)
 │   ├── about-focus-strip.svg           # 4-pillar About Me focus strip
 │   ├── what-i-do-cards.svg             # 5 color-coded engineering capability cards
-│   ├── analytics-telemetry.svg         # Verified public + private KPI & polyglot telemetry Bento card
+│   ├── analytics-telemetry.svg         # Live public + private KPI & polyglot telemetry Bento card
+│   ├── analytics-insights.svg          # Live monthly build momentum & weekday coding rhythm insights card
 │   ├── footer-banner.svg               # Multi-stop closing statement banner
 │   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph icon & diagram
 │   ├── arch-canopiq.svg                # CANOPIQ hybrid Rust/Java/PyTorch icon & diagram
@@ -25,7 +26,11 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 │   ├── arch-lifedrop.svg               # LifeDrop MERN + Socket.IO icon & diagram
 │   ├── arch-erail-lanka.svg            # E-Rail Lanka Strategy pricing & OpenPDF icon & diagram
 │   └── arch-pedalpower.svg             # PedalPower MVC & custom DSA icon & diagram
+├── scripts/
+│   └── generate_analytics.py           # Zero-dependency Python GraphQL -> SVG telemetry generator
 ├── docs/
+│   ├── workflows/
+│   │   └── analytics.yml               # Workflow template to refresh analytics SVGs daily (requires workflow scope)
 │   └── SETUP_AND_VALIDATION.md         # Maintenance & fallback reference
 └── README.md                           # Unified multi-accent interactive profile README
 ```
@@ -61,7 +66,7 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 | **GitHub Stats & Top Langs** | `https://github-readme-stats.vercel.app` | `https://github-readme-stats-fast.vercel.app` or fork [`anuraghazra/github-readme-stats`](https://github.com/anuraghazra/github-readme-stats) |
 | **Streak Stats** | `https://streak-stats.demolab.com` | Self-host [`DenverCoder1/github-readme-streak-stats`](https://github.com/DenverCoder1/github-readme-streak-stats) |
 | **Activity Graph** | `https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph` | Deploy Cloudflare Worker from [`Ashutosh00710/github-readme-activity-graph`](https://github.com/Ashutosh00710/github-readme-activity-graph) |
-| **Profile Trophies** | Removed (`Newbie`/`0pt` clutter replaced by `./assets/analytics-telemetry.svg`) | Custom Bento telemetry SVG synced with GraphQL metrics |
+| **Telemetry & Insights SVGs** | `scripts/generate_analytics.py` | Copy `docs/workflows/analytics.yml` to `.github/workflows/analytics.yml` (needs `workflow` OAuth scope) and optionally set `PROFILE_STATS_TOKEN` secret for daily automated private + public sync |
 | **Contribution Snake** | `.github/workflows/snake.yml` (`output` branch) | Trigger manually via **Actions -> Generate Contribution Snake** |
 
 ---

@@ -387,13 +387,19 @@ Working across intelligent computing and physical production systems gives me a 
 
 ## GitHub Analytics
 
-> Live engineering telemetry combining verified public + private repository metrics, uninterrupted commit streaks, 30-day velocity, and animated contribution history.
+> Engineering telemetry &amp; coding-rhythm insights spanning all public and private repositories, paired with live streaks, 30-day velocity, and daily contribution snake.
 
 <div align="center">
 
 <p>
   <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="./assets/analytics-telemetry.svg" alt="Verified GitHub Engineering Telemetry across 18 Public and Private Repositories" />
+    <img width="100%" src="./assets/analytics-telemetry.svg" alt="Live GitHub Engineering Telemetry across 18 Public and Private Repositories" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/arudkumaran19">
+    <img width="100%" src="./assets/analytics-insights.svg" alt="Engineering Insights: Monthly Build Momentum and Weekly Coding Rhythm" />
   </a>
 </p>
 
