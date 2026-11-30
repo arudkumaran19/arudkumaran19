@@ -17,6 +17,7 @@ Documentation for `arudkumaran19/arudkumaran19`: covering repository structure, 
 │   ├── what-i-do-cards.svg             # 5 color-coded engineering capability cards
 │   ├── analytics-telemetry.svg         # Live public + private KPI & polyglot telemetry Bento card
 │   ├── analytics-insights.svg          # Live monthly build momentum & weekday coding rhythm insights card
+│   ├── partnership-models.svg          # 3-card Bento collaboration & partnership value strip
 │   ├── footer-banner.svg               # Multi-stop closing statement banner
 │   ├── arch-aserona-platform.svg       # Aserona Platform healthcare + LangGraph icon & diagram
 │   ├── arch-canopiq.svg                # CANOPIQ hybrid Rust/Java/PyTorch icon & diagram

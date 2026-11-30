@@ -68,12 +68,12 @@
     </g>
 
     <g transform="translate(46, 36)">
-      <rect x="0" y="0" width="336" height="27" rx="13.5" fill="#111827" stroke="#263042" stroke-width="1" />
+      <rect x="0" y="0" width="388" height="27" rx="13.5" fill="#111827" stroke="#263042" stroke-width="1" />
       <circle cx="16" cy="13.5" r="3.8" fill="#10B981">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite" />
       </circle>
       <text x="29" y="17.5" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6">
-        AI SYSTEMS &#183; BACKEND &#183; PRODUCT ENGINEERING
+        OPEN TO PARTNERSHIPS &#183; AI &amp; SYSTEMS BUILDER
       </text>
     </g>
 
@@ -84,13 +84,13 @@
     <text x="46" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">
       <tspan fill="#A78BFA">AI Engineer</tspan>
       <tspan fill="#475569">  |  </tspan>
-      <tspan fill="#60A5FA">Software Developer</tspan>
+      <tspan fill="#60A5FA">Systems Architect</tspan>
       <tspan fill="#475569">  |  </tspan>
-      <tspan fill="#2DD4BF">Intelligent Systems &amp; Innovation</tspan>
+      <tspan fill="#2DD4BF">Zero-to-One Product Builder</tspan>
     </text>
 
     <text x="46" y="174" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
-      Architecting multi-agent AI workflows, high-integrity APIs, and resilient full-stack products.
+      Taking high-stakes AI, distributed backends, and data platforms from schema to reliable production.
     </text>
 
     <g transform="translate(46, 194)" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">

@@ -16,30 +16,30 @@
 
 <!-- INTERACTIVE SECTION NAVIGATION & PRIMARY CTAs -->
 <p>
-  <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/Featured_Projects-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white" alt="Jump to Featured Projects" height="30" />
+  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Collaboration%20Inquiry">
+    <img src="https://img.shields.io/badge/Partner_With_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Partner With Me via Email" height="30" />
   </a>
-  <a href="https://github.com/arudkumaran19?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Browse GitHub Repositories" height="30" />
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/Featured_Systems-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Jump to Featured Systems" height="30" />
   </a>
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
     <img src="https://img.shields.io/badge/LinkedIn-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="30" />
   </a>
-  <a href="mailto:arudkumaranv@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com" height="30" />
+  <a href="https://github.com/arudkumaran19?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="Browse GitHub Repositories" height="30" />
   </a>
 </p>
 
 <p>
   <sub>
-    <a href="#about-me">About</a> &nbsp;·&nbsp;
-    <a href="#what-i-do">What I Do</a> &nbsp;·&nbsp;
-    <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
-    <a href="#additional-projects">Additional Projects</a> &nbsp;·&nbsp;
-    <a href="#technical-expertise">Technical Expertise</a> &nbsp;·&nbsp;
-    <a href="#github-analytics">Analytics</a> &nbsp;·&nbsp;
-    <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
-    <a href="#connect-with-me">Connect</a>
+    <a href="#about-me">Why Partner With Me</a> &nbsp;·&nbsp;
+    <a href="#what-i-do">Capabilities</a> &nbsp;·&nbsp;
+    <a href="#featured-projects">Featured Systems</a> &nbsp;·&nbsp;
+    <a href="#additional-projects">More Builds</a> &nbsp;·&nbsp;
+    <a href="#technical-expertise">Stack</a> &nbsp;·&nbsp;
+    <a href="#github-analytics">Live Telemetry</a> &nbsp;·&nbsp;
+    <a href="#currently-exploring">Focus</a> &nbsp;·&nbsp;
+    <a href="#partner-with-me">Start a Build</a>
   </sub>
 </p>
 
@@ -49,9 +49,11 @@
 
 ## About Me
 
-I am **Arudkumaran Vengadeswaran**, an undergraduate pursuing a **BSc (Hons) in Information Technology specializing in Artificial Intelligence** at SLIIT Malabe alongside a **BSc in Food Production and Technology Management** at Wayamba University.
+> **"Most AI demos break the moment real users, messy data, or concurrent traffic hit them. I engineer complete systems that hold up under all three."**
 
-Working across intelligent computing and physical production systems gives me a practical engineering mindset: I care less about isolated prototypes and more about **complete, verifiable systems** where AI reasoning, transactional integrity, and clean user workflows work reliably together.
+I partner with founders, product teams, and technical collaborators to turn ambitious AI and domain workflows into **fault-tolerant, audit-grade production software** across multi-agent orchestration, computer vision, distributed backends, and responsive web/mobile clients.
+
+Combining a **BSc (Hons) in IT specializing in Artificial Intelligence** (SLIIT Malabe) with a **BSc in Food Production &amp; Technology Management** (Wayamba University) gives me an uncommon systems edge: I design software around real operational, biological, and regulatory constraints rather than toy assumptions.
 
 <div align="center">
   <img src="./assets/about-focus-strip.svg" width="100%" alt="Core Focus Areas: AI and Agentic Systems, Backend and Full-Stack, Cross-Disciplinary Rigor, Product Execution" />
@@ -59,8 +61,9 @@ Working across intelligent computing and physical production systems gives me a 
 
 <br />
 
-- **How I Work:** I take full ownership from data modeling and API contracts through security hardening, automated testing, and cloud deployment, engineering complete end-to-end systems across AI, backend, and full-stack products.
-- **Core Interests:** Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, LLMs, Agentic Systems, Computer Vision, Data Science, MLOps, Backend Architecture, and Cloud Technologies.
+- **Full-Lifecycle Ownership (0 to Production):** I take end-to-end accountability across PostgreSQL schema invariants, Rust/Java/FastAPI service boundaries, React/Flutter UX, automated tests, and CI/CD pipelines.
+- **Built for High-Stakes Reliability:** Proven patterns across live projects include pessimistic `SELECT ... FOR UPDATE` inventory locks, SHA-256 tamper-evident audit chains, fail-closed `503` AI safety contracts, and PostgreSQL `FORCE ROW LEVEL SECURITY`.
+- **Solo Depth + High-Velocity Team Execution:** Equally comfortable solo-architecting `8`-subsystem platforms (`102+` commit POS systems, hybrid Rust/Java/PyTorch pipelines) or shipping `48.6M`-record datathon ML products inside focused 2-person teams.
 
 ---
 
@@ -449,23 +452,29 @@ Working across intelligent computing and physical production systems gives me a 
 
 ---
 
-## Connect With Me
+## Partner With Me
+
+> Looking for a technical co-builder, AI &amp; systems architect, or full-stack founding engineer who ships reliable end-to-end products? Let's build something measurable.
 
 <div align="center">
 
 <p>
-  Open to AI engineering, multi-agent systems, full-stack software roles, and technology innovation.
+  <img src="./assets/partnership-models.svg" width="100%" alt="Ways to Partner: Zero-to-One Full-Stack Builds, Guarded AI and ML Engineering, Backend and Security Hardening" />
 </p>
 
 <p>
+  <strong>Open for:</strong> Founding / Full-Stack Engineering Roles &nbsp;·&nbsp; AI &amp; Agentic Product Builds &nbsp;·&nbsp; High-Impact Startup &amp; R&amp;D Collaborations
+</p>
+
+<p>
+  <a href="mailto:arudkumaranv@gmail.com?subject=Technical%20Partnership%20%2F%20Collaboration%20Inquiry">
+    <img src="https://img.shields.io/badge/Start_a_Conversation-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to start a partnership" height="32" />
+  </a>
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
-    <img src="https://img.shields.io/badge/LinkedIn-arudkumaran--vengadeswaran-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="30" />
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="32" />
   </a>
-  <a href="https://github.com/arudkumaran19">
-    <img src="https://img.shields.io/badge/GitHub-arudkumaran19-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Follow arudkumaran19 on GitHub" height="30" />
-  </a>
-  <a href="mailto:arudkumaranv@gmail.com">
-    <img src="https://img.shields.io/badge/Email-arudkumaranv%40gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com" height="30" />
+  <a href="https://github.com/arudkumaran19?tab=repositories">
+    <img src="https://img.shields.io/badge/Inspect_Codebases-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Browse arudkumaran19 repositories" height="32" />
   </a>
 </p>
 
