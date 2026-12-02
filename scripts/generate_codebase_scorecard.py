@@ -19,6 +19,7 @@ import argparse
 import base64
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
+import math
 import os
 import re
 import sys
@@ -347,33 +348,99 @@ def aggregate_codebase_metrics(
     }
 
 
-def _bar_width(pct: int, max_w: int = 382) -> int:
-    if pct <= 0:
-        return 0
-    return max(10, round((pct / 100.0) * max_w))
+def _radar_point(cx: float, cy: float, radius: float, idx: int, total_axes: int = 6) -> tuple[float, float]:
+    """Compute (x, y) on a clockwise radar axis starting at -90 degrees (top)."""
+    angle = math.radians(-90 + idx * (360.0 / total_axes))
+    return (cx + radius * math.cos(angle), cy + radius * math.sin(angle))
 
 
 def render_codebase_scorecard_svg(m: dict[str, Any]) -> str:
-    """Render the 900x336 Codebase Engineering Evidence Scorecard SVG."""
+    """Render the 900x356 Codebase Engineering Evidence Radar & Scorecard SVG."""
     total = m["total_scanned"]
     logic = m["logic"]
     sec = m["security"]
     arch = m["architecture"]
     ui = m["uiux"]
 
+    typing_pct = round((logic["typed_repos"] / total) * 100) if total > 0 else 0
+    hygiene_pct = round((sec["hygiene_repos"] / total) * 100) if total > 0 else 0
+
+    axes = [
+        ("LOGIC & TESTS", logic["pct"], "#8B5CF6"),
+        ("TYPE SAFETY", typing_pct, "#A78BFA"),
+        ("SECURITY", sec["pct"], "#14B8A6"),
+        ("SYSTEM DESIGN", arch["pct"], "#3B82F6"),
+        ("HYGIENE", hygiene_pct, "#10B981"),
+        ("UI / UX", ui["pct"], "#F59E0B"),
+    ]
+
+    cx, cy, max_r = 217.0, 194.0, 74.0
+
+    # Concentric hexagon grid rings (25%, 50%, 75%, 100%)
+    rings_svg: list[str] = []
+    for frac in (0.25, 0.50, 0.75, 1.0):
+        pts = " ".join(
+            f"{_radar_point(cx, cy, max_r * frac, i)[0]:.1f},{_radar_point(cx, cy, max_r * frac, i)[1]:.1f}"
+            for i in range(6)
+        )
+        stroke_op = "0.85" if frac == 1.0 else "0.45"
+        rings_svg.append(
+            f'<polygon points="{pts}" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="{stroke_op}" />'
+        )
+
+    # Radial spokes
+    spokes_svg: list[str] = []
+    for i in range(6):
+        px, py = _radar_point(cx, cy, max_r, i)
+        spokes_svg.append(
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" />'
+        )
+
+    # Data polygon + vertices
+    data_pts_list: list[tuple[float, float]] = []
+    vertices_svg: list[str] = []
+    for i, (_, pct_val, color) in enumerate(axes):
+        r_val = max(6.0, max_r * (max(0, min(100, pct_val)) / 100.0))
+        vx, vy = _radar_point(cx, cy, r_val, i)
+        data_pts_list.append((vx, vy))
+        vertices_svg.append(
+            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="4" fill="#090D16" stroke="{color}" stroke-width="2" />'
+        )
+    data_pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in data_pts_list)
+
+    # Axis labels cleanly positioned outside the 100% ring
+    label_specs = [
+        (217, 98, "middle", f"LOGIC &amp; TESTS &#183; {logic['pct']}%", "#C4B5FD"),
+        (294, 144, "start", f"TYPING &#183; {typing_pct}%", "#DDD6FE"),
+        (294, 246, "start", f"SECURITY &#183; {sec['pct']}%", "#5EEAD4"),
+        (217, 294, "middle", f"SYSTEM DESIGN &#183; {arch['pct']}%", "#93C5FD"),
+        (140, 246, "end", f"HYGIENE &#183; {hygiene_pct}%", "#6EE7B7"),
+        (140, 144, "end", f"UI / UX &#183; {ui['pct']}%", "#FCD34D"),
+    ]
+    labels_svg = [
+        f'<text x="{lx}" y="{ly}" text-anchor="{anchor}" fill="{col}" '
+        f'font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{txt}</text>'
+        for lx, ly, anchor, txt, col in label_specs
+    ]
+
     scope_label = escape(f"{m['auth_scope']} · {m['generated_date']} UTC")
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="100%" role="img"
-     aria-label="Codebase Engineering Evidence Scorecard across {total} active repositories">
-  <title>Codebase Engineering Scorecard — Logic, Security, System Design, UI/UX</title>
-  <desc>Deterministic tree and code-signal scan across {total} repositories ({m['public_scanned']} public, {m['private_scanned']} private).</desc>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 356" width="100%" role="img"
+     aria-label="Codebase Engineering Radar Chart and Evidence Scorecard across {total} active repositories">
+  <title>Codebase Engineering Radar — Logic, Typing, Security, System Design, Hygiene, UI/UX</title>
+  <desc>Hexagonal radar chart and deterministic evidence breakdown across {total} repositories ({m['public_scanned']} public, {m['private_scanned']} private).</desc>
   <defs>
     <clipPath id="cb-clip">
-      <rect x="1" y="1" width="898" height="334" rx="14" />
+      <rect x="1" y="1" width="898" height="354" rx="14" />
     </clipPath>
     <linearGradient id="cb-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090D16" />
       <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="radar-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.38" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.35" />
     </linearGradient>
     <linearGradient id="cb-vi" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#19103D" /><stop offset="100%" stop-color="#111827" />
@@ -390,89 +457,83 @@ def render_codebase_scorecard_svg(m: dict[str, Any]) -> str:
   </defs>
 
   <g clip-path="url(#cb-clip)">
-    <rect width="900" height="336" fill="url(#cb-bg)" />
+    <rect width="900" height="356" fill="url(#cb-bg)" />
     <rect x="1" y="1" width="898" height="3.5" fill="#8B5CF6" />
 
     <text x="24" y="32" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">
-      CODEBASE EVIDENCE // LOGIC · SECURITY · SYSTEM DESIGN · UI/UX
+      CODEBASE EVIDENCE RADAR // LOGIC · SECURITY · SYSTEM DESIGN · UI/UX
     </text>
     <rect x="592" y="15" width="284" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
     <circle cx="606" cy="26" r="3.2" fill="#10B981" />
     <text x="617" y="30" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{scope_label}</text>
 
+    <!-- Left Panel: 6-Axis Radar Chart -->
+    <rect x="24" y="48" width="386" height="275" rx="11" fill="#0E1422" stroke="#1E293B" stroke-width="1.2" />
+    <text x="40" y="69" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">
+      CAPABILITY RADAR <tspan fill="#64748B">(% REPO COVERAGE)</tspan>
+    </text>
+    {''.join(rings_svg)}
+    {''.join(spokes_svg)}
+    <text x="221" y="156" fill="#475569" font-family="ui-monospace, monospace" font-size="8">50%</text>
+    <text x="221" y="123" fill="#475569" font-family="ui-monospace, monospace" font-size="8">100%</text>
+    <polygon points="{data_pts}" fill="url(#radar-fill)" stroke="#2DD4BF" stroke-width="2" stroke-linejoin="round" />
+    {''.join(vertices_svg)}
+    {''.join(labels_svg)}
+
+    <!-- Right Panel: 4 Verified Evidence Cards -->
     <!-- Card 1: Logic & Verification -->
-    <rect x="24" y="48" width="418" height="122" rx="11" fill="url(#cb-vi)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="24" y="48" width="4" height="122" rx="2" fill="#8B5CF6" />
-    <text x="40" y="70" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">01 // LOGIC &amp; VERIFICATION</text>
-    <text x="424" y="70" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="11" font-weight="700">{logic['covered_repos']}/{total} repos tested ({logic['pct']}%)</text>
-    <rect x="40" y="82" width="384" height="7" rx="3.5" fill="#090D16" />
-    <rect x="40" y="82" width="{_bar_width(logic['pct'])}" height="7" rx="3.5" fill="#8B5CF6" />
-    <text x="40" y="110" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
-      {logic['test_files']} test files &#183; {logic['typed_repos']}/{total} strict-typed &#183; {logic['ci_repos']} CI pipelines
+    <rect x="426" y="48" width="450" height="62" rx="10" fill="url(#cb-vi)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.1" />
+    <rect x="426" y="48" width="4" height="62" rx="2" fill="#8B5CF6" />
+    <text x="442" y="67" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">01 // LOGIC &amp; VERIFICATION</text>
+    <text x="860" y="67" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">{logic['covered_repos']}/{total} tested ({logic['pct']}%)</text>
+    <text x="442" y="85" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">
+      {logic['test_files']} test files &#183; {logic['typed_repos']}/{total} strict-typed &#183; {logic['ci_repos']} CI workflows
     </text>
-    <text x="40" y="131" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">
-      Signals: pytest · unittest · Vitest · JUnit · cargo test · mypy/TS strict
-    </text>
-    <text x="40" y="152" fill="#64748B" font-family="system-ui, sans-serif" font-size="9.5">
-      Measured via test directory/file trees, workflow YAMLs &amp; type manifests
+    <text x="442" y="101" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">
+      pytest · unittest · Vitest · JUnit · cargo test · TS strict
     </text>
 
     <!-- Card 2: Security & Integrity -->
-    <rect x="458" y="48" width="418" height="122" rx="11" fill="url(#cb-te)" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="458" y="48" width="4" height="122" rx="2" fill="#14B8A6" />
-    <text x="474" y="70" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">02 // SECURITY &amp; DATA INTEGRITY</text>
-    <text x="858" y="70" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="11" font-weight="700">{sec['covered_repos']}/{total} hardened ({sec['pct']}%)</text>
-    <rect x="474" y="82" width="384" height="7" rx="3.5" fill="#090D16" />
-    <rect x="474" y="82" width="{_bar_width(sec['pct'])}" height="7" rx="3.5" fill="#14B8A6" />
-    <text x="474" y="110" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
-      {sec['rls_repos']} RLS/RBAC &#183; {sec['crypto_repos']} crypto/auth &#183; {sec['lock_repos']} row-lock/idempotent
+    <rect x="426" y="119" width="450" height="62" rx="10" fill="url(#cb-te)" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.1" />
+    <rect x="426" y="119" width="4" height="62" rx="2" fill="#14B8A6" />
+    <text x="442" y="138" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">02 // SECURITY &amp; DATA INTEGRITY</text>
+    <text x="860" y="138" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">{sec['covered_repos']}/{total} hardened ({sec['pct']}%)</text>
+    <text x="442" y="156" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">
+      {sec['rls_repos']} RLS/RBAC &#183; {sec['crypto_repos']} crypto/auth &#183; {sec['lock_repos']} row-lock &#183; {sec['hygiene_repos']}/{total} .gitignore
     </text>
-    <text x="474" y="131" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">
-      Signals: FORCE RLS · Argon2id/bcrypt · SHA-256 · FOR UPDATE · {sec['hygiene_repos']}/{total} .gitignore
-    </text>
-    <text x="474" y="152" fill="#64748B" font-family="system-ui, sans-serif" font-size="9.5">
-      Measured via SQL policies, auth middleware, lock clauses &amp; secret hygiene
+    <text x="442" y="172" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">
+      FORCE RLS · Argon2id/bcrypt · SHA-256 · FOR UPDATE
     </text>
 
     <!-- Card 3: System Design & Architecture -->
-    <rect x="24" y="182" width="418" height="122" rx="11" fill="url(#cb-bl)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="24" y="182" width="4" height="122" rx="2" fill="#3B82F6" />
-    <text x="40" y="204" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">03 // SYSTEM DESIGN &amp; ARCHITECTURE</text>
-    <text x="424" y="204" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="11" font-weight="700">{arch['covered_repos']}/{total} architected ({arch['pct']}%)</text>
-    <rect x="40" y="216" width="384" height="7" rx="3.5" fill="#090D16" />
-    <rect x="40" y="216" width="{_bar_width(arch['pct'])}" height="7" rx="3.5" fill="#3B82F6" />
-    <text x="40" y="244" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
-      {arch['mig_repos']} DB migrations ({arch['mig_files']} files) &#183; {arch['docker_repos']} Docker &#183; {arch['contract_repos']} contracts
+    <rect x="426" y="190" width="450" height="62" rx="10" fill="url(#cb-bl)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.1" />
+    <rect x="426" y="190" width="4" height="62" rx="2" fill="#3B82F6" />
+    <text x="442" y="209" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">03 // SYSTEM DESIGN &amp; ARCHITECTURE</text>
+    <text x="860" y="209" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">{arch['covered_repos']}/{total} architected ({arch['pct']}%)</text>
+    <text x="442" y="227" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">
+      {arch['mig_repos']} migrations ({arch['mig_files']} files) &#183; {arch['docker_repos']} Docker &#183; {arch['contract_repos']} contracts
     </text>
-    <text x="40" y="265" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">
-      Signals: Flyway · Alembic · Compose · OpenAPI · {arch['async_repos']} async/real-time backends
-    </text>
-    <text x="40" y="286" fill="#64748B" font-family="system-ui, sans-serif" font-size="9.5">
-      Measured via migration trees, container manifests, ADRs &amp; service specs
+    <text x="442" y="243" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">
+      Flyway · Alembic · Compose · OpenAPI · {arch['async_repos']} async backends
     </text>
 
     <!-- Card 4: UI/UX Engineering -->
-    <rect x="458" y="182" width="418" height="122" rx="11" fill="url(#cb-am)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="458" y="182" width="4" height="122" rx="2" fill="#F59E0B" />
-    <text x="474" y="204" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">04 // UI/UX &amp; CLIENT ENGINEERING</text>
-    <text x="858" y="204" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="11" font-weight="700">{ui['covered_repos']}/{ui['ui_repos']} UI repos ({ui['pct']}%)</text>
-    <rect x="474" y="216" width="384" height="7" rx="3.5" fill="#090D16" />
-    <rect x="474" y="216" width="{_bar_width(ui['pct'])}" height="7" rx="3.5" fill="#F59E0B" />
-    <text x="474" y="244" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
+    <rect x="426" y="261" width="450" height="62" rx="10" fill="url(#cb-am)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.1" />
+    <rect x="426" y="261" width="4" height="62" rx="2" fill="#F59E0B" />
+    <text x="442" y="280" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">04 // UI/UX &amp; CLIENT ENGINEERING</text>
+    <text x="860" y="280" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">{ui['covered_repos']}/{ui['ui_repos']} UI repos ({ui['pct']}%)</text>
+    <text x="442" y="298" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">
       {ui['ui_files']} UI files &#183; {ui['a11y_repos']}/{ui['ui_repos']} a11y attributes &#183; {ui['resp_repos']}/{ui['ui_repos']} responsive/validated
     </text>
-    <text x="474" y="265" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">
-      Signals: React · Flutter · Tailwind · aria-* · LayoutBuilder · schema forms
-    </text>
-    <text x="474" y="286" fill="#64748B" font-family="system-ui, sans-serif" font-size="9.5">
-      Evaluated across {ui['ui_repos']} frontend/mobile repos (backend-only repos excluded)
+    <text x="442" y="314" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">
+      React · Flutter · Tailwind · aria-* · LayoutBuilder · schema forms
     </text>
 
-    <text x="24" y="323" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
+    <text x="24" y="343" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
       Deterministic scan across {total} active codebases ({m['public_scanned']} public, {m['private_scanned']} private; {m['total_files']:,} indexed files). Aggregated counts only; private repo names withheld.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="334" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="354" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
 '''
 

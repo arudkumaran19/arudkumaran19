@@ -120,7 +120,8 @@ class CodebaseScorecardTests(unittest.TestCase):
         svg = cs.render_codebase_scorecard_svg(metrics)
         ga.validate_svg_safe(svg, forbidden_tokens=("ghp_FAKE_SECRET_12345",))
         ET.fromstring(svg)
-        self.assertIn("2/2 repos tested (100%)", svg)
+        self.assertIn("2/2 tested (100%)", svg)
+        self.assertIn("<polygon ", svg)
         self.assertIn("PUBLIC + PRIVATE", svg)
 
     def test_soft_fail_preserves_existing_svg(self):
