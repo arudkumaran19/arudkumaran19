@@ -48,7 +48,7 @@ INSPECTABLE_EXTENSIONS = {
     ".yml", ".yaml", ".json", ".toml", ".md",
 }
 
-MAX_CONTENT_FILES_PER_REPO = 10
+MIN_CODEBASE_FILES = 5
 MAX_FILE_BYTES = 120_000
 
 # Regexes for tree-level detection
@@ -73,7 +73,7 @@ PATTERNS = {
     "pytest_or_test": re.compile(r"\b(pytest|unittest|vitest|jest|junit|@Test|#\[cfg\(test\)\]|flutter_test)\b", re.IGNORECASE),
     "strict_typing": re.compile(r'("strict"\s*:\s*true|\bBaseModel\b|\bmypy\b|\bpyright\b)', re.IGNORECASE),
     # Security & Integrity
-    "rls_or_rbac": re.compile(r"(ROW\s+LEVEL\s+SECURITY|CREATE\s+POLICY|\bRBAC\b|@PreAuthorize|\[Authorize\]|Depends\()", re.IGNORECASE),
+    "rls_or_rbac": re.compile(r"(ROW\s+LEVEL\s+SECURITY|CREATE\s+POLICY|\bRBAC\b|@PreAuthorize|\[Authorize\]|\bRequireRole\b|\bHasRole\b)", re.IGNORECASE),
     "crypto_auth": re.compile(r"\b(argon2|bcrypt|sha-?256|hashlib|MessageDigest|hmac|csrf|jwt|bearer)\b", re.IGNORECASE),
     "concurrency_lock": re.compile(r"(FOR\s+UPDATE|\bidempoten\w*|\bSELECT\s+.*?\s+FOR\s+UPDATE\b|IsolationLevel|Serializable)", re.IGNORECASE),
     # System Design & Architecture
@@ -147,8 +147,13 @@ def fetch_file_text(
 
 
 def _prioritize_files_for_inspection(blobs: list[dict[str, Any]]) -> list[str]:
-    """Select up to MAX_CONTENT_FILES_PER_REPO high-signal files from a repo tree."""
-    scored: list[tuple[int, str]] = []
+    """Select balanced high-signal files across manifests, security, backend, UI, and tests."""
+    manifests: list[str] = []
+    security_and_mig: list[str] = []
+    backend_arch: list[str] = []
+    ui_files: list[str] = []
+    test_files: list[str] = []
+
     for item in blobs:
         path = item.get("path", "")
         size = int(item.get("size") or 0)
@@ -161,26 +166,32 @@ def _prioritize_files_for_inspection(blobs: list[dict[str, Any]]) -> list[str]:
         if ext not in INSPECTABLE_EXTENSIONS:
             continue
 
-        score = 1
         name = Path(lower).name
         if name in ("package.json", "pyproject.toml", "tsconfig.json", "cargo.toml", "pom.xml", "pubspec.yaml"):
-            score = 100
-        elif MIGRATION_PATH_RE.search(path):
-            score = 90
-        elif any(k in lower for k in ("security", "auth", "rls", "audit", "lock", "policy", "middleware", "guard")):
-            score = 85
-        elif any(k in lower for k in ("schema", "model", "service", "controller", "router", "state", "agent", "graph")):
-            score = 75
+            manifests.append(path)
+        elif MIGRATION_PATH_RE.search(path) or any(
+            k in lower for k in ("security", "auth", "rls", "audit", "lock", "policy", "middleware", "guard", "csrf", "jwt", "program.cs")
+        ):
+            security_and_mig.append(path)
         elif TEST_FILE_RE.search(path):
-            score = 70
+            test_files.append(path)
         elif UI_FILE_RE.search(path):
-            score = 60
-        elif CI_WORKFLOW_RE.search(path):
-            score = 55
-        scored.append((score, path))
+            ui_files.append(path)
+        elif any(k in lower for k in ("schema", "model", "service", "controller", "router", "state", "agent", "graph")):
+            backend_arch.append(path)
 
-    scored.sort(key=lambda x: (-x[0], x[1]))
-    return [path for _, path in scored[:MAX_CONTENT_FILES_PER_REPO]]
+    selected: list[str] = []
+    for bucket, limit in (
+        (manifests, 3),
+        (security_and_mig, 6),
+        (backend_arch, 4),
+        (ui_files, 4),
+        (test_files, 2),
+    ):
+        for p in sorted(bucket)[:limit]:
+            if p not in selected:
+                selected.append(p)
+    return selected
 
 
 def analyze_repository_signals(
@@ -491,7 +502,7 @@ def scan_repositories(
             return None
         branch_name = branch_ref.get("name") or "main"
         blobs = fetch_repo_tree(owner_repo, branch_name, token, opener=opener)
-        if not blobs:
+        if len(blobs) < MIN_CODEBASE_FILES:
             return None
         targets = _prioritize_files_for_inspection(blobs)
         sampled: dict[str, str] = {}
