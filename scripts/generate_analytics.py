@@ -77,6 +77,7 @@ query($login: String!) {
         issues { totalCount }
         pullRequests { totalCount }
         defaultBranchRef {
+          name
           target {
             ... on Commit {
               history { totalCount }
@@ -140,6 +141,7 @@ query($login: String!, $cursor: String!) {
         issues { totalCount }
         pullRequests { totalCount }
         defaultBranchRef {
+          name
           target {
             ... on Commit {
               history { totalCount }
