@@ -77,7 +77,6 @@ query($login: String!) {
         issues { totalCount }
         pullRequests { totalCount }
         defaultBranchRef {
-          name
           target {
             ... on Commit {
               history { totalCount }
@@ -141,7 +140,6 @@ query($login: String!, $cursor: String!) {
         issues { totalCount }
         pullRequests { totalCount }
         defaultBranchRef {
-          name
           target {
             ... on Commit {
               history { totalCount }
@@ -191,7 +189,7 @@ class AnalyticsFetchError(RuntimeError):
 def resolve_token() -> str:
     """Resolve a GitHub API token from environment variables or gh CLI."""
     for key in ("PROFILE_STATS_TOKEN", "GH_TOKEN", "GITHUB_TOKEN"):
-        val = os.environ.get(key, "").lstrip("\ufeff").strip()
+        val = os.environ.get(key, "").strip()
         if val:
             return val
     try:
@@ -201,7 +199,7 @@ def resolve_token() -> str:
             text=True,
             check=True,
         )
-        tok = res.stdout.lstrip("\ufeff").strip()
+        tok = res.stdout.strip()
         if tok:
             return tok
     except Exception as exc:

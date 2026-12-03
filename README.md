@@ -390,7 +390,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ## Engineering Telemetry &amp; Governance Metrics
 
-> Automated GraphQL analytics and deterministic codebase evidence scan across public and private repositories (forks and archived repos excluded).
+> Automated GraphQL analytics refreshed on a schedule — contributions, language composition, and cadence intelligence across public and private repositories (forks and archived repos excluded).
 
 <div align="center">
 
@@ -409,12 +409,6 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 <p>
   <a href="https://github.com/arudkumaran19">
     <img width="100%" src="./assets/analytics-repositories.svg" alt="Repository Portfolio Analytics: Quarterly Growth and Active Public Repositories" />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="./assets/analytics-codebase.svg" alt="Codebase Engineering Evidence Scorecard: Logic, Security, System Design, and UI/UX" />
   </a>
 </p>
 

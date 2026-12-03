@@ -1,79 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across 18 active repositories">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="100%" role="img"
+     aria-label="Executive GitHub Overview: Contributions, Repositories, Language Composition">
   <title>GitHub Executive Overview &amp; Language Composition</title>
-  <desc>Total contributions (407), active repositories (18), stars (0), forks (1), pull requests (13), and repository language byte composition.</desc>
+  <desc>Total contributions (396), 18 active repositories, language byte distribution across non-fork non-archived repos, and pull request activity.</desc>
   <defs>
-    <clipPath id="tel-card-clip">
-      <rect x="1" y="1" width="898" height="272" rx="12" />
+    <clipPath id="tel-clip">
+      <rect x="1" y="1" width="898" height="288" rx="14" />
     </clipPath>
     <clipPath id="lang-bar-clip">
-      <rect x="40" y="182" width="820" height="10" rx="5" />
+      <rect x="40" y="202" width="820" height="12" rx="6" />
     </clipPath>
+    <linearGradient id="tel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#090D16" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <!-- Per-KPI card fills -->
+    <linearGradient id="kpi1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#1A1040" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="kpi2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#09261F" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="kpi3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#0A1D40" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="kpi4-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#1A0E38" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
   </defs>
 
-  <g clip-path="url(#tel-card-clip)">
-    <rect x="1" y="1" width="898" height="272" fill="#090D16" />
-    <rect x="1" y="1" width="898" height="3" fill="#14B8A6" />
+  <g clip-path="url(#tel-clip)">
+    <rect width="900" height="290" fill="url(#tel-bg)" />
 
-    <text x="24" y="31" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+    <!-- Top accent bar -->
+    <rect x="1" y="1" width="898" height="3.5" rx="2" fill="#14B8A6" />
+
+    <!-- Section header -->
+    <text x="24" y="34" fill="#2DD4BF"
+          font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+          font-size="10.5" font-weight="700" letter-spacing="1">
       EXECUTIVE OVERVIEW // GITHUB METRICS &amp; LANGUAGE COMPOSITION
     </text>
-    <rect x="618" y="15" width="258" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <circle cx="631" cy="26" r="3" fill="#10B981" />
-    <text x="641" y="30" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">PUBLIC + PRIVATE &#183; 2026-12-02 UTC</text>
 
-    <!-- KPI 1: Contributions -->
-    <rect x="24" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="24" y="48" width="3.5" height="86" rx="1.5" fill="#8B5CF6" />
-    <text x="38" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
-    <text x="38" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">407</text>
-    <text x="38" y="121" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10">185 Public commits &#183; 198 Private</text>
-
-    <!-- KPI 2: Repositories -->
-    <rect x="241" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="241" y="48" width="3.5" height="86" rx="1.5" fill="#14B8A6" />
-    <text x="255" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">ACTIVE REPOSITORIES</text>
-    <text x="255" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">18</text>
-    <text x="255" y="121" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10">12 Public &#183; 6 Private (non-fork)</text>
-
-    <!-- KPI 3: Stars & Forks -->
-    <rect x="458" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="458" y="48" width="3.5" height="86" rx="1.5" fill="#3B82F6" />
-    <text x="472" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STARS &amp; FORKS RECEIVED</text>
-    <text x="472" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">0 Stars <tspan fill="#93C5FD" font-size="17">&#183; 1 Fork</tspan></text>
-    <text x="472" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Verified GraphQL repo totals</text>
-
-    <!-- KPI 4: PRs, Issues & Reviews -->
-    <rect x="675" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="675" y="48" width="3.5" height="86" rx="1.5" fill="#A78BFA" />
-    <text x="689" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">PRS, ISSUES &amp; REVIEWS</text>
-    <text x="689" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">13 PRs <tspan fill="#C4B5FD" font-size="16">&#183; 0 Iss &#183; 0 Rev</tspan></text>
-    <text x="689" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">10 new repositories created</text>
-
-    <!-- Language Distribution Strip -->
-    <rect x="24" y="148" width="852" height="106" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="40" y="170" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">
-      REPOSITORY LANGUAGE COMPOSITION (BYTES ACROSS 18 NON-FORK, NON-ARCHIVED REPOS)
+    <!-- Timestamp pill -->
+    <rect x="612" y="16" width="262" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="626" cy="27" r="3.5" fill="#10B981" />
+    <text x="637" y="31" fill="#94A3B8"
+          font-family="ui-monospace,monospace" font-size="9.5" font-weight="600">
+      PUBLIC + PRIVATE &#183; 2026-11-30 UTC
     </text>
 
+    <!-- ══ KPI CARDS ══ -->
+
+    <!-- KPI 1: Total Contributions -->
+    <rect x="24"  y="52" width="197" height="100" rx="11" fill="url(#kpi1-bg)" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="24"  y="52" width="4"   height="100" rx="2"  fill="#8B5CF6" />
+    <text x="40"  y="75"  fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
+    <text x="40"  y="112" fill="#F8FAFC" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">396</text>
+    <text x="40"  y="133" fill="#A78BFA" font-family="ui-monospace,monospace" font-size="9.5">174 Public &#183; 198 Private commits</text>
+
+    <!-- KPI 2: Active Repositories -->
+    <rect x="235" y="52" width="197" height="100" rx="11" fill="url(#kpi2-bg)" stroke="#14B8A6" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="235" y="52" width="4"   height="100" rx="2"  fill="#14B8A6" />
+    <text x="251" y="75"  fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">ACTIVE REPOSITORIES</text>
+    <text x="251" y="112" fill="#F8FAFC" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">18</text>
+    <text x="251" y="133" fill="#2DD4BF" font-family="ui-monospace,monospace" font-size="9.5">12 Public &#183; 6 Private (non-fork)</text>
+
+    <!-- KPI 3: Pull Requests & Delivery -->
+    <rect x="446" y="52" width="197" height="100" rx="11" fill="url(#kpi3-bg)" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="446" y="52" width="4"   height="100" rx="2"  fill="#3B82F6" />
+    <text x="462" y="75"  fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">PULL REQUESTS &amp; DELIVERY</text>
+    <text x="462" y="112" fill="#F8FAFC" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">13</text>
+    <text x="462" y="133" fill="#93C5FD" font-family="ui-monospace,monospace" font-size="9.5">PRs merged &#183; 10 repos created in 2026</text>
+
+    <!-- KPI 4: Language Span -->
+    <rect x="657" y="52" width="219" height="100" rx="11" fill="url(#kpi4-bg)" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="657" y="52" width="4"   height="100" rx="2"  fill="#A78BFA" />
+    <text x="673" y="75"  fill="#94A3B8" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">LANGUAGE DIVERSITY</text>
+    <text x="673" y="112" fill="#F8FAFC" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">8+</text>
+    <text x="673" y="133" fill="#C4B5FD" font-family="ui-monospace,monospace" font-size="9.5">Languages across production codebases</text>
+
+    <!-- ══ LANGUAGE DISTRIBUTION PANEL ══ -->
+    <rect x="24" y="166" width="852" height="106" rx="11" fill="#0D1120" stroke="#1E293B" stroke-width="1.2" />
+
+    <text x="40" y="188" fill="#E2E8F0"
+          font-family="ui-monospace,monospace" font-size="10" font-weight="700" letter-spacing="0.5">
+      REPOSITORY LANGUAGE COMPOSITION  <tspan fill="#475569">BYTES ACROSS 18 NON-FORK, NON-ARCHIVED REPOS</tspan>
+    </text>
+
+    <!-- Language bar -->
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="40" y="182" width="270" height="10" fill="#3B82F6" /><rect x="310" y="182" width="158" height="10" fill="#8B5CF6" /><rect x="468" y="182" width="137" height="10" fill="#10B981" /><rect x="605" y="182" width="80" height="10" fill="#14B8A6" /><rect x="685" y="182" width="71" height="10" fill="#F59E0B" /><rect x="756" y="182" width="55" height="10" fill="#06B6D4" /><rect x="811" y="182" width="29" height="10" fill="#FB7185" /><rect x="840" y="182" width="20" height="10" fill="#A78BFA" />
+      <rect x="40"  y="202" width="271" height="12" fill="#3B82F6" />
+      <rect x="311" y="202" width="158" height="12" fill="#8B5CF6" />
+      <rect x="469" y="202" width="136" height="12" fill="#10B981" />
+      <rect x="605" y="202" width="80"  height="12" fill="#14B8A6" />
+      <rect x="685" y="202" width="71"  height="12" fill="#F59E0B" />
+      <rect x="756" y="202" width="55"  height="12" fill="#06B6D4" />
+      <rect x="811" y="202" width="29"  height="12" fill="#FB7185" />
+      <rect x="840" y="202" width="20"  height="12" fill="#A78BFA" />
     </g>
 
-    <g font-family="ui-monospace, monospace" font-size="10">
-      <circle cx="44.0" cy="212" r="4" fill="#3B82F6" />
-      <text x="54.0" y="216" fill="#E2E8F0">TypeScript <tspan fill="#94A3B8">32.9%</tspan></text>      <circle cx="176.6" cy="212" r="4" fill="#8B5CF6" />
-      <text x="186.6" y="216" fill="#E2E8F0">C# <tspan fill="#94A3B8">19.2%</tspan></text>      <circle cx="261.1" cy="212" r="4" fill="#10B981" />
-      <text x="271.1" y="216" fill="#E2E8F0">Python <tspan fill="#94A3B8">16.7%</tspan></text>      <circle cx="369.7" cy="212" r="4" fill="#14B8A6" />
-      <text x="379.7" y="216" fill="#E2E8F0">Dart <tspan fill="#94A3B8">9.8%</tspan></text>      <circle cx="460.3" cy="212" r="4" fill="#F59E0B" />
-      <text x="470.3" y="216" fill="#E2E8F0">Jupyter <tspan fill="#94A3B8">8.7%</tspan></text>      <circle cx="568.9" cy="212" r="4" fill="#06B6D4" />
-      <text x="578.9" y="216" fill="#E2E8F0">CSS/HTML <tspan fill="#94A3B8">6.8%</tspan></text>      <circle cx="683.4" cy="212" r="4" fill="#FB7185" />
-      <text x="693.4" y="216" fill="#E2E8F0">Java <tspan fill="#94A3B8">3.6%</tspan></text>      <circle cx="774.0" cy="212" r="4" fill="#A78BFA" />
-      <text x="784.0" y="216" fill="#E2E8F0">JS/Rust <tspan fill="#94A3B8">2.3%</tspan></text>
+    <!-- Legend row -->
+    <g font-family="ui-monospace,monospace" font-size="10">
+      <circle cx="44"   cy="232" r="4"  fill="#3B82F6" />
+      <text   x="54"    y="236" fill="#E2E8F0">TypeScript <tspan fill="#64748B">33.0%</tspan></text>
+
+      <circle cx="178"  cy="232" r="4"  fill="#8B5CF6" />
+      <text   x="188"   y="236" fill="#E2E8F0">C# <tspan fill="#64748B">19.3%</tspan></text>
+
+      <circle cx="258"  cy="232" r="4"  fill="#10B981" />
+      <text   x="268"   y="236" fill="#E2E8F0">Python <tspan fill="#64748B">16.6%</tspan></text>
+
+      <circle cx="366"  cy="232" r="4"  fill="#14B8A6" />
+      <text   x="376"   y="236" fill="#E2E8F0">Dart <tspan fill="#64748B">9.8%</tspan></text>
+
+      <circle cx="446"  cy="232" r="4"  fill="#F59E0B" />
+      <text   x="456"   y="236" fill="#E2E8F0">Jupyter <tspan fill="#64748B">8.7%</tspan></text>
+
+      <circle cx="548"  cy="232" r="4"  fill="#06B6D4" />
+      <text   x="558"   y="236" fill="#E2E8F0">CSS/HTML <tspan fill="#64748B">6.8%</tspan></text>
+
+      <circle cx="662"  cy="232" r="4"  fill="#FB7185" />
+      <text   x="672"   y="236" fill="#E2E8F0">Java <tspan fill="#64748B">3.6%</tspan></text>
+
+      <circle cx="740"  cy="232" r="4"  fill="#A78BFA" />
+      <text   x="750"   y="236" fill="#E2E8F0">JS / Rust <tspan fill="#64748B">2.3%</tspan></text>
     </g>
 
-    <text x="40" y="239" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="10">
-      Note: Reflects actual repository language byte share rather than individual proficiency; forks and archived repositories are excluded.
+    <text x="40" y="256" fill="#374151"
+          font-family="system-ui,-apple-system,sans-serif" font-size="9.5">
+      Note: Reflects byte share per repository file type, not individual proficiency. Forks and archived repos excluded.
+      Most proprietary work resides in private repositories.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="272" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="898" height="288" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
