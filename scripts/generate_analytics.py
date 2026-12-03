@@ -519,16 +519,17 @@ def compute_metrics(user: dict[str, Any], now_utc: datetime | None = None) -> di
 
 
 def render_telemetry_svg(m: dict[str, Any]) -> str:
-    """Render assets/analytics-telemetry.svg (900x274): Executive overview & languages."""
+    """Render assets/analytics-telemetry.svg (900x290): Executive overview & languages."""
     bar_x = 40
     bar_w = 820
+    bar_y = 202
     cursor = bar_x
     bar_rects = []
     segs = m["lang_segments"]
     total_bytes = m["total_lang_bytes"]
     for idx, seg in enumerate(segs):
         w = max(4, (bar_x + bar_w) - cursor) if idx == len(segs) - 1 else max(6, round((seg["bytes"] / total_bytes) * bar_w))
-        bar_rects.append(f'<rect x="{cursor}" y="182" width="{w}" height="10" fill="{seg["color"]}" />')
+        bar_rects.append(f'<rect x="{cursor}" y="{bar_y}" width="{w}" height="12" fill="{seg["color"]}" />')
         cursor += w
 
     legend_svg = []
@@ -541,79 +542,93 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
         cx = round(lx + 4, 1)
         tx = round(lx + 14, 1)
         legend_svg.append(
-            f'<circle cx="{cx}" cy="212" r="4" fill="{seg["color"]}" />\n'
-            f'      <text x="{tx}" y="216" fill="#E2E8F0">{escape(lbl)} <tspan fill="#94A3B8">{seg["pct"]}%</tspan></text>'
+            f'<circle cx="{cx}" cy="232" r="4" fill="{seg["color"]}" />\n'
+            f'      <text x="{tx}" y="236" fill="#E2E8F0">{escape(lbl)} <tspan fill="#64748B">{seg["pct"]}%</tspan></text>'
         )
         lx += w_est + extra_gap
 
     scope_sub = (
-        f'{m["public_commits"]} Public commits &#183; {m["private_contributions"]} Private'
+        f'{m["public_commits"]} Public &#183; {m["private_contributions"]} Private commits'
         if m["private_contributions"] > 0
         else f'{m["public_commits"]} Public commits (public scope)'
     )
     repo_sub = (
-        f'{m["public_repos"]} Public &#183; {m["private_repos"]} Private'
+        f'{m["public_repos"]} Public &#183; {m["private_repos"]} Private (non-fork)'
         if m["private_repos"] > 0
         else f'{m["public_repos"]} Public non-fork'
     )
-    star_word = "Star" if m["total_stars"] == 1 else "Stars"
-    fork_word = "Fork" if m["total_forks"] == 1 else "Forks"
+    lang_count = len(segs)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across {m["total_repos"]} active repositories">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across {m["total_repos"]} active repositories">
   <title>GitHub Executive Overview &amp; Language Composition</title>
-  <desc>Total contributions ({m["total_contributions"]}), active repositories ({m["total_repos"]}), stars ({m["total_stars"]}), forks ({m["total_forks"]}), pull requests ({m["pull_requests"]}), and repository language byte composition.</desc>
+  <desc>Total contributions ({m["total_contributions"]}), active repositories ({m["total_repos"]}), pull requests ({m["pull_requests"]}), and repository language byte composition.</desc>
   <defs>
     <clipPath id="tel-card-clip">
-      <rect x="1" y="1" width="898" height="272" rx="12" />
+      <rect x="1" y="1" width="898" height="288" rx="14" />
     </clipPath>
     <clipPath id="lang-bar-clip">
-      <rect x="{bar_x}" y="182" width="{bar_w}" height="10" rx="5" />
+      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="12" rx="6" />
     </clipPath>
+    <linearGradient id="tel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" /><stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="kpi1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1040" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="kpi2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09261F" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="kpi3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1D40" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="kpi4-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A0E38" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#tel-card-clip)">
-    <rect x="1" y="1" width="898" height="272" fill="#090D16" />
-    <rect x="1" y="1" width="898" height="3" fill="#14B8A6" />
+    <rect width="900" height="290" fill="url(#tel-bg)" />
+    <rect x="1" y="1" width="898" height="3.5" rx="2" fill="#14B8A6" />
 
-    <text x="24" y="31" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+    <text x="24" y="34" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">
       EXECUTIVE OVERVIEW // GITHUB METRICS &amp; LANGUAGE COMPOSITION
     </text>
-    <rect x="618" y="15" width="258" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <circle cx="631" cy="26" r="3" fill="#10B981" />
-    <text x="641" y="30" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
+    <rect x="612" y="16" width="262" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="626" cy="27" r="3.5" fill="#10B981" />
+    <text x="637" y="31" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
     <!-- KPI 1: Contributions -->
-    <rect x="24" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="24" y="48" width="3.5" height="86" rx="1.5" fill="#8B5CF6" />
-    <text x="38" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
-    <text x="38" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{m["total_contributions"]}</text>
-    <text x="38" y="121" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10">{scope_sub}</text>
+    <rect x="24" y="52" width="197" height="100" rx="11" fill="url(#kpi1-bg)" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="24" y="52" width="4" height="100" rx="2" fill="#8B5CF6" />
+    <text x="40" y="75" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
+    <text x="40" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["total_contributions"]}</text>
+    <text x="40" y="133" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5">{scope_sub}</text>
 
     <!-- KPI 2: Repositories -->
-    <rect x="241" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="241" y="48" width="3.5" height="86" rx="1.5" fill="#14B8A6" />
-    <text x="255" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">ACTIVE REPOSITORIES</text>
-    <text x="255" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{m["total_repos"]}</text>
-    <text x="255" y="121" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10">{repo_sub} (non-fork)</text>
+    <rect x="235" y="52" width="197" height="100" rx="11" fill="url(#kpi2-bg)" stroke="#14B8A6" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="235" y="52" width="4" height="100" rx="2" fill="#14B8A6" />
+    <text x="251" y="75" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">ACTIVE REPOSITORIES</text>
+    <text x="251" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["total_repos"]}</text>
+    <text x="251" y="133" fill="#2DD4BF" font-family="ui-monospace, monospace" font-size="9.5">{repo_sub}</text>
 
-    <!-- KPI 3: Stars & Forks -->
-    <rect x="458" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="458" y="48" width="3.5" height="86" rx="1.5" fill="#3B82F6" />
-    <text x="472" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STARS &amp; FORKS RECEIVED</text>
-    <text x="472" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">{m["total_stars"]} {star_word} <tspan fill="#93C5FD" font-size="17">&#183; {m["total_forks"]} {fork_word}</tspan></text>
-    <text x="472" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Verified GraphQL repo totals</text>
+    <!-- KPI 3: Pull Requests & Delivery -->
+    <rect x="446" y="52" width="197" height="100" rx="11" fill="url(#kpi3-bg)" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="446" y="52" width="4" height="100" rx="2" fill="#3B82F6" />
+    <text x="462" y="75" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">PULL REQUESTS &amp; DELIVERY</text>
+    <text x="462" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["pull_requests"]}</text>
+    <text x="462" y="133" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">PRs merged &#183; {m["repos_created"]} repos created</text>
 
-    <!-- KPI 4: PRs, Issues & Reviews -->
-    <rect x="675" y="48" width="201" height="86" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="675" y="48" width="3.5" height="86" rx="1.5" fill="#A78BFA" />
-    <text x="689" y="69" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">PRS, ISSUES &amp; REVIEWS</text>
-    <text x="689" y="102" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">{m["pull_requests"]} PRs <tspan fill="#C4B5FD" font-size="16">&#183; {m["issues"]} Iss &#183; {m["reviews"]} Rev</tspan></text>
-    <text x="689" y="121" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">{m["repos_created"]} new repositories created</text>
+    <!-- KPI 4: Language Diversity -->
+    <rect x="657" y="52" width="219" height="100" rx="11" fill="url(#kpi4-bg)" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="657" y="52" width="4" height="100" rx="2" fill="#A78BFA" />
+    <text x="673" y="75" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">LANGUAGE DIVERSITY</text>
+    <text x="673" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{lang_count}+</text>
+    <text x="673" y="133" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5">Languages across active codebases</text>
 
     <!-- Language Distribution Strip -->
-    <rect x="24" y="148" width="852" height="106" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="40" y="170" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">
-      REPOSITORY LANGUAGE COMPOSITION (BYTES ACROSS {m["total_repos"]} NON-FORK, NON-ARCHIVED REPOS)
+    <rect x="24" y="166" width="852" height="106" rx="11" fill="#0D1120" stroke="#1E293B" stroke-width="1.2" />
+    <text x="40" y="188" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">
+      REPOSITORY LANGUAGE COMPOSITION <tspan fill="#475569">BYTES ACROSS {m["total_repos"]} NON-FORK, NON-ARCHIVED REPOS</tspan>
     </text>
 
     <g clip-path="url(#lang-bar-clip)">
@@ -624,11 +639,11 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
       {'      '.join(legend_svg)}
     </g>
 
-    <text x="40" y="239" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="10">
-      Note: Reflects actual repository language byte share rather than individual proficiency; forks and archived repositories are excluded.
+    <text x="40" y="256" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
+      Note: Reflects byte share per repository file type, not individual proficiency. Forks and archived repos excluded.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="272" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="288" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
 '''
 
