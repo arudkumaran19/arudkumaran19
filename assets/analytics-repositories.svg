@@ -21,7 +21,7 @@
     <rect x="24" y="46" width="286" height="196" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
     <text x="40" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Repository Growth (2026)</text>
     <text x="40" y="88" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
-      Active: <tspan fill="#F8FAFC" font-weight="700">18</tspan> (12 Pub / 6 Priv)
+      Active: <tspan fill="#F8FAFC" font-weight="700">18</tspan> (13 Pub / 5 Priv)
     </text>
     <text x="40" y="105" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
       Forks/Archived: <tspan fill="#CBD5E1">0</tspan> &#183; Stars: <tspan fill="#CBD5E1">0</tspan>
