@@ -113,23 +113,23 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 <p>
   <img src="https://img.shields.io/badge/Visibility-Private_Repository-1E293B?style=flat-square&logo=github&logoColor=34D399" alt="Private Repository" />
   <img src="https://img.shields.io/badge/Domain-AgriTech_%2B_Computer_Vision-10B981?style=flat-square" alt="Domain: AgriTech and Computer Vision" />
-  <img src="https://img.shields.io/badge/Status-Phase_6_Backend_Complete-059669?style=flat-square" alt="Status: Phase 6 Backend Complete" />
+  <img src="https://img.shields.io/badge/Status-Phase_7_Full--Stack_%26_ML-059669?style=flat-square" alt="Status: Phase 7 Full-Stack and ML" />
   <img src="https://img.shields.io/badge/Scope-Solo_Engineered-111827?style=flat-square" alt="Scope: Solo Engineered" />
 </p>
 
-<img src="./assets/arch-canopiq.svg" width="100%" alt="CANOPIQ Hybrid Rust, Java, Python AI and Supabase Architecture Diagram" />
+<img src="./assets/arch-canopiq.svg" width="100%" alt="CANOPIQ Hybrid Rust, Java, Python AI and Phase 7 Full-Stack Architecture Diagram" />
 
-**Problem &amp; Solution:** Crop disease diagnostics and farmer-advisory workflows require strict binary image validation, leakage-free ML datasets, traceable expert escalation, and fail-closed predictions. **CANOPIQ** completes its **Phase 6** end-to-end backend diagnosis workflow, combining a **Java 21 / Spring Boot 3.5** modular core (`Flyway V1-V12` + **PostgreSQL 18 RLS**), a **Rust (`Axum` + `Tokio`)** media inspector, and a **Python / FastAPI / PyTorch / OpenCV** calibrated AI runtime with **React 19** and **Flutter** client shells (hosted cloud Supabase &amp; Phase 7 UIs next).
+**Problem &amp; Solution:** Crop disease diagnostics and farmer-advisory workflows require strict binary image validation, leakage-free ML datasets, traceable expert escalation, and fail-closed predictions. **CANOPIQ** pairs a **Java 21 / Spring Boot 3.5** modular core (`Flyway V1-V12` + **PostgreSQL 18 RLS**), a **Rust (`Axum` + `Tokio`)** media inspector, and a **Python / FastAPI / PyTorch (EfficientNet-B0, CUDA AMP)** calibrated AI runtime with **Phase 7 React 19 expert web** and **Flutter farmer mobile** applications.
 
 - **Stack:** `Java 21 (Spring Boot 3.5)` · `Rust (Axum, Tokio)` · `Python (FastAPI, PyTorch, OpenCV)` · `PostgreSQL 18 (RLS)` · `Flyway (V1-V12)` · `Pandas / NumPy` · `Scikit-learn` · `React 19` · `Flutter` · `Docker`
 
 <details>
-<summary><strong>Expand Architecture &amp; Engineering Deep-Dive:</strong> Phase 6 State Machine, PostgreSQL RLS, Rust Media &amp; Calibrated PyTorch</summary>
+<summary><strong>Expand Architecture &amp; Engineering Deep-Dive:</strong> Phase 7 UIs, PostgreSQL RLS, Rust Media &amp; CUDA AMP PyTorch</summary>
 <br />
 <ul>
-  <li><strong>Phase 6 Diagnosis &amp; Expert Core:</strong> Java 21 backend (<code>mvn test</code>: 14 passed) enforces explicit <code>DiagnosisStateMachine</code> transitions, idempotent case submission, DB-backed AI orchestration, immutable versioned <code>ai_assessments</code> and <code>expert_diagnoses</code>, expert review queues, dosage-guarded recommendations, outbox notifications, and Flyway <code>V1-V12</code> <code>FORCE ROW LEVEL SECURITY</code> verified under non-owner PostgreSQL 18.4 roles.</li>
+  <li><strong>Phase 6/7 Full-Stack &amp; Expert Core:</strong> Java 21 backend (<code>mvn test</code>: 14 passed) enforces explicit <code>DiagnosisStateMachine</code> transitions, idempotent case submission, immutable versioned <code>ai_assessments</code> and <code>expert_diagnoses</code>, expert review queues, and Flyway <code>V1-V12</code> <code>FORCE ROW LEVEL SECURITY</code> — driving both the Phase 7 React 19 expert web platform and Flutter farmer mobile app.</li>
   <li><strong>Rust Media Inspector:</strong> Selective <code>Axum + Tokio</code> service (<code>canopiq-media-inspector</code> HTTP API &amp; <code>canopiq-media-batch</code> CLI; <code>cargo test</code>: 3 passed, clippy/fmt clean) verifying magic bytes, image dimensions, pixel bounds, and SHA-256 checksums.</li>
-  <li><strong>Calibrated PyTorch Runtime &amp; Leakage-Free R&amp;D:</strong> FastAPI runtime (<code>pytest</code>: 22 passed) serves SHA-256 verified Phase 4 checkpoints with temperature scaling, crop-scope enforcement, and default fail-closed <code>503 model_unavailable</code> experimental gating over leakage-audited splits from 196,206 raw images.</li>
+  <li><strong>Calibrated PyTorch Runtime &amp; Domain-Shift R&amp;D:</strong> FastAPI runtime (<code>pytest</code>: 22 passed) serves SHA-256 verified checkpoints with temperature scaling, crop-scope enforcement, RTX 2050 CUDA AMP local training management, EfficientNet-B0 baseline + partial fine-tuning &amp; domain-shift experiments (<code>domain_shift_v1</code>), and fail-closed <code>503 model_unavailable</code> gating over leakage-audited splits from 196,206 raw images.</li>
 </ul>
 </details>
 
@@ -236,16 +236,16 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <img src="./assets/arch-lifedrop.svg" width="100%" alt="LifeDrop MERN and Socket.IO Real-Time Blood Donor Architecture Diagram" />
 
-**Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media channels. **LifeDrop** was architected and delivered solo end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts, complete with JWT authentication, real-time notifications, and automated donor eligibility checks.
+**Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media channels. **LifeDrop** was architected and delivered solo end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts — featuring **RBAC security hardening**, modular **domain feature slices**, an elevated **UI/UX design system &amp; operational dashboards**, real-time notifications, and automated donor eligibility checks.
 
-- **Stack:** `MongoDB` · `Express.js` · `React 18` · `Node.js` · `Socket.IO` · `JWT` · `Vite`
+- **Stack:** `MongoDB` · `Express.js` · `React 18` · `Node.js` · `Socket.IO` · `JWT / RBAC` · `Vite`
 
 <details>
-<summary><strong>Expand Architecture &amp; Full-Stack Deep-Dive:</strong> Real-Time Alerts, Eligibility &amp; District Matching</summary>
+<summary><strong>Expand Architecture &amp; Full-Stack Deep-Dive:</strong> RBAC Hardening, Real-Time Alerts &amp; District Matching</summary>
 <br />
 <ul>
-  <li><strong>End-to-End Platform Modules:</strong> Engineered donor registration with Sri Lankan phone validation, blood-group &times; district donor discovery, urgency-ranked hospital request feeds (<code>Critical &gt; Urgent &gt; Normal</code>), and profile/auth flows.</li>
-  <li><strong>Real-Time Alerting &amp; Eligibility:</strong> Socket.IO broadcasts live urgent blood requests and notifications to connected clients, paired with an indicative 4-month donor eligibility engine and inline form validation.</li>
+  <li><strong>Hardened Backend &amp; Domain Slices:</strong> Modular Express API with JWT + RBAC access control, security hardening, Sri Lankan phone validation, blood-group &times; district donor discovery, and urgency-ranked hospital request feeds (<code>Critical &gt; Urgent &gt; Normal</code>).</li>
+  <li><strong>Elevated UI/UX &amp; Real-Time Alerting:</strong> Custom design system, brand mark, and interactive dashboards paired with Socket.IO live urgent blood request broadcasts and an indicative 4-month donor eligibility engine.</li>
 </ul>
 </details>
 

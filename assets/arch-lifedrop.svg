@@ -30,13 +30,13 @@
     <!-- Architecture Diagram -->
     <rect x="24" y="90" width="194" height="112" rx="9" fill="#111827" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.2" />
     <text x="121" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">React 18 + Vite UI</text>
-    <text x="121" y="140" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Donor Registration &amp; Browse</text>
+    <text x="121" y="140" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Design System &amp; Dashboards</text>
     <text x="121" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Urgency Request Feed</text>
     <text x="121" y="180" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="10.5">Router v6 &#183; Context API</text>
 
     <rect x="256" y="90" width="212" height="112" rx="9" fill="#4C0519" fill-opacity="0.4" stroke="#FB7185" stroke-width="1.4" />
-    <text x="362" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Express + JWT API</text>
-    <text x="362" y="140" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="10.5">07x / +94 Phone Validation</text>
+    <text x="362" y="118" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Express + JWT/RBAC API</text>
+    <text x="362" y="140" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="10.5">RBAC &#183; Security Hardened</text>
     <text x="362" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">4-Month Eligibility Logic</text>
     <text x="362" y="180" text-anchor="middle" fill="#FB7185" font-family="ui-monospace, monospace" font-size="10.5">Critical &gt; Urgent &gt; Normal</text>
 

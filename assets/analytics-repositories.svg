@@ -56,14 +56,14 @@
       <text x="560" y="128" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">Python</text>
       <text x="668" y="128" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">12 commits &#183; 4 PRs</text>
       <text x="854" y="128" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-10-11</text><rect x="338" y="138" width="526" height="21" rx="4" fill="#0F172A" />
-      <text x="348" y="152" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">biochem-metabolic-atlas</text>
+      <text x="348" y="152" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">lifedrop</text>
       <text x="560" y="152" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">JavaScript</text>
-      <text x="668" y="152" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">3 commits</text>
-      <text x="854" y="152" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-08-05</text><rect x="338" y="162" width="526" height="21" rx="4" fill="#111827" />
-      <text x="348" y="176" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">lifedrop</text>
+      <text x="668" y="152" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">6 commits</text>
+      <text x="854" y="152" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-12-03</text><rect x="338" y="162" width="526" height="21" rx="4" fill="#111827" />
+      <text x="348" y="176" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">biochem-metabolic-atlas</text>
       <text x="560" y="176" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">JavaScript</text>
-      <text x="668" y="176" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">2 commits</text>
-      <text x="854" y="176" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-11-28</text><rect x="338" y="186" width="526" height="21" rx="4" fill="#0F172A" />
+      <text x="668" y="176" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">3 commits</text>
+      <text x="854" y="176" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-08-05</text><rect x="338" y="186" width="526" height="21" rx="4" fill="#0F172A" />
       <text x="348" y="200" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">ecommerce-platform</text>
       <text x="560" y="200" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">TypeScript</text>
       <text x="668" y="200" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1 commit</text>
