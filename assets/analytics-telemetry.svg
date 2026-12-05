@@ -34,7 +34,7 @@
     </text>
     <rect x="612" y="16" width="262" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
     <circle cx="626" cy="27" r="3.5" fill="#10B981" />
-    <text x="637" y="31" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">PUBLIC + PRIVATE &#183; 2026-12-04 UTC</text>
+    <text x="637" y="31" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">PUBLIC + PRIVATE &#183; 2026-12-05 UTC</text>
 
     <!-- KPI 1: Contributions -->
     <rect x="24" y="52" width="197" height="100" rx="11" fill="url(#kpi1-bg)" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.2" />
