@@ -668,10 +668,10 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
 
 
 def render_streak_svg(m: dict[str, Any]) -> str:
-    """Render assets/analytics-streak.svg (900x236): Dedicated visual daily streak card."""
+    """Render assets/analytics-streak.svg (900x236): Fire-themed visual daily streak card."""
     cur = m["current_streak"]
     lng = max(1, m["longest_streak"])
-    ratio = min(1.0, max(0.08 if cur > 0 else 0.0, cur / lng))
+    ratio = min(1.0, max(0.10 if cur > 0 else 0.0, cur / lng))
     radius = 40.0
     circ = 2.0 * 3.14159265 * radius
     dash = round(circ * ratio, 1)
@@ -680,7 +680,6 @@ def render_streak_svg(m: dict[str, Any]) -> str:
     recent = m.get("recent_30_days") or []
     max_recent = max((d["count"] for d in recent), default=1) or 1
     cells_svg = []
-    # Fit 30 cells across x=142..858 (716px -> 30*20 + 29*4 = 716px)
     start_x = 142
     for idx, d in enumerate(recent[-30:]):
         cnt = d["count"]
@@ -689,24 +688,24 @@ def render_streak_svg(m: dict[str, Any]) -> str:
             fill = "#0F172A"
             stroke = "#1E293B"
         elif cnt <= max(1, round(max_recent * 0.25)):
-            fill = "#1E3A8A"
-            stroke = "#3B82F6"
+            fill = "#7C2D12"
+            stroke = "#C2410C"
         elif cnt <= max(2, round(max_recent * 0.6)):
-            fill = "#6D28D9"
-            stroke = "#8B5CF6"
+            fill = "#EA580C"
+            stroke = "#FB923C"
         else:
-            fill = "#0D9488"
-            stroke = "#2DD4BF"
+            fill = "#F59E0B"
+            stroke = "#FDE047"
         is_latest = idx == len(recent[-30:]) - 1
         sw = "1.5" if is_latest else "0.8"
         if is_latest and cnt > 0:
-            stroke = "#34D399"
+            stroke = "#FEF08A"
         cells_svg.append(
             f'<rect x="{cx}" y="186" width="19" height="16" rx="4" fill="{fill}" stroke="{stroke}" stroke-width="{sw}">'
             f'<title>{escape(d["date"])}: {cnt} contributions</title></rect>'
         )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="100%" role="img" aria-label="Daily Contribution Streak: {cur} days current, {m["longest_streak"]} days longest, and 30-day activity strip">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="100%" role="img" aria-label="Daily Contribution Streak: {cur} days current, {m["longest_streak"]} days longest, and 30-day fire activity strip">
   <title>Daily Contribution Streak &amp; 30-Day Activity</title>
   <desc>Current streak {cur} days ({escape(m["current_range"])}), longest streak {m["longest_streak"]} days ({escape(m["longest_range"])}), total {m["total_contributions"]} contributions.</desc>
   <defs>
@@ -716,58 +715,73 @@ def render_streak_svg(m: dict[str, Any]) -> str:
     <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090D16" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
-    <linearGradient id="st-ring" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10B981" /><stop offset="50%" stop-color="#14B8A6" /><stop offset="100%" stop-color="#8B5CF6" />
+    <linearGradient id="st-fire-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FACC15" /><stop offset="50%" stop-color="#F97316" /><stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <linearGradient id="st-fire-ring" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444" /><stop offset="50%" stop-color="#F97316" /><stop offset="100%" stop-color="#FDE047" />
     </linearGradient>
     <linearGradient id="st-center-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062822" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#271206" /><stop offset="100%" stop-color="#111827" />
     </linearGradient>
+    <radialGradient id="st-fire-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.22" /><stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
   </defs>
 
   <g clip-path="url(#st-clip)">
     <rect width="900" height="236" fill="url(#st-bg)" />
-    <rect x="1" y="1" width="898" height="3.5" rx="2" fill="#10B981" />
+    <rect x="1" y="1" width="898" height="3.5" rx="2" fill="url(#st-fire-bar)" />
 
-    <text x="24" y="32" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">
-      DAILY STREAK // CONSISTENCY &amp; 30-DAY ACTIVITY
+    <text x="24" y="32" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">
+      DAILY STREAK // FIRE MOMENTUM &amp; 30-DAY ACTIVITY
     </text>
     <rect x="612" y="15" width="262" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <circle cx="626" cy="26" r="3.5" fill="#10B981" />
+    <circle cx="626" cy="26" r="3.5" fill="#F97316" />
     <text x="637" y="30" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
     <!-- Left Card: Total & Consistency -->
     <rect x="24" y="48" width="262" height="114" rx="11" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="24" y="48" width="4" height="114" rx="2" fill="#8B5CF6" />
+    <rect x="24" y="48" width="4" height="114" rx="2" fill="#F59E0B" />
     <text x="42" y="72" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
     <text x="42" y="109" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["total_contributions"]}</text>
-    <text x="42" y="131" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10">{m["active_days"]}/{m["tracked_window_len"]} active days ({m["consistency_pct"]}%)</text>
+    <text x="42" y="131" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="10">{m["active_days"]}/{m["tracked_window_len"]} active days ({m["consistency_pct"]}%)</text>
     <text x="42" y="148" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Avg {m["avg_per_active_day"]} / active day</text>
 
-    <!-- Center Hero: Visual Streak Ring -->
-    <rect x="302" y="48" width="296" height="114" rx="11" fill="url(#st-center-bg)" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.3" />
-    <circle cx="372" cy="105" r="40" fill="none" stroke="#090D16" stroke-width="7.5" />
-    <circle cx="372" cy="105" r="40" fill="none" stroke="url(#st-ring)" stroke-width="7.5" stroke-linecap="round"
-            stroke-dasharray="{dash} {gap}" transform="rotate(-90 372 105)" />
-    <text x="372" y="112" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">{cur}d</text>
-    <text x="434" y="84" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">CURRENT STREAK</text>
+    <!-- Center Hero: Fire Streak Ring + Flame Icon -->
+    <rect x="302" y="48" width="296" height="114" rx="11" fill="url(#st-center-bg)" stroke="#F97316" stroke-opacity="0.6" stroke-width="1.3" />
+    <circle cx="372" cy="107" r="50" fill="url(#st-fire-glow)" />
+    <circle cx="372" cy="107" r="40" fill="none" stroke="#1C1917" stroke-width="7.5" />
+    <circle cx="372" cy="107" r="40" fill="none" stroke="url(#st-fire-ring)" stroke-width="7.5" stroke-linecap="round"
+            stroke-dasharray="{dash} {gap}" transform="rotate(-90 372 107)" />
+    <!-- Classic Flame Icon at top of ring -->
+    <g transform="translate(362, 57)">
+      <rect x="2" y="0" width="16" height="18" rx="8" fill="#1C0F07" />
+      <path d="M10 1 C10 1 16 6.5 16 11.5 A6 6 0 0 1 4 11.5 C4 8.5 5.8 6 7 4.8 C6.8 6.8 7.8 7.8 8.6 7.8 C8.1 5.4 10 1 10 1 Z" fill="#F97316">
+        <animate attributeName="opacity" values="0.9;1;0.85;1" dur="1.8s" repeatCount="indefinite" />
+      </path>
+      <path d="M10 7.2 C10 7.2 13 9.8 13 12.4 A3 3 0 0 1 7 12.4 C7 10.6 8.3 9.2 10 7.2 Z" fill="#FDE047" />
+    </g>
+    <text x="372" y="115" text-anchor="middle" fill="#FEF3C7" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="800">{cur}d</text>
+    <text x="434" y="84" fill="#FDBA74" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">CURRENT STREAK</text>
     <text x="434" y="108" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">{cur} {"Day" if cur == 1 else "Days"}</text>
-    <text x="434" y="129" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">{escape(m["current_range"])}</text>
-    <circle cx="439" cy="145" r="3.2" fill="#10B981">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+    <text x="434" y="129" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10">{escape(m["current_range"])}</text>
+    <circle cx="439" cy="145" r="3.2" fill="#F97316">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite" />
     </circle>
-    <text x="448" y="148" fill="#34D399" font-family="ui-monospace, monospace" font-size="9">LIVE UTC TRACKING</text>
+    <text x="448" y="148" fill="#FB923C" font-family="ui-monospace, monospace" font-size="9" font-weight="600">LIVE UTC STREAK</text>
 
     <!-- Right Card: Longest Streak & Peak -->
     <rect x="614" y="48" width="262" height="114" rx="11" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <rect x="614" y="48" width="4" height="114" rx="2" fill="#3B82F6" />
+    <rect x="614" y="48" width="4" height="114" rx="2" fill="#EF4444" />
     <text x="632" y="72" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">LONGEST STREAK</text>
     <text x="632" y="109" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["longest_streak"]}d</text>
-    <text x="632" y="131" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10">{escape(m["longest_range"])}</text>
+    <text x="632" y="131" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="10">{escape(m["longest_range"])}</text>
     <text x="632" y="148" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Peak day: {m["peak_day_count"]} ({escape(m["peak_day_date"])})</text>
 
-    <!-- Bottom 30-Day Visual Heatmap Strip -->
+    <!-- Bottom 30-Day Fire Heatmap Strip -->
     <rect x="24" y="174" width="852" height="40" rx="9" fill="#111827" stroke="#1E293B" stroke-width="1.1" />
-    <text x="40" y="198" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">LAST 30 DAYS</text>
+    <text x="40" y="198" fill="#FDBA74" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">LAST 30 DAYS</text>
     {''.join(cells_svg)}
   </g>
   <rect x="1" y="1" width="898" height="234" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
