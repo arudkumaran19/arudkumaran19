@@ -476,6 +476,23 @@ def compute_metrics(user: dict[str, Any], now_utc: datetime | None = None) -> di
         else "N/A"
     )
 
+    # Current streak date range
+    cur_end_idx = len(days) - 1
+    if cur_end_idx >= 0 and days[cur_end_idx]["contributionCount"] == 0:
+        cur_end_idx -= 1
+    if current_streak > 0 and cur_end_idx >= 0:
+        cur_start_idx = max(0, cur_end_idx - current_streak + 1)
+        cur_start = _fmt_short_date(days[cur_start_idx]["date"])
+        cur_end = _fmt_short_date(days[cur_end_idx]["date"])
+        current_range = cur_start if cur_start == cur_end else f"{cur_start} - {cur_end}"
+    else:
+        current_range = "No active streak"
+
+    recent_30_days = [
+        {"date": d["date"], "count": int(d["contributionCount"])}
+        for d in days[-30:]
+    ]
+
     auth_scope = "PUBLIC + PRIVATE" if (private_count > 0 or len(private_repos) > 0) else "PUBLIC ONLY"
 
     return {
@@ -500,8 +517,10 @@ def compute_metrics(user: dict[str, Any], now_utc: datetime | None = None) -> di
         "peak_day_count": int(peak_day["contributionCount"]),
         "peak_day_date": f"{_fmt_short_date(peak_day['date'])}, {peak_day['date'][:4]}",
         "current_streak": current_streak,
+        "current_range": current_range,
         "longest_streak": longest_streak,
         "longest_range": longest_range,
+        "recent_30_days": recent_30_days,
         "lang_segments": lang_segments,
         "total_lang_bytes": total_lang_bytes,
         "monthly": active_months,
@@ -644,6 +663,114 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
     </text>
   </g>
   <rect x="1" y="1" width="898" height="288" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
+</svg>
+'''
+
+
+def render_streak_svg(m: dict[str, Any]) -> str:
+    """Render assets/analytics-streak.svg (900x236): Dedicated visual daily streak card."""
+    cur = m["current_streak"]
+    lng = max(1, m["longest_streak"])
+    ratio = min(1.0, max(0.08 if cur > 0 else 0.0, cur / lng))
+    radius = 40.0
+    circ = 2.0 * 3.14159265 * radius
+    dash = round(circ * ratio, 1)
+    gap = round(circ - dash, 1)
+
+    recent = m.get("recent_30_days") or []
+    max_recent = max((d["count"] for d in recent), default=1) or 1
+    cells_svg = []
+    # Fit 30 cells across x=142..858 (716px -> 30*20 + 29*4 = 716px)
+    start_x = 142
+    for idx, d in enumerate(recent[-30:]):
+        cnt = d["count"]
+        cx = start_x + idx * 24
+        if cnt == 0:
+            fill = "#0F172A"
+            stroke = "#1E293B"
+        elif cnt <= max(1, round(max_recent * 0.25)):
+            fill = "#1E3A8A"
+            stroke = "#3B82F6"
+        elif cnt <= max(2, round(max_recent * 0.6)):
+            fill = "#6D28D9"
+            stroke = "#8B5CF6"
+        else:
+            fill = "#0D9488"
+            stroke = "#2DD4BF"
+        is_latest = idx == len(recent[-30:]) - 1
+        sw = "1.5" if is_latest else "0.8"
+        if is_latest and cnt > 0:
+            stroke = "#34D399"
+        cells_svg.append(
+            f'<rect x="{cx}" y="186" width="19" height="16" rx="4" fill="{fill}" stroke="{stroke}" stroke-width="{sw}">'
+            f'<title>{escape(d["date"])}: {cnt} contributions</title></rect>'
+        )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="100%" role="img" aria-label="Daily Contribution Streak: {cur} days current, {m["longest_streak"]} days longest, and 30-day activity strip">
+  <title>Daily Contribution Streak &amp; 30-Day Activity</title>
+  <desc>Current streak {cur} days ({escape(m["current_range"])}), longest streak {m["longest_streak"]} days ({escape(m["longest_range"])}), total {m["total_contributions"]} contributions.</desc>
+  <defs>
+    <clipPath id="st-clip">
+      <rect x="1" y="1" width="898" height="234" rx="14" />
+    </clipPath>
+    <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" /><stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="st-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" /><stop offset="50%" stop-color="#14B8A6" /><stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="st-center-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062822" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#st-clip)">
+    <rect width="900" height="236" fill="url(#st-bg)" />
+    <rect x="1" y="1" width="898" height="3.5" rx="2" fill="#10B981" />
+
+    <text x="24" y="32" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">
+      DAILY STREAK // CONSISTENCY &amp; 30-DAY ACTIVITY
+    </text>
+    <rect x="612" y="15" width="262" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="626" cy="26" r="3.5" fill="#10B981" />
+    <text x="637" y="30" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
+
+    <!-- Left Card: Total & Consistency -->
+    <rect x="24" y="48" width="262" height="114" rx="11" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="24" y="48" width="4" height="114" rx="2" fill="#8B5CF6" />
+    <text x="42" y="72" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
+    <text x="42" y="109" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["total_contributions"]}</text>
+    <text x="42" y="131" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10">{m["active_days"]}/{m["tracked_window_len"]} active days ({m["consistency_pct"]}%)</text>
+    <text x="42" y="148" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Avg {m["avg_per_active_day"]} / active day</text>
+
+    <!-- Center Hero: Visual Streak Ring -->
+    <rect x="302" y="48" width="296" height="114" rx="11" fill="url(#st-center-bg)" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.3" />
+    <circle cx="372" cy="105" r="40" fill="none" stroke="#090D16" stroke-width="7.5" />
+    <circle cx="372" cy="105" r="40" fill="none" stroke="url(#st-ring)" stroke-width="7.5" stroke-linecap="round"
+            stroke-dasharray="{dash} {gap}" transform="rotate(-90 372 105)" />
+    <text x="372" y="112" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">{cur}d</text>
+    <text x="434" y="84" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">CURRENT STREAK</text>
+    <text x="434" y="108" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">{cur} {"Day" if cur == 1 else "Days"}</text>
+    <text x="434" y="129" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">{escape(m["current_range"])}</text>
+    <circle cx="439" cy="145" r="3.2" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="448" y="148" fill="#34D399" font-family="ui-monospace, monospace" font-size="9">LIVE UTC TRACKING</text>
+
+    <!-- Right Card: Longest Streak & Peak -->
+    <rect x="614" y="48" width="262" height="114" rx="11" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="614" y="48" width="4" height="114" rx="2" fill="#3B82F6" />
+    <text x="632" y="72" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">LONGEST STREAK</text>
+    <text x="632" y="109" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["longest_streak"]}d</text>
+    <text x="632" y="131" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10">{escape(m["longest_range"])}</text>
+    <text x="632" y="148" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Peak day: {m["peak_day_count"]} ({escape(m["peak_day_date"])})</text>
+
+    <!-- Bottom 30-Day Visual Heatmap Strip -->
+    <rect x="24" y="174" width="852" height="40" rx="9" fill="#111827" stroke="#1E293B" stroke-width="1.1" />
+    <text x="40" y="198" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">LAST 30 DAYS</text>
+    {''.join(cells_svg)}
+  </g>
+  <rect x="1" y="1" width="898" height="234" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
 '''
 
@@ -916,6 +1043,7 @@ def run_generation(
 
     rendered = {
         "analytics-telemetry.svg": render_telemetry_svg(metrics),
+        "analytics-streak.svg": render_streak_svg(metrics),
         "analytics-insights.svg": render_insights_svg(metrics),
         "analytics-repositories.svg": render_repositories_svg(metrics),
     }
@@ -924,7 +1052,7 @@ def run_generation(
         validate_svg_safe(svg, forbidden_tokens=(token,))
 
     if dry_run:
-        print(f"[analytics] Dry run validated 3 SVGs ({metrics['auth_scope']}, repos={metrics['total_repos']}).")
+        print(f"[analytics] Dry run validated 4 SVGs ({metrics['auth_scope']}, repos={metrics['total_repos']}).")
         return 0
 
     updated_files = []

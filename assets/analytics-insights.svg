@@ -27,7 +27,7 @@
     <text x="253" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">LONGEST <tspan fill="#F8FAFC" font-weight="700">12d</tspan> <tspan fill="#64748B">(Nov 19 - Nov 30)</tspan></text>
 
     <rect x="458" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
-    <text x="470" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">ACTIVE DAY AVG <tspan fill="#C4B5FD" font-weight="700">12.3</tspan> <tspan fill="#64748B">/day</tspan></text>
+    <text x="470" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">ACTIVE DAY AVG <tspan fill="#C4B5FD" font-weight="700">12.5</tspan> <tspan fill="#64748B">/day</tspan></text>
 
     <rect x="675" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
     <text x="687" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">PEAK UTC DAY <tspan fill="#5EEAD4" font-weight="700">104</tspan> <tspan fill="#64748B">(Nov 29)</tspan></text>
@@ -55,8 +55,8 @@
       <rect x="311.0" y="190" width="21" height="20" rx="3" fill="#6366F1" fill-opacity="1" />
       <text x="321.5" y="226" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Oct</text><text x="358.5" y="131" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">278</text>
       <rect x="348.0" y="136" width="21" height="74" rx="3" fill="#14B8A6" fill-opacity="1" />
-      <text x="358.5" y="226" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="174" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">115</text>
-      <rect x="385.0" y="179" width="21" height="31" rx="3" fill="#6366F1" fill-opacity="1" />
+      <text x="358.5" y="226" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="173" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">122</text>
+      <rect x="385.0" y="178" width="21" height="32" rx="3" fill="#6366F1" fill-opacity="1" />
       <text x="395.5" y="226" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Dec</text>
 
     <!-- Right Card: Weekday Engineering Rhythm -->
@@ -64,35 +64,35 @@
     <text x="476" y="104" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Weekly Activity Distribution (Mon-Sun UTC)</text>
     <text x="476" y="123" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Mon</text>
       <rect x="516" y="114" width="296" height="10" rx="5" fill="#090D16" />
-      <rect x="516" y="114" width="42" height="10" rx="5" fill="#3B82F6" />
+      <rect x="516" y="114" width="41" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="123" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">39</text><text x="476" y="140" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
       <rect x="516" y="131" width="296" height="10" rx="5" fill="#090D16" />
       <rect x="516" y="131" width="31" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="140" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">29</text><text x="476" y="157" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Wed</text>
       <rect x="516" y="148" width="296" height="10" rx="5" fill="#090D16" />
-      <rect x="516" y="148" width="21" height="10" rx="5" fill="#3B82F6" />
+      <rect x="516" y="148" width="20" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="157" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">19</text><text x="476" y="174" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Thu</text>
       <rect x="516" y="165" width="296" height="10" rx="5" fill="#090D16" />
-      <rect x="516" y="165" width="39" height="10" rx="5" fill="#3B82F6" />
+      <rect x="516" y="165" width="38" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="174" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">36</text><text x="476" y="191" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Fri</text>
       <rect x="516" y="182" width="296" height="10" rx="5" fill="#090D16" />
-      <rect x="516" y="182" width="76" height="10" rx="5" fill="#8B5CF6" />
+      <rect x="516" y="182" width="74" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="191" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">70</text><text x="476" y="208" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Sat</text>
       <rect x="516" y="199" width="296" height="10" rx="5" fill="#090D16" />
-      <rect x="516" y="199" width="54" height="10" rx="5" fill="#3B82F6" />
+      <rect x="516" y="199" width="53" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="208" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">50</text><text x="476" y="225" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Sun</text>
       <rect x="516" y="216" width="296" height="10" rx="5" fill="#090D16" />
       <rect x="516" y="216" width="296" height="10" rx="5" fill="#14B8A6" />
-      <text x="858" y="225" text-anchor="end" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">274</text>
+      <text x="858" y="225" text-anchor="end" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">281</text>
 
     <!-- Bottom Derived Insights (Explicitly Labeled) -->
     <text x="24" y="258" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DERIVED INSIGHTS:</text>
 
     <rect x="132" y="244" width="236" height="22" rx="6" fill="#042F2E" fill-opacity="0.55" stroke="#14B8A6" stroke-opacity="0.4" stroke-width="1" />
-    <text x="250" y="258.5" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PEAK DAY: SUNDAY (53% SHARE)</text>
+    <text x="250" y="258.5" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PEAK DAY: SUNDAY (54% SHARE)</text>
 
     <rect x="380" y="244" width="236" height="22" rx="6" fill="#1E1B4B" fill-opacity="0.65" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1" />
-    <text x="498" y="258.5" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DEC VELOCITY: -59% MO/MO</text>
+    <text x="498" y="258.5" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DEC VELOCITY: -56% MO/MO</text>
 
     <rect x="628" y="244" width="248" height="22" rx="6" fill="#111827" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1" />
     <text x="752" y="258.5" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PRIVATE R&amp;D: 46% &#183; WEEKEND 63%</text>

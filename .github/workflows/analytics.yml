@@ -39,10 +39,10 @@ jobs:
 
       - name: Commit updated SVG cards if changed
         run: |
-          if [ -n "$(git status --porcelain assets/analytics-telemetry.svg assets/analytics-insights.svg assets/analytics-repositories.svg)" ]; then
+          if [ -n "$(git status --porcelain assets/analytics-telemetry.svg assets/analytics-streak.svg assets/analytics-insights.svg assets/analytics-repositories.svg)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/analytics-telemetry.svg assets/analytics-insights.svg assets/analytics-repositories.svg
+            git add assets/analytics-telemetry.svg assets/analytics-streak.svg assets/analytics-insights.svg assets/analytics-repositories.svg
             git commit -m "chore(analytics): refresh live engineering telemetry SVGs"
             git push
           else

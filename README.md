@@ -428,6 +428,18 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
+## Daily Contribution Streak
+
+> Live-synced UTC contribution streak, active-day consistency, and 30-day activity strip across public and private repositories.
+
+<div align="center">
+  <a href="https://github.com/arudkumaran19">
+    <img width="100%" src="./assets/analytics-streak.svg" alt="Daily Contribution Streak: Current Streak Ring, Longest Streak, Total Contributions and 30-Day Activity Strip" />
+  </a>
+</div>
+
+---
+
 ## Research &amp; Engineering Priorities
 
 - **Agentic AI &amp; Governance:** Multi-agent routing policies, tool-permission boundaries, circuit breakers, and mandatory human-in-the-loop sign-off.
