@@ -8,7 +8,7 @@
 <p>
   <strong>AI Engineer</strong> &nbsp;&middot;&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;&middot;&nbsp; <strong>Full-Stack Developer</strong><br />
   <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;&middot;&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub><br />
-  <sub><strong>Open to Collaborate:</strong> AI &amp; Software Engineering &nbsp;&middot;&nbsp; Full-Time Roles &nbsp;&middot;&nbsp; Technical Partnerships &nbsp;&middot;&nbsp; Strategic Collaborations</sub>
+  <sub><strong>Open to Collaborate:</strong> Full-Time Roles (AI &amp; Software Engineering) &nbsp;&middot;&nbsp; Technical Partnerships &nbsp;&middot;&nbsp; Contract Engagements</sub>
 </p>
 
 <!-- PRIMARY EXECUTIVE CTAS & NAVIGATION -->
@@ -403,7 +403,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://github.com/arudkumaran19">
-    <img width="100%" src="./assets/analytics-insights.svg" alt="Contribution Intelligence: Streaks, Consistency, Monthly Trends and Weekly Rhythm" />
+    <img width="100%" src="./assets/analytics-insights.svg" alt="Contribution Intelligence: Consistency, Monthly Trends and Weekly Rhythm" />
   </a>
 </p>
 

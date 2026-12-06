@@ -790,7 +790,7 @@ def render_streak_svg(m: dict[str, Any]) -> str:
 
 
 def render_insights_svg(m: dict[str, Any]) -> str:
-    """Render assets/analytics-insights.svg (900x284): Streaks, monthly/weekly cadence & insights."""
+    """Render assets/analytics-insights.svg (900x246): Monthly/weekly cadence & insights."""
     months = m["monthly"]
     max_month = max((v for _, v in months), default=1) or 1
 
@@ -799,7 +799,7 @@ def render_insights_svg(m: dict[str, Any]) -> str:
     n_m = max(1, len(months))
     step = chart_w / n_m
     bar_w = min(28, max(14, round(step * 0.56)))
-    base_y = 210
+    base_y = 172
     max_bar_h = 74
 
     month_bars = []
@@ -819,7 +819,7 @@ def render_insights_svg(m: dict[str, Any]) -> str:
         month_bars.append(
             f'{val_txt}\n'
             f'      <rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="3" fill="{fill}" fill-opacity="{op}" />\n'
-            f'      <text x="{cx}" y="226" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">{lbl}</text>'
+            f'      <text x="{cx}" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">{lbl}</text>'
         )
 
     weekday = m["weekday"]
@@ -828,7 +828,7 @@ def render_insights_svg(m: dict[str, Any]) -> str:
     track_x = 516
     track_w = 296
     for row_i, wd in enumerate(DISPLAY_WEEKDAY_ORDER):
-        ry = 114 + row_i * 17
+        ry = 76 + row_i * 17
         val = weekday[wd]
         bw = 4 if val == 0 else max(8, round((val / max_wd) * track_w))
         is_top = val == max_wd and val > 0
@@ -842,65 +842,52 @@ def render_insights_svg(m: dict[str, Any]) -> str:
             f'      <text x="858" y="{ry + 9}" text-anchor="end" fill="{val_col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{val}</text>'
         )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="100%" role="img" aria-label="Contribution Intelligence: Streaks, Consistency, Monthly Momentum and Weekly Coding Rhythm">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 246" width="100%" role="img" aria-label="Contribution Intelligence: Consistency, Monthly Momentum and Weekly Coding Rhythm">
   <title>Contribution Intelligence &amp; Engineering Activity Insights</title>
-  <desc>Current streak {m["current_streak"]} days, longest streak {m["longest_streak"]} days, {m["consistency_pct"]}% active-day consistency, peak day {m["peak_day_count"]} contributions, monthly trends, and Mon-Sun rhythm.</desc>
+  <desc>{m["consistency_pct"]}% active-day consistency, monthly contribution trends, and Mon-Sun coding rhythm.</desc>
   <defs>
     <clipPath id="ins-card-clip">
-      <rect x="1" y="1" width="898" height="282" rx="12" />
+      <rect x="1" y="1" width="898" height="244" rx="12" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#ins-card-clip)">
-    <rect x="1" y="1" width="898" height="282" fill="#090D16" />
+    <rect x="1" y="1" width="898" height="244" fill="#090D16" />
     <rect x="1" y="1" width="898" height="3" fill="#8B5CF6" />
 
     <text x="24" y="31" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
-      CONTRIBUTION INTELLIGENCE // STREAKS, CADENCE &amp; CODING RHYTHM
+      CONTRIBUTION INTELLIGENCE // MONTHLY MOMENTUM &amp; CODING RHYTHM
     </text>
     <rect x="650" y="15" width="226" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
     <text x="763" y="29.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">
       CONSISTENCY: {m["active_days"]}/{m["tracked_window_len"]} DAYS ({m["consistency_pct"]}%)
     </text>
 
-    <!-- 4 Compact Actual Contribution Metric Pills -->
-    <rect x="24" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
-    <text x="36" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">CURRENT STREAK <tspan fill="#5EEAD4" font-weight="700">{m["current_streak"]}d</tspan></text>
-
-    <rect x="241" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
-    <text x="253" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">LONGEST <tspan fill="#F8FAFC" font-weight="700">{m["longest_streak"]}d</tspan> <tspan fill="#64748B">({escape(m["longest_range"])})</tspan></text>
-
-    <rect x="458" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
-    <text x="470" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">ACTIVE DAY AVG <tspan fill="#C4B5FD" font-weight="700">{m["avg_per_active_day"]}</tspan> <tspan fill="#64748B">/day</tspan></text>
-
-    <rect x="675" y="44" width="201" height="30" rx="7" fill="#111827" stroke="#1E293B" />
-    <text x="687" y="63" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">PEAK UTC DAY <tspan fill="#5EEAD4" font-weight="700">{m["peak_day_count"]}</tspan> <tspan fill="#64748B">({escape(m["peak_day_date"][:6])})</tspan></text>
-
     <!-- Left Card: Monthly Momentum -->
-    <rect x="24" y="84" width="418" height="152" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="40" y="104" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Monthly Contribution Trend (Actual Calendar)</text>
-    <line x1="40" y1="210" x2="424" y2="210" stroke="#1E293B" stroke-width="1" />
-    <line x1="40" y1="173" x2="424" y2="173" stroke="#1E293B" stroke-dasharray="3 3" stroke-width="0.9" />
+    <rect x="24" y="46" width="418" height="152" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="40" y="66" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Monthly Contribution Trend (Actual Calendar)</text>
+    <line x1="40" y1="172" x2="424" y2="172" stroke="#1E293B" stroke-width="1" />
+    <line x1="40" y1="135" x2="424" y2="135" stroke="#1E293B" stroke-dasharray="3 3" stroke-width="0.9" />
     {''.join(month_bars)}
 
     <!-- Right Card: Weekday Engineering Rhythm -->
-    <rect x="458" y="84" width="418" height="152" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="476" y="104" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Weekly Activity Distribution (Mon-Sun UTC)</text>
+    <rect x="458" y="46" width="418" height="152" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="476" y="66" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Weekly Activity Distribution (Mon-Sun UTC)</text>
     {''.join(wd_rows)}
 
     <!-- Bottom Derived Insights (Explicitly Labeled) -->
-    <text x="24" y="258" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DERIVED INSIGHTS:</text>
+    <text x="24" y="220" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DERIVED INSIGHTS:</text>
 
-    <rect x="132" y="244" width="236" height="22" rx="6" fill="#042F2E" fill-opacity="0.55" stroke="#14B8A6" stroke-opacity="0.4" stroke-width="1" />
-    <text x="250" y="258.5" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PEAK DAY: {escape(m["peak_weekday_name"].upper())} ({m["peak_weekday_pct"]}% SHARE)</text>
+    <rect x="132" y="206" width="236" height="22" rx="6" fill="#042F2E" fill-opacity="0.55" stroke="#14B8A6" stroke-opacity="0.4" stroke-width="1" />
+    <text x="250" y="220.5" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PEAK DAY: {escape(m["peak_weekday_name"].upper())} ({m["peak_weekday_pct"]}% SHARE)</text>
 
-    <rect x="380" y="244" width="236" height="22" rx="6" fill="#1E1B4B" fill-opacity="0.65" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1" />
-    <text x="498" y="258.5" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{escape(m["mom_label"])}</text>
+    <rect x="380" y="206" width="236" height="22" rx="6" fill="#1E1B4B" fill-opacity="0.65" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1" />
+    <text x="498" y="220.5" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{escape(m["mom_label"])}</text>
 
-    <rect x="628" y="244" width="248" height="22" rx="6" fill="#111827" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1" />
-    <text x="752" y="258.5" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PRIVATE R&amp;D: {m["private_pct"]}% &#183; WEEKEND {m["weekend_pct"]}%</text>
+    <rect x="628" y="206" width="248" height="22" rx="6" fill="#111827" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1" />
+    <text x="752" y="220.5" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PRIVATE R&amp;D: {m["private_pct"]}% &#183; WEEKEND {m["weekend_pct"]}%</text>
   </g>
-  <rect x="1" y="1" width="898" height="282" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="244" rx="12" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
 '''
 
