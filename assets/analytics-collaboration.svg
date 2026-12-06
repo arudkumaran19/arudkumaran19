@@ -1,20 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 314" width="100%" role="img" aria-label="Engineering Activity Radar and Pull Requests, Issues, and Reviews Breakdown">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 342" width="100%" role="img" aria-label="Engineering Activity Radar and Pull Requests, Issues, and Reviews Breakdown">
   <title>Engineering Activity Radar &amp; PR / Issue Collaboration Breakdown</title>
-  <desc>6-axis GitHub activity radar (533 commits, 13 pull requests, 18 active repos, 11 created, 8 languages, 42 active days) alongside 0 issues and 0 code reviews.</desc>
+  <desc>6-axis GitHub activity radar (534 commits, 50 pull requests, 27 issues, 18 active repos, 8 languages, 42 active days) with PR merge and issue resolution metrics.</desc>
   <defs>
     <clipPath id="col-clip">
-      <rect x="1" y="1" width="898" height="312" rx="14" />
+      <rect x="1" y="1" width="898" height="340" rx="14" />
     </clipPath>
     <clipPath id="mix-bar-clip">
-      <rect x="442" y="246" width="418" height="10" rx="5" />
+      <rect x="442" y="272" width="418" height="10" rx="5" />
     </clipPath>
     <linearGradient id="col-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090D16" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
+    <linearGradient id="col-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" /><stop offset="50%" stop-color="#3B82F6" /><stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+    <radialGradient id="col-radar-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0E1422" stop-opacity="0" />
+    </radialGradient>
     <linearGradient id="col-radar-fill" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.38" />
-      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.35" />
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.42" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.38" />
     </linearGradient>
     <linearGradient id="col-vi" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1A1040" /><stop offset="100%" stop-color="#111827" />
@@ -31,83 +39,97 @@
   </defs>
 
   <g clip-path="url(#col-clip)">
-    <rect width="900" height="314" fill="url(#col-bg)" />
-    <rect x="1" y="1" width="898" height="3.5" rx="2" fill="#8B5CF6" />
+    <rect width="900" height="342" fill="url(#col-bg)" />
+    <rect x="1" y="1" width="898" height="3.5" rx="2" fill="url(#col-top-bar)" />
 
     <text x="24" y="32" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">
-      ACTIVITY RADAR &amp; COLLABORATION // PRS · ISSUES · REVIEWS · DELIVERY
+      ACTIVITY RADAR &amp; COLLABORATION // PRS · ISSUES · DELIVERY MIX
     </text>
     <rect x="612" y="15" width="262" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
     <circle cx="626" cy="26" r="3.5" fill="#10B981" />
     <text x="637" y="30" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">PUBLIC + PRIVATE &#183; 2026-12-06 UTC</text>
 
-    <!-- Left Panel: 6-Axis Activity Radar -->
-    <rect x="24" y="48" width="386" height="238" rx="11" fill="#0E1422" stroke="#1E293B" stroke-width="1.2" />
-    <text x="40" y="69" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">
+    <!-- Left Panel: Premium 6-Axis Activity Radar -->
+    <rect x="24" y="48" width="386" height="264" rx="12" fill="#0E1422" stroke="#1E293B" stroke-width="1.2" />
+    <circle cx="214" cy="192" r="98" fill="url(#col-radar-glow)" />
+    <text x="40" y="70" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">
       6-AXIS DELIVERY RADAR <tspan fill="#64748B">(LIVE TELEMETRY)</tspan>
     </text>
-    <polygon points="212.0,160.0 227.6,169.0 227.6,187.0 212.0,196.0 196.4,187.0 196.4,169.0" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" /><polygon points="212.0,142.0 243.2,160.0 243.2,196.0 212.0,214.0 180.8,196.0 180.8,160.0" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" /><polygon points="212.0,124.0 258.8,151.0 258.8,205.0 212.0,232.0 165.2,205.0 165.2,151.0" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" /><polygon points="212.0,106.0 274.4,142.0 274.4,214.0 212.0,250.0 149.6,214.0 149.6,142.0" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.85" />
-    <line x1="212.0" y1="178.0" x2="212.0" y2="106.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" /><line x1="212.0" y1="178.0" x2="274.4" y2="142.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" /><line x1="212.0" y1="178.0" x2="274.4" y2="214.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" /><line x1="212.0" y1="178.0" x2="212.0" y2="250.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" /><line x1="212.0" y1="178.0" x2="149.6" y2="214.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" /><line x1="212.0" y1="178.0" x2="149.6" y2="142.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" />
-    <text x="216" y="141" fill="#475569" font-family="ui-monospace, monospace" font-size="8">50%</text>
-    <text x="216" y="109" fill="#475569" font-family="ui-monospace, monospace" font-size="8">100%</text>
-    <polygon points="212.0,113.9 252.5,154.6 268.1,210.4 212.0,230.6 149.6,214.0 168.4,152.8" fill="url(#col-radar-fill)" stroke="#2DD4BF" stroke-width="2" stroke-linejoin="round" />
-    <circle cx="212.0" cy="113.9" r="4" fill="#090D16" stroke="#8B5CF6" stroke-width="2" /><circle cx="252.5" cy="154.6" r="4" fill="#090D16" stroke="#A78BFA" stroke-width="2" /><circle cx="268.1" cy="210.4" r="4" fill="#090D16" stroke="#14B8A6" stroke-width="2" /><circle cx="212.0" cy="230.6" r="4" fill="#090D16" stroke="#3B82F6" stroke-width="2" /><circle cx="149.6" cy="214.0" r="4" fill="#090D16" stroke="#10B981" stroke-width="2" /><circle cx="168.4" cy="152.8" r="4" fill="#090D16" stroke="#F59E0B" stroke-width="2" />
-    <text x="212" y="86" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">COMMITS &#183; 533</text><text x="287" y="131" text-anchor="start" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PRs &#183; 13</text><text x="287" y="231" text-anchor="start" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOS &#183; 18</text><text x="212" y="274" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">CREATED &#183; 11</text><text x="137" y="231" text-anchor="end" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">LANGS &#183; 8+</text><text x="137" y="131" text-anchor="end" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ACTIVE &#183; 42d</text>
+    <polygon points="214.0,173.0 230.5,182.5 230.5,201.5 214.0,211.0 197.5,201.5 197.5,182.5" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 2" /><polygon points="214.0,154.0 246.9,173.0 246.9,211.0 214.0,230.0 181.1,211.0 181.1,173.0" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 2" /><polygon points="214.0,135.0 263.4,163.5 263.4,220.5 214.0,249.0 164.6,220.5 164.6,163.5" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 2" /><polygon points="214.0,116.0 279.8,154.0 279.8,230.0 214.0,268.0 148.2,230.0 148.2,154.0" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.9" />
+    <line x1="214.0" y1="192.0" x2="214.0" y2="116.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.75" /><line x1="214.0" y1="192.0" x2="279.8" y2="154.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.75" /><line x1="214.0" y1="192.0" x2="279.8" y2="230.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.75" /><line x1="214.0" y1="192.0" x2="214.0" y2="268.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.75" /><line x1="214.0" y1="192.0" x2="148.2" y2="230.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.75" /><line x1="214.0" y1="192.0" x2="148.2" y2="154.0" stroke="#1E293B" stroke-width="1" stroke-opacity="0.75" />
+    <text x="218" y="152" fill="#475569" font-family="ui-monospace, monospace" font-size="8">50%</text>
+    <text x="218" y="119" fill="#475569" font-family="ui-monospace, monospace" font-size="8">100%</text>
+    <polygon points="214.0,124.4 268.6,160.5 264.7,221.3 214.0,260.4 148.2,230.0 167.9,165.4" fill="none" stroke="#2DD4BF" stroke-width="5" stroke-opacity="0.18" stroke-linejoin="round" />
+    <polygon points="214.0,124.4 268.6,160.5 264.7,221.3 214.0,260.4 148.2,230.0 167.9,165.4" fill="url(#col-radar-fill)" stroke="#2DD4BF" stroke-width="2" stroke-linejoin="round" />
+    <circle cx="214.0" cy="124.4" r="6.5" fill="#8B5CF6" fill-opacity="0.18" />
+      <circle cx="214.0" cy="124.4" r="4" fill="#090D16" stroke="#8B5CF6" stroke-width="2" /><circle cx="268.6" cy="160.5" r="6.5" fill="#A78BFA" fill-opacity="0.18" />
+      <circle cx="268.6" cy="160.5" r="4" fill="#090D16" stroke="#A78BFA" stroke-width="2" /><circle cx="264.7" cy="221.3" r="6.5" fill="#3B82F6" fill-opacity="0.18" />
+      <circle cx="264.7" cy="221.3" r="4" fill="#090D16" stroke="#3B82F6" stroke-width="2" /><circle cx="214.0" cy="260.4" r="6.5" fill="#14B8A6" fill-opacity="0.18" />
+      <circle cx="214.0" cy="260.4" r="4" fill="#090D16" stroke="#14B8A6" stroke-width="2" /><circle cx="148.2" cy="230.0" r="6.5" fill="#10B981" fill-opacity="0.18" />
+      <circle cx="148.2" cy="230.0" r="4" fill="#090D16" stroke="#10B981" stroke-width="2" /><circle cx="167.9" cy="165.4" r="6.5" fill="#F59E0B" fill-opacity="0.18" />
+      <circle cx="167.9" cy="165.4" r="4" fill="#090D16" stroke="#F59E0B" stroke-width="2" />
+    <text x="214" y="96" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">COMMITS &#183; 534</text><text x="294" y="143" text-anchor="start" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PRs &#183; 50</text><text x="294" y="246" text-anchor="start" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ISSUES &#183; 27</text><text x="214" y="290" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOS &#183; 18</text><text x="134" y="246" text-anchor="end" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">LANGS &#183; 8+</text><text x="134" y="143" text-anchor="end" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ACTIVE &#183; 42d</text>
 
-    <!-- Right Panel: 2x2 PRs / Issues / Reviews / Created Cards -->
+    <!-- Right Panel: 2x2 PRs / Issues / Commits / Created Cards -->
     <!-- Card 1: Pull Requests -->
-    <rect x="426" y="48" width="218" height="74" rx="10" fill="url(#col-vi)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="426" y="48" width="4" height="74" rx="2" fill="#8B5CF6" />
+    <rect x="426" y="48" width="218" height="86" rx="11" fill="url(#col-vi)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="426" y="48" width="4" height="86" rx="2" fill="#8B5CF6" />
     <text x="442" y="68" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PULL REQUESTS</text>
-    <text x="442" y="96" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">13</text>
-    <text x="442" y="113" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">Merged &amp; opened PRs</text>
+    <text x="628" y="68" text-anchor="end" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">88% MERGED</text>
+    <text x="442" y="97" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">50</text>
+    <text x="490" y="96" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">44 merged</text>
+    <rect x="442" y="112" width="184" height="5" rx="2.5" fill="#090D16" />
+    <rect x="442" y="112" width="162" height="5" rx="2.5" fill="#8B5CF6" />
 
     <!-- Card 2: Issues -->
-    <rect x="658" y="48" width="218" height="74" rx="10" fill="url(#col-bl)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="658" y="48" width="4" height="74" rx="2" fill="#3B82F6" />
+    <rect x="658" y="48" width="218" height="86" rx="11" fill="url(#col-bl)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="658" y="48" width="4" height="86" rx="2" fill="#3B82F6" />
     <text x="674" y="68" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ISSUES TRACKED</text>
-    <text x="674" y="96" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">0</text>
-    <text x="674" y="113" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">GitHub issue contributions</text>
+    <text x="860" y="68" text-anchor="end" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">96% CLOSED</text>
+    <text x="674" y="97" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">27</text>
+    <text x="722" y="96" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">26 closed &#183; 1 open</text>
+    <rect x="674" y="112" width="184" height="5" rx="2.5" fill="#090D16" />
+    <rect x="674" y="112" width="177" height="5" rx="2.5" fill="#3B82F6" />
 
-    <!-- Card 3: Code Reviews -->
-    <rect x="426" y="132" width="218" height="74" rx="10" fill="url(#col-te)" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="426" y="132" width="4" height="74" rx="2" fill="#14B8A6" />
-    <text x="442" y="152" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">CODE REVIEWS</text>
-    <text x="442" y="180" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">0</text>
-    <text x="442" y="197" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">PR review submissions</text>
+    <!-- Card 3: Verified Commits & Reviews -->
+    <rect x="426" y="144" width="218" height="82" rx="11" fill="url(#col-te)" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="426" y="144" width="4" height="82" rx="2" fill="#14B8A6" />
+    <text x="442" y="164" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">COMMITS &amp; REVIEWS</text>
+    <text x="442" y="194" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">534</text>
+    <text x="442" y="213" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">264 Pub &#183; 270 Priv &#183; 0 Rev</text>
 
     <!-- Card 4: Repositories Created -->
-    <rect x="658" y="132" width="218" height="74" rx="10" fill="url(#col-am)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="658" y="132" width="4" height="74" rx="2" fill="#F59E0B" />
-    <text x="674" y="152" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOSITORIES CREATED</text>
-    <text x="674" y="180" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">11</text>
-    <text x="674" y="197" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">Across 18 active non-fork repos</text>
+    <rect x="658" y="144" width="218" height="82" rx="11" fill="url(#col-am)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="658" y="144" width="4" height="82" rx="2" fill="#F59E0B" />
+    <text x="674" y="164" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOSITORIES</text>
+    <text x="674" y="194" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">18</text>
+    <text x="674" y="213" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">11 created &#183; 13 Pub / 5 Priv</text>
 
     <!-- Bottom Right: Contribution Mix Bar -->
-    <rect x="426" y="216" width="450" height="70" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="442" y="236" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">
-      CONTRIBUTION MIX <tspan fill="#64748B">(557 VERIFIED EVENTS)</tspan>
+    <rect x="426" y="236" width="450" height="76" rx="11" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="442" y="258" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">
+      ENGINEERING ACTIVITY MIX <tspan fill="#64748B">(622 VERIFIED EVENTS)</tspan>
     </text>
     <g clip-path="url(#mix-bar-clip)">
-      <rect x="442" y="246" width="400" height="10" fill="#8B5CF6" />
-      <rect x="842" y="246" width="10" height="10" fill="#14B8A6" />
-      <rect x="852" y="246" width="8" height="10" fill="#F59E0B" />
-      <rect x="860" y="246" width="0" height="10" fill="#3B82F6" />
+      <rect x="442" y="272" width="359" height="10" fill="#8B5CF6" />
+      <rect x="801" y="272" width="34" height="10" fill="#14B8A6" />
+      <rect x="835" y="272" width="18" height="10" fill="#3B82F6" />
+      <rect x="853" y="272" width="7" height="10" fill="#F59E0B" />
     </g>
     <g font-family="ui-monospace, monospace" font-size="9">
-      <circle cx="446" cy="271" r="3.5" fill="#8B5CF6" />
-      <text x="454" y="274" fill="#E2E8F0">Commits <tspan fill="#94A3B8">95.7%</tspan></text>
-      <circle cx="554" cy="271" r="3.5" fill="#14B8A6" />
-      <text x="562" y="274" fill="#E2E8F0">PRs <tspan fill="#94A3B8">2.3%</tspan></text>
-      <circle cx="642" cy="271" r="3.5" fill="#F59E0B" />
-      <text x="650" y="274" fill="#E2E8F0">Created <tspan fill="#94A3B8">2.0%</tspan></text>
-      <circle cx="748" cy="271" r="3.5" fill="#3B82F6" />
-      <text x="756" y="274" fill="#E2E8F0">Iss/Rev <tspan fill="#94A3B8">0</tspan></text>
+      <circle cx="446" cy="298" r="3.5" fill="#8B5CF6" />
+      <text x="454" y="301" fill="#E2E8F0">Commits <tspan fill="#94A3B8">85.9%</tspan></text>
+      <circle cx="552" cy="298" r="3.5" fill="#14B8A6" />
+      <text x="560" y="301" fill="#E2E8F0">PRs <tspan fill="#94A3B8">8.0%</tspan></text>
+      <circle cx="634" cy="298" r="3.5" fill="#3B82F6" />
+      <text x="642" y="301" fill="#E2E8F0">Issues <tspan fill="#94A3B8">4.3%</tspan></text>
+      <circle cx="728" cy="298" r="3.5" fill="#F59E0B" />
+      <text x="736" y="301" fill="#E2E8F0">Created <tspan fill="#94A3B8">1.8%</tspan></text>
     </g>
 
-    <text x="24" y="302" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
-      Radar normalized against clear targets (600 commits, 20 PRs, 20 repos, 15 created, 8 langs, 60 active days); exact GraphQL values shown.
+    <text x="24" y="330" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
+      Normalized 6-axis radar (Commits/600, PRs/60, Issues/35, Repos/20, Langs/8, ActiveDays/60) with verified repo-level Issue &amp; PR totals.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="312" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="340" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
