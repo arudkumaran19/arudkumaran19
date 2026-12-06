@@ -42,7 +42,7 @@
       <rect x="311.0" y="152" width="21" height="20" rx="3" fill="#6366F1" fill-opacity="1" />
       <text x="321.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Oct</text><text x="358.5" y="93" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">278</text>
       <rect x="348.0" y="98" width="21" height="74" rx="3" fill="#14B8A6" fill-opacity="1" />
-      <text x="358.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="128" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">147</text>
+      <text x="358.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="128" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">148</text>
       <rect x="385.0" y="133" width="21" height="39" rx="3" fill="#6366F1" fill-opacity="1" />
       <text x="395.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Dec</text>
 
@@ -63,14 +63,14 @@
       <rect x="516" y="127" width="35" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="136" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">36</text><text x="476" y="153" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Fri</text>
       <rect x="516" y="144" width="296" height="10" rx="5" fill="#090D16" />
-      <rect x="516" y="144" width="68" height="10" rx="5" fill="#3B82F6" />
+      <rect x="516" y="144" width="67" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="153" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">70</text><text x="476" y="170" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Sat</text>
       <rect x="516" y="161" width="296" height="10" rx="5" fill="#090D16" />
       <rect x="516" y="161" width="48" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="170" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">50</text><text x="476" y="187" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Sun</text>
       <rect x="516" y="178" width="296" height="10" rx="5" fill="#090D16" />
       <rect x="516" y="178" width="296" height="10" rx="5" fill="#14B8A6" />
-      <text x="858" y="187" text-anchor="end" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">306</text>
+      <text x="858" y="187" text-anchor="end" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">307</text>
 
     <!-- Bottom Derived Insights (Explicitly Labeled) -->
     <text x="24" y="220" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">DERIVED INSIGHTS:</text>

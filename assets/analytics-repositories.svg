@@ -14,8 +14,9 @@
     <text x="24" y="31" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
       REPOSITORY PORTFOLIO // PUBLIC PROJECT ACTIVITY &amp; GROWTH TRENDS
     </text>
-    <rect x="650" y="15" width="226" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <text x="763" y="29.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">FILTER: NON-FORK &#183; NON-ARCHIVED</text>
+    <rect x="640" y="15" width="236" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="653" cy="26" r="3" fill="#10B981" />
+    <text x="663" y="29.5" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">NON-FORK &#183; 2026-12-06 UTC</text>
 
     <!-- Left Panel: Creation Growth & Portfolio Breakdown -->
     <rect x="24" y="46" width="286" height="196" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
@@ -24,7 +25,7 @@
       Active: <tspan fill="#F8FAFC" font-weight="700">18</tspan> (13 Pub / 5 Priv)
     </text>
     <text x="40" y="105" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
-      Forks/Archived: <tspan fill="#CBD5E1">0</tspan> &#183; Stars: <tspan fill="#CBD5E1">0</tspan>
+      PRs Merged: <tspan fill="#5EEAD4" font-weight="700">13</tspan> &#183; Created: <tspan fill="#CBD5E1" font-weight="700">11</tspan>
     </text>
     <line x1="40" y1="192" x2="294" y2="192" stroke="#1E293B" stroke-width="1" />
     <text x="60" y="180" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1</text>

@@ -945,8 +945,9 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
     <text x="24" y="31" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
       REPOSITORY PORTFOLIO // PUBLIC PROJECT ACTIVITY &amp; GROWTH TRENDS
     </text>
-    <rect x="650" y="15" width="226" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <text x="763" y="29.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">FILTER: NON-FORK &#183; NON-ARCHIVED</text>
+    <rect x="640" y="15" width="236" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="653" cy="26" r="3" fill="#10B981" />
+    <text x="663" y="29.5" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">NON-FORK &#183; {escape(m["updated_utc"])}</text>
 
     <!-- Left Panel: Creation Growth & Portfolio Breakdown -->
     <rect x="24" y="46" width="286" height="196" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
@@ -955,7 +956,7 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
       Active: <tspan fill="#F8FAFC" font-weight="700">{m["total_repos"]}</tspan> ({m["public_repos"]} Pub / {m["private_repos"]} Priv)
     </text>
     <text x="40" y="105" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
-      Forks/Archived: <tspan fill="#CBD5E1">{m["fork_or_archived"]}</tspan> &#183; Stars: <tspan fill="#CBD5E1">{m["total_stars"]}</tspan>
+      PRs Merged: <tspan fill="#5EEAD4" font-weight="700">{m["pull_requests"]}</tspan> &#183; Created: <tspan fill="#CBD5E1" font-weight="700">{m["repos_created"]}</tspan>
     </text>
     <line x1="40" y1="192" x2="294" y2="192" stroke="#1E293B" stroke-width="1" />
     {''.join(q_bars)}
