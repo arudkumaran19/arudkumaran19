@@ -32,12 +32,13 @@
 
 <p>
   <sub>
-    <a href="#executive-summary">Executive Summary</a> &nbsp;·&nbsp;
-    <a href="#core-capabilities--architectural-domains">Capabilities</a> &nbsp;·&nbsp;
-    <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
-    <a href="#additional-engineering-work">Additional Work</a> &nbsp;·&nbsp;
-    <a href="#enterprise-technology-matrix">Technology Matrix</a> &nbsp;·&nbsp;
-    <a href="#engineering-telemetry--governance-metrics">Telemetry</a> &nbsp;·&nbsp;
+    <a href="#executive-summary">Executive Summary</a> &nbsp;&middot;&nbsp;
+    <a href="#core-capabilities--architectural-domains">Capabilities</a> &nbsp;&middot;&nbsp;
+    <a href="#featured-projects">Featured Projects</a> &nbsp;&middot;&nbsp;
+    <a href="#additional-engineering-work">Additional Work</a> &nbsp;&middot;&nbsp;
+    <a href="#enterprise-technology-matrix">Technology Matrix</a> &nbsp;&middot;&nbsp;
+    <a href="#engineering-telemetry--governance-metrics">Telemetry</a> &nbsp;&middot;&nbsp;
+    <a href="#daily-contribution-streak">Streak</a> &nbsp;&middot;&nbsp;
     <a href="#lets-work-together">Collaborate</a>
   </sub>
 </p>
@@ -127,7 +128,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 <summary><strong>Expand Architecture &amp; Engineering Deep-Dive:</strong> Phase 7 UIs, PostgreSQL RLS, Rust Media &amp; CUDA AMP PyTorch</summary>
 <br />
 <ul>
-  <li><strong>Phase 6/7 Full-Stack &amp; Expert Core:</strong> Java 21 backend (<code>mvn test</code>: 14 passed) enforces explicit <code>DiagnosisStateMachine</code> transitions, idempotent case submission, immutable versioned <code>ai_assessments</code> and <code>expert_diagnoses</code>, expert review queues, and Flyway <code>V1-V12</code> <code>FORCE ROW LEVEL SECURITY</code> — driving both the Phase 7 React 19 expert web platform and Flutter farmer mobile app.</li>
+  <li><strong>Phase 6/7 Full-Stack &amp; Expert Core:</strong> Java 21 backend (<code>mvn test</code>: 14 passed) enforces explicit <code>DiagnosisStateMachine</code> transitions, idempotent case submission, immutable versioned <code>ai_assessments</code> and <code>expert_diagnoses</code>, expert review queues, and Flyway <code>V1-V12</code> <code>FORCE ROW LEVEL SECURITY</code>, driving both the Phase 7 React 19 expert web platform and Flutter farmer mobile app.</li>
   <li><strong>Rust Media Inspector:</strong> Selective <code>Axum + Tokio</code> service (<code>canopiq-media-inspector</code> HTTP API &amp; <code>canopiq-media-batch</code> CLI; <code>cargo test</code>: 3 passed, clippy/fmt clean) verifying magic bytes, image dimensions, pixel bounds, and SHA-256 checksums.</li>
   <li><strong>Calibrated PyTorch Runtime &amp; Domain-Shift R&amp;D:</strong> FastAPI runtime (<code>pytest</code>: 22 passed) serves SHA-256 verified checkpoints with temperature scaling, crop-scope enforcement, RTX 2050 CUDA AMP local training management, EfficientNet-B0 baseline + partial fine-tuning &amp; domain-shift experiments (<code>domain_shift_v1</code>), and fail-closed <code>503 model_unavailable</code> gating over leakage-audited splits from 196,206 raw images.</li>
 </ul>
@@ -236,7 +237,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <img src="./assets/arch-lifedrop.svg" width="100%" alt="LifeDrop MERN and Socket.IO Real-Time Blood Donor Architecture Diagram" />
 
-**Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media channels. **LifeDrop** was architected and delivered solo end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts — featuring **RBAC security hardening**, modular **domain feature slices**, an elevated **UI/UX design system &amp; operational dashboards**, real-time notifications, and automated donor eligibility checks.
+**Problem &amp; Solution:** Regional and seasonal blood shortages across Sri Lankan districts (such as Jaffna and Kilinochchi) often force families to rely on fragmented social media channels. **LifeDrop** was architected and delivered solo end-to-end on **MERN + Socket.IO** as a unified donor-matching and urgent blood request platform spanning all 25 Sri Lankan districts, featuring **RBAC security hardening**, modular **domain feature slices**, an elevated **UI/UX design system &amp; operational dashboards**, real-time notifications, and automated donor eligibility checks.
 
 - **Stack:** `MongoDB` · `Express.js` · `React 18` · `Node.js` · `Socket.IO` · `JWT / RBAC` · `Vite`
 
@@ -390,7 +391,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ## Engineering Telemetry &amp; Governance Metrics
 
-> Automated GraphQL analytics refreshed on a schedule — contributions, language composition, and cadence intelligence across public and private repositories (forks and archived repos excluded).
+> Automated GraphQL analytics refreshed daily: contributions, language composition, and cadence intelligence across public and private repositories (forks and archived repos excluded).
 
 <div align="center">
 
@@ -450,7 +451,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ## Let's Work Together
 
-> Open to full-time engineering roles, technical partnerships, and high-impact collaborations — building reliable AI platforms, distributed backend systems, and audit-grade software products.
+> Open to full-time engineering roles, technical partnerships, and high-impact collaborations: building reliable AI platforms, distributed backend systems, and audit-grade software products.
 
 <div align="center">
 
