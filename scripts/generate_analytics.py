@@ -650,7 +650,7 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
     <rect x="446" y="52" width="4" height="100" rx="2" fill="#3B82F6" />
     <text x="462" y="75" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">PULL REQUESTS &amp; DELIVERY</text>
     <text x="462" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">{m["pull_requests"]}</text>
-    <text x="462" y="133" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">PRs merged &#183; {m["repos_created"]} repos created</text>
+    <text x="462" y="133" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">{m["merged_prs"]} merged &#183; {m["repos_created"]} repos created</text>
 
     <!-- KPI 4: Language Diversity -->
     <rect x="657" y="52" width="219" height="100" rx="11" fill="url(#kpi4-bg)" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.2" />
@@ -914,7 +914,7 @@ def _radar_point(cx: float, cy: float, radius: float, idx: int, total_axes: int 
 
 
 def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
-    """Render assets/analytics-collaboration.svg (900x342): Premium 6-axis activity radar + PR/Issues breakdown."""
+    """Render assets/analytics-collaboration.svg (900x348): Realistic 6-axis activity radar + PR/Issues breakdown."""
     commits = m["public_commits"] + m["private_contributions"]
     prs = m["pull_requests"]
     merged_prs = m.get("merged_prs", 0)
@@ -937,24 +937,29 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
         ("ACTIVE DAYS", f"{active_days}d", min(100, round((active_days / 60.0) * 100)), "#F59E0B"),
     ]
 
-    cx, cy, max_r = 214.0, 192.0, 76.0
+    cx, cy, max_r = 214.0, 198.0, 68.0
     rings_svg: list[str] = []
-    for frac in (0.25, 0.50, 0.75, 1.0):
+    # Draw outer-to-inner concentric spider-web bands for depth
+    band_specs = [
+        (1.00, "#0F172A", "0.95", ""),
+        (0.75, "#131D33", "0.55", ' stroke-dasharray="3 2"'),
+        (0.50, "#0F172A", "0.55", ' stroke-dasharray="3 2"'),
+        (0.25, "#131D33", "0.55", ' stroke-dasharray="2 2"'),
+    ]
+    for frac, band_fill, op, dash_attr in band_specs:
         pts = " ".join(
             f"{_radar_point(cx, cy, max_r * frac, i)[0]:.1f},{_radar_point(cx, cy, max_r * frac, i)[1]:.1f}"
             for i in range(6)
         )
-        op = "0.9" if frac == 1.0 else "0.45"
-        dash_attr = "" if frac == 1.0 else ' stroke-dasharray="3 2"'
         rings_svg.append(
-            f'<polygon points="{pts}" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="{op}"{dash_attr} />'
+            f'<polygon points="{pts}" fill="{band_fill}" stroke="#334155" stroke-width="1" stroke-opacity="{op}"{dash_attr} />'
         )
 
     spokes_svg: list[str] = []
     for i in range(6):
         px, py = _radar_point(cx, cy, max_r, i)
         spokes_svg.append(
-            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#1E293B" stroke-width="1" stroke-opacity="0.75" />'
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#334155" stroke-width="1" stroke-opacity="0.7" />'
         )
 
     data_pts_list: list[tuple[float, float]] = []
@@ -964,23 +969,24 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
         vx, vy = _radar_point(cx, cy, r_val, i)
         data_pts_list.append((vx, vy))
         vertices_svg.append(
-            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="6.5" fill="{color}" fill-opacity="0.18" />\n'
-            f'      <circle cx="{vx:.1f}" cy="{vy:.1f}" r="4" fill="#090D16" stroke="{color}" stroke-width="2" />'
+            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="7" fill="{color}" fill-opacity="0.22" />\n'
+            f'      <circle cx="{vx:.1f}" cy="{vy:.1f}" r="4" fill="#090D16" stroke="{color}" stroke-width="2.2" />'
         )
     data_pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in data_pts_list)
 
+    # Distinctive 2-line axis callouts: Axis Name + Exact Value / Benchmark %
     label_specs = [
-        (214, 96, "middle", f"COMMITS &#183; {commits}", "#C4B5FD"),
-        (294, 143, "start", f"PRs &#183; {prs}", "#DDD6FE"),
-        (294, 246, "start", f"ISSUES &#183; {issues}", "#93C5FD"),
-        (214, 290, "middle", f"REPOS &#183; {repos}", "#5EEAD4"),
-        (134, 246, "end", f"LANGS &#183; {langs}+", "#6EE7B7"),
-        (134, 143, "end", f"ACTIVE &#183; {active_days}d", "#FCD34D"),
+        (214, 102, "middle", "COMMITS", f"{commits} · {axes[0][2]}%", "#C4B5FD"),
+        (292, 148, "start", "PULL REQUESTS", f"{prs} · {axes[1][2]}%", "#DDD6FE"),
+        (292, 240, "start", "ISSUES", f"{issues} · {axes[2][2]}%", "#93C5FD"),
+        (214, 286, "middle", "ACTIVE REPOS", f"{repos} · {axes[3][2]}%", "#5EEAD4"),
+        (136, 240, "end", "LANGUAGES", f"{langs}+ · {axes[4][2]}%", "#6EE7B7"),
+        (136, 148, "end", "ACTIVE DAYS", f"{active_days}d · {axes[5][2]}%", "#FCD34D"),
     ]
     labels_svg = [
-        f'<text x="{lx}" y="{ly}" text-anchor="{anchor}" fill="{col}" '
-        f'font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{txt}</text>'
-        for lx, ly, anchor, txt, col in label_specs
+        f'<text x="{lx}" y="{ly}" text-anchor="{anchor}" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" letter-spacing="0.4">{title}</text>\n'
+        f'      <text x="{lx}" y="{ly + 12}" text-anchor="{anchor}" fill="{col}" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{val}</text>'
+        for lx, ly, anchor, title, val, col in label_specs
     ]
 
     # PR merge & Issue resolution bar widths (max 184px inside cards)
@@ -1001,16 +1007,23 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     i_pct = round((issues / mix_total) * 100, 1)
     r_pct = round((created / mix_total) * 100, 1)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 342" width="100%" role="img" aria-label="Engineering Activity Radar and Pull Requests, Issues, and Reviews Breakdown">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 348" width="100%" role="img" aria-label="Engineering Activity Radar and Pull Requests, Issues, and Reviews Breakdown">
   <title>Engineering Activity Radar &amp; PR / Issue Collaboration Breakdown</title>
   <desc>6-axis GitHub activity radar ({commits} commits, {prs} pull requests, {issues} issues, {repos} active repos, {langs} languages, {active_days} active days) with PR merge and issue resolution metrics.</desc>
   <defs>
     <clipPath id="col-clip">
-      <rect x="1" y="1" width="898" height="340" rx="14" />
+      <rect x="1" y="1" width="898" height="346" rx="14" />
     </clipPath>
     <clipPath id="mix-bar-clip">
-      <rect x="442" y="272" width="{mix_bar_w}" height="10" rx="5" />
+      <rect x="442" y="276" width="{mix_bar_w}" height="10" rx="5" />
     </clipPath>
+    <filter id="radar-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
     <linearGradient id="col-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090D16" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
@@ -1018,14 +1031,14 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
       <stop offset="0%" stop-color="#8B5CF6" /><stop offset="50%" stop-color="#3B82F6" /><stop offset="100%" stop-color="#14B8A6" />
     </linearGradient>
     <radialGradient id="col-radar-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18" />
       <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#0E1422" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="col-radar-fill" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.42" />
-      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.38" />
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.42" />
     </linearGradient>
     <linearGradient id="col-vi" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1A1040" /><stop offset="100%" stop-color="#111827" />
@@ -1042,7 +1055,7 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
   </defs>
 
   <g clip-path="url(#col-clip)">
-    <rect width="900" height="342" fill="url(#col-bg)" />
+    <rect width="900" height="348" fill="url(#col-bg)" />
     <rect x="1" y="1" width="898" height="3.5" rx="2" fill="url(#col-top-bar)" />
 
     <text x="24" y="32" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">
@@ -1052,83 +1065,85 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     <circle cx="626" cy="26" r="3.5" fill="#10B981" />
     <text x="637" y="30" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
-    <!-- Left Panel: Premium 6-Axis Activity Radar -->
-    <rect x="24" y="48" width="386" height="264" rx="12" fill="#0E1422" stroke="#1E293B" stroke-width="1.2" />
-    <circle cx="214" cy="192" r="98" fill="url(#col-radar-glow)" />
+    <!-- Left Panel: Realistic 6-Axis Activity Radar -->
+    <rect x="24" y="48" width="386" height="268" rx="12" fill="#0B101D" stroke="#1E293B" stroke-width="1.2" />
+    <circle cx="214" cy="198" r="96" fill="url(#col-radar-glow)" />
     <text x="40" y="70" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">
-      6-AXIS DELIVERY RADAR <tspan fill="#64748B">(LIVE TELEMETRY)</tspan>
+      6-AXIS DELIVERY RADAR <tspan fill="#64748B">(0-100% SCALE)</tspan>
     </text>
     {''.join(rings_svg)}
     {''.join(spokes_svg)}
-    <text x="218" y="152" fill="#475569" font-family="ui-monospace, monospace" font-size="8">50%</text>
-    <text x="218" y="119" fill="#475569" font-family="ui-monospace, monospace" font-size="8">100%</text>
-    <polygon points="{data_pts}" fill="none" stroke="#2DD4BF" stroke-width="5" stroke-opacity="0.18" stroke-linejoin="round" />
-    <polygon points="{data_pts}" fill="url(#col-radar-fill)" stroke="#2DD4BF" stroke-width="2" stroke-linejoin="round" />
+    <circle cx="{cx:.1f}" cy="{cy:.1f}" r="2.2" fill="#64748B" />
+    <text x="218" y="183" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">25</text>
+    <text x="218" y="166" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">50</text>
+    <text x="218" y="149" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">75</text>
+    <text x="218" y="133" fill="#64748B" font-family="ui-monospace, monospace" font-size="7.5">100</text>
+    <polygon points="{data_pts}" fill="url(#col-radar-fill)" stroke="#2DD4BF" stroke-width="2.2" stroke-linejoin="round" filter="url(#radar-glow)" />
     {''.join(vertices_svg)}
     {''.join(labels_svg)}
 
     <!-- Right Panel: 2x2 PRs / Issues / Commits / Created Cards -->
     <!-- Card 1: Pull Requests -->
-    <rect x="426" y="48" width="218" height="86" rx="11" fill="url(#col-vi)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="426" y="48" width="4" height="86" rx="2" fill="#8B5CF6" />
+    <rect x="426" y="48" width="218" height="88" rx="11" fill="url(#col-vi)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="426" y="48" width="4" height="88" rx="2" fill="#8B5CF6" />
     <text x="442" y="68" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">PULL REQUESTS</text>
     <text x="628" y="68" text-anchor="end" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{pr_rate}% MERGED</text>
-    <text x="442" y="97" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{prs}</text>
-    <text x="490" y="96" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">{merged_prs} merged</text>
-    <rect x="442" y="112" width="184" height="5" rx="2.5" fill="#090D16" />
-    <rect x="442" y="112" width="{pr_bar_w}" height="5" rx="2.5" fill="#8B5CF6" />
+    <text x="442" y="98" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{prs}</text>
+    <text x="490" y="97" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">{merged_prs} merged</text>
+    <rect x="442" y="114" width="184" height="5" rx="2.5" fill="#090D16" />
+    <rect x="442" y="114" width="{pr_bar_w}" height="5" rx="2.5" fill="#8B5CF6" />
 
     <!-- Card 2: Issues -->
-    <rect x="658" y="48" width="218" height="86" rx="11" fill="url(#col-bl)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="658" y="48" width="4" height="86" rx="2" fill="#3B82F6" />
+    <rect x="658" y="48" width="218" height="88" rx="11" fill="url(#col-bl)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="658" y="48" width="4" height="88" rx="2" fill="#3B82F6" />
     <text x="674" y="68" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ISSUES TRACKED</text>
     <text x="860" y="68" text-anchor="end" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{iss_rate}% CLOSED</text>
-    <text x="674" y="97" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{issues}</text>
-    <text x="722" y="96" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">{closed_issues} closed &#183; {open_issues} open</text>
-    <rect x="674" y="112" width="184" height="5" rx="2.5" fill="#090D16" />
-    <rect x="674" y="112" width="{iss_bar_w}" height="5" rx="2.5" fill="#3B82F6" />
+    <text x="674" y="98" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{issues}</text>
+    <text x="722" y="97" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">{closed_issues} closed &#183; {open_issues} open</text>
+    <rect x="674" y="114" width="184" height="5" rx="2.5" fill="#090D16" />
+    <rect x="674" y="114" width="{iss_bar_w}" height="5" rx="2.5" fill="#3B82F6" />
 
     <!-- Card 3: Verified Commits & Reviews -->
-    <rect x="426" y="144" width="218" height="82" rx="11" fill="url(#col-te)" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="426" y="144" width="4" height="82" rx="2" fill="#14B8A6" />
-    <text x="442" y="164" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">COMMITS &amp; REVIEWS</text>
-    <text x="442" y="194" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{commits}</text>
-    <text x="442" y="213" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">{m["public_commits"]} Pub &#183; {m["private_contributions"]} Priv &#183; {reviews} Rev</text>
+    <rect x="426" y="146" width="218" height="84" rx="11" fill="url(#col-te)" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="426" y="146" width="4" height="84" rx="2" fill="#14B8A6" />
+    <text x="442" y="166" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">COMMITS &amp; REVIEWS</text>
+    <text x="442" y="196" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{commits}</text>
+    <text x="442" y="215" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">{m["public_commits"]} Pub &#183; {m["private_contributions"]} Priv &#183; {reviews} Rev</text>
 
     <!-- Card 4: Repositories Created -->
-    <rect x="658" y="144" width="218" height="82" rx="11" fill="url(#col-am)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
-    <rect x="658" y="144" width="4" height="82" rx="2" fill="#F59E0B" />
-    <text x="674" y="164" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOSITORIES</text>
-    <text x="674" y="194" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{repos}</text>
-    <text x="674" y="213" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">{created} created &#183; {m["public_repos"]} Pub / {m["private_repos"]} Priv</text>
+    <rect x="658" y="146" width="218" height="84" rx="11" fill="url(#col-am)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="658" y="146" width="4" height="84" rx="2" fill="#F59E0B" />
+    <text x="674" y="166" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOSITORIES</text>
+    <text x="674" y="196" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">{repos}</text>
+    <text x="674" y="215" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">{created} created &#183; {m["public_repos"]} Pub / {m["private_repos"]} Priv</text>
 
     <!-- Bottom Right: Contribution Mix Bar -->
-    <rect x="426" y="236" width="450" height="76" rx="11" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
-    <text x="442" y="258" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">
+    <rect x="426" y="240" width="450" height="76" rx="11" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <text x="442" y="262" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">
       ENGINEERING ACTIVITY MIX <tspan fill="#64748B">({mix_total} VERIFIED EVENTS)</tspan>
     </text>
     <g clip-path="url(#mix-bar-clip)">
-      <rect x="442" y="272" width="{c_w}" height="10" fill="#8B5CF6" />
-      <rect x="{442 + c_w}" y="272" width="{p_w}" height="10" fill="#14B8A6" />
-      <rect x="{442 + c_w + p_w}" y="272" width="{i_w}" height="10" fill="#3B82F6" />
-      <rect x="{442 + c_w + p_w + i_w}" y="272" width="{r_w}" height="10" fill="#F59E0B" />
+      <rect x="442" y="276" width="{c_w}" height="10" fill="#8B5CF6" />
+      <rect x="{442 + c_w}" y="276" width="{p_w}" height="10" fill="#14B8A6" />
+      <rect x="{442 + c_w + p_w}" y="276" width="{i_w}" height="10" fill="#3B82F6" />
+      <rect x="{442 + c_w + p_w + i_w}" y="276" width="{r_w}" height="10" fill="#F59E0B" />
     </g>
     <g font-family="ui-monospace, monospace" font-size="9">
-      <circle cx="446" cy="298" r="3.5" fill="#8B5CF6" />
-      <text x="454" y="301" fill="#E2E8F0">Commits <tspan fill="#94A3B8">{c_pct}%</tspan></text>
-      <circle cx="552" cy="298" r="3.5" fill="#14B8A6" />
-      <text x="560" y="301" fill="#E2E8F0">PRs <tspan fill="#94A3B8">{p_pct}%</tspan></text>
-      <circle cx="634" cy="298" r="3.5" fill="#3B82F6" />
-      <text x="642" y="301" fill="#E2E8F0">Issues <tspan fill="#94A3B8">{i_pct}%</tspan></text>
-      <circle cx="728" cy="298" r="3.5" fill="#F59E0B" />
-      <text x="736" y="301" fill="#E2E8F0">Created <tspan fill="#94A3B8">{r_pct}%</tspan></text>
+      <circle cx="446" cy="302" r="3.5" fill="#8B5CF6" />
+      <text x="454" y="305" fill="#E2E8F0">Commits <tspan fill="#94A3B8">{c_pct}%</tspan></text>
+      <circle cx="552" cy="302" r="3.5" fill="#14B8A6" />
+      <text x="560" y="305" fill="#E2E8F0">PRs <tspan fill="#94A3B8">{p_pct}%</tspan></text>
+      <circle cx="634" cy="302" r="3.5" fill="#3B82F6" />
+      <text x="642" y="305" fill="#E2E8F0">Issues <tspan fill="#94A3B8">{i_pct}%</tspan></text>
+      <circle cx="728" cy="302" r="3.5" fill="#F59E0B" />
+      <text x="736" y="305" fill="#E2E8F0">Created <tspan fill="#94A3B8">{r_pct}%</tspan></text>
     </g>
 
-    <text x="24" y="330" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
+    <text x="24" y="335" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
       Normalized 6-axis radar (Commits/600, PRs/60, Issues/35, Repos/20, Langs/8, ActiveDays/60) with verified repo-level Issue &amp; PR totals.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="340" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="346" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
 </svg>
 '''
 
@@ -1197,7 +1212,7 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
       Active: <tspan fill="#F8FAFC" font-weight="700">{m["total_repos"]}</tspan> ({m["public_repos"]} Pub / {m["private_repos"]} Priv)
     </text>
     <text x="40" y="105" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
-      PRs Merged: <tspan fill="#5EEAD4" font-weight="700">{m["pull_requests"]}</tspan> &#183; Created: <tspan fill="#CBD5E1" font-weight="700">{m["repos_created"]}</tspan>
+      PRs: <tspan fill="#5EEAD4" font-weight="700">{m["pull_requests"]}</tspan> ({m["merged_prs"]} merged) &#183; New: <tspan fill="#CBD5E1" font-weight="700">{m["repos_created"]}</tspan>
     </text>
     <line x1="40" y1="192" x2="294" y2="192" stroke="#1E293B" stroke-width="1" />
     {''.join(q_bars)}
