@@ -312,7 +312,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 | Project | Domain &amp; Architectural Scope | Link / Status |
 | :--- | :--- | :--- |
 | **Biochem Metabolic Atlas** | Solo-engineered zero-build Vanilla JS SPA (`121.8 KB` JS) featuring an SM-2 spaced-repetition scheduler, compartment explorer, clinical cases, and offline `file://` persistence. | [arudkumaran19/biochem-metabolic-atlas](https://github.com/arudkumaran19/biochem-metabolic-atlas) |
-| **REVALORIS AI Marketplace** | Full-stack AI B2B circular-materials marketplace combining FastAPI business/material/matching APIs, Alembic migrations, Google ADK + Gemini (`gemini-3.5-flash-lite`) extraction &amp; match explainability with ADK evals, and a React + TypeScript + Vite frontend (auth shell, onboarding, AI extraction &amp; value workflows). | `Private Repository` |
+| **REVALORIS AI Marketplace** | Full-stack AI B2B circular-materials marketplace combining FastAPI business/material/matching APIs, Alembic migrations, Google ADK + Gemini (`gemini-3.5-flash-lite`) extraction &amp; match explainability with ADK evals, security tests, and a React + TypeScript + Vite frontend (auth, AI workflows, enquiries, labs, moderation, and 60fps reduced-motion UI). | `Private Repository` |
 | **IT3012 Pacman Search Algorithms** | Python AI graph search implementations (DFS and BFS solutions). | [IT24103156/IT3012-Pacman-Search-Algorithms](https://github.com/IT24103156/IT3012-Pacman-Search-Algorithms) |
 
 ---
