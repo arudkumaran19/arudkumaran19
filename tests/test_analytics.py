@@ -167,6 +167,7 @@ class AnalyticsTests(unittest.TestCase):
         fake_secret = "gho_SuperSecretTokenValue123456"
         for svg in (
             ga.render_telemetry_svg(metrics),
+            ga.render_collaboration_radar_svg(metrics),
             ga.render_streak_svg(metrics),
             ga.render_insights_svg(metrics),
             ga.render_repositories_svg(metrics),

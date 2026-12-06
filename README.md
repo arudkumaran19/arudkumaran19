@@ -403,6 +403,12 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://github.com/arudkumaran19">
+    <img width="100%" src="./assets/analytics-collaboration.svg" alt="Engineering Activity Radar and Pull Requests, Issues, and Reviews Breakdown" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/arudkumaran19">
     <img width="100%" src="./assets/analytics-insights.svg" alt="Contribution Intelligence: Consistency, Monthly Trends and Weekly Rhythm" />
   </a>
 </p>
