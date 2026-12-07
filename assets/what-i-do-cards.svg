@@ -1,101 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 232" width="100%" role="img"
      aria-label="What I Do: Five Engineering Pillars — AI Engineering, Software Development, Intelligent Systems, Research and Innovation, Technology and Product">
-  <defs>
-    <linearGradient id="card-bg-vi" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1A1040" /><stop offset="100%" stop-color="#0D1120" />
-    </linearGradient>
-    <linearGradient id="card-bg-bl" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0A1D40" /><stop offset="100%" stop-color="#0D1120" />
-    </linearGradient>
-    <linearGradient id="card-bg-te" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#09261F" /><stop offset="100%" stop-color="#0D1120" />
-    </linearGradient>
-    <linearGradient id="card-bg-am" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#2A1A00" /><stop offset="100%" stop-color="#0D1120" />
-    </linearGradient>
-    <linearGradient id="card-bg-gr" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#07251A" /><stop offset="100%" stop-color="#0D1120" />
-    </linearGradient>
+  <!-- Row 1: 3 clean neutral cards -->
+  <rect x="1"   y="1" width="286" height="108" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
+  <text x="18"  y="26" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">AI Engineering</text>
+  <text x="18"  y="52" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="600">Multi-Agent Orchestration</text>
+  <text x="18"  y="74" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="12">LangGraph pipelines, RAG grounding</text>
+  <text x="18"  y="92" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">and structured output guardrails.</text>
 
-    <!-- clip-paths for top 3 cards -->
-    <clipPath id="wc1"><rect x="0"   y="0"   width="286" height="120" rx="12" /></clipPath>
-    <clipPath id="wc2"><rect x="308" y="0"   width="284" height="120" rx="12" /></clipPath>
-    <clipPath id="wc3"><rect x="614" y="0"   width="286" height="120" rx="12" /></clipPath>
-    <!-- clip-paths for bottom 2 cards -->
-    <clipPath id="wc4"><rect x="0"   y="134" width="440" height="116" rx="12" /></clipPath>
-    <clipPath id="wc5"><rect x="460" y="134" width="440" height="116" rx="12" /></clipPath>
-  </defs>
+  <rect x="307" y="1" width="286" height="108" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
+  <text x="324" y="26" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">Software Development</text>
+  <text x="324" y="52" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="600">Full-Stack Product Delivery</text>
+  <text x="324" y="74" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="12">React, TypeScript, FastAPI, .NET 8,</text>
+  <text x="324" y="92" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">Spring Boot and Flutter mobile.</text>
 
-  <!-- ══ ROW 1: 3 equal cards ══ -->
+  <rect x="613" y="1" width="286" height="108" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
+  <text x="630" y="26" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">Intelligent Systems</text>
+  <text x="630" y="52" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="600">AI + Deterministic Governance</text>
+  <text x="630" y="74" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="12">Coupling inference with business rules,</text>
+  <text x="630" y="92" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">Pareto trade-offs and HITL sign-off.</text>
 
-  <!-- Card 1: AI Engineering -->
-  <g clip-path="url(#wc1)">
-    <rect x="0"   y="0"   width="286" height="120" fill="url(#card-bg-vi)" />
-    <rect x="0"   y="0"   width="286" height="4"   fill="#8B5CF6" />
-  </g>
-  <rect x="0"   y="0"   width="286" height="120" rx="12" fill="none" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="1.2" />
-  <!-- Number badge -->
-  <rect x="16"  y="16"  width="28"  height="18"  rx="5"  fill="#1E1B4B" />
-  <text x="30"  y="29"  fill="#A78BFA" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="middle">01</text>
-  <!-- Label -->
-  <text x="52"  y="29"  fill="#C4B5FD" font-family="ui-monospace,monospace" font-size="10" font-weight="700" letter-spacing="0.5">AI ENGINEERING</text>
-  <!-- Title -->
-  <text x="16"  y="58"  fill="#F1F5F9" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700">Multi-Agent Orchestration</text>
-  <!-- Body lines -->
-  <text x="16"  y="80"  fill="#CBD5E1" font-family="system-ui,-apple-system,sans-serif" font-size="12">LangGraph pipelines, RAG grounding</text>
-  <text x="16"  y="97"  fill="#94A3B8" font-family="system-ui,-apple-system,sans-serif" font-size="11.5">and structured output guardrails.</text>
+  <!-- Row 2: 2 wider cards -->
+  <rect x="1"   y="123" width="440" height="108" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
+  <text x="18"  y="148" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">Research &amp; Innovation</text>
+  <text x="18"  y="174" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="600">Domain-Grounded Systems Research</text>
+  <text x="18"  y="196" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="12">Cold-chain logistics, regional blood-matching, and 48.6M-trip</text>
+  <text x="18"  y="214" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">analytics translated into production-verified software.</text>
 
-  <!-- Card 2: Software Development -->
-  <g clip-path="url(#wc2)">
-    <rect x="308" y="0"   width="284" height="120" fill="url(#card-bg-bl)" />
-    <rect x="308" y="0"   width="284" height="4"   fill="#3B82F6" />
-  </g>
-  <rect x="308" y="0"   width="284" height="120" rx="12" fill="none" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1.2" />
-  <rect x="324" y="16"  width="28"  height="18"  rx="5"  fill="#0F172A" />
-  <text x="338" y="29"  fill="#93C5FD" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="middle">02</text>
-  <text x="360" y="29"  fill="#93C5FD" font-family="ui-monospace,monospace" font-size="10" font-weight="700" letter-spacing="0.5">SOFTWARE DEVELOPMENT</text>
-  <text x="324" y="58"  fill="#F1F5F9" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700">Full-Stack Product Delivery</text>
-  <text x="324" y="80"  fill="#CBD5E1" font-family="system-ui,-apple-system,sans-serif" font-size="12">React, TypeScript, FastAPI, .NET 8</text>
-  <text x="324" y="97"  fill="#94A3B8" font-family="system-ui,-apple-system,sans-serif" font-size="11.5">Spring Boot and Flutter mobile.</text>
-
-  <!-- Card 3: Intelligent Systems -->
-  <g clip-path="url(#wc3)">
-    <rect x="614" y="0"   width="286" height="120" fill="url(#card-bg-te)" />
-    <rect x="614" y="0"   width="286" height="4"   fill="#14B8A6" />
-  </g>
-  <rect x="614" y="0"   width="286" height="120" rx="12" fill="none" stroke="#14B8A6" stroke-opacity="0.5" stroke-width="1.2" />
-  <rect x="630" y="16"  width="28"  height="18"  rx="5"  fill="#042F2E" />
-  <text x="644" y="29"  fill="#2DD4BF" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="middle">03</text>
-  <text x="666" y="29"  fill="#2DD4BF" font-family="ui-monospace,monospace" font-size="10" font-weight="700" letter-spacing="0.5">INTELLIGENT SYSTEMS</text>
-  <text x="630" y="58"  fill="#F1F5F9" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700">AI + Deterministic Governance</text>
-  <text x="630" y="80"  fill="#CBD5E1" font-family="system-ui,-apple-system,sans-serif" font-size="12">Coupling inference with business rules,</text>
-  <text x="630" y="97"  fill="#94A3B8" font-family="system-ui,-apple-system,sans-serif" font-size="11.5">Pareto trade-offs and HITL sign-off.</text>
-
-  <!-- ══ ROW 2: 2 wider cards ══ -->
-
-  <!-- Card 4: Research & Innovation -->
-  <g clip-path="url(#wc4)">
-    <rect x="0"   y="134" width="440" height="116" fill="url(#card-bg-am)" />
-    <rect x="0"   y="134" width="440" height="4"   fill="#F59E0B" />
-  </g>
-  <rect x="0"   y="134" width="440" height="116" rx="12" fill="none" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.2" />
-  <rect x="16"  y="150" width="28"  height="18"  rx="5"  fill="#451A03" />
-  <text x="30"  y="163" fill="#FCD34D" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="middle">04</text>
-  <text x="52"  y="163" fill="#FCD34D" font-family="ui-monospace,monospace" font-size="10" font-weight="700" letter-spacing="0.5">RESEARCH &amp; INNOVATION</text>
-  <text x="16"  y="193" fill="#F1F5F9" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700">Domain-Grounded Systems Research</text>
-  <text x="16"  y="215" fill="#CBD5E1" font-family="system-ui,-apple-system,sans-serif" font-size="12">Cold-chain logistics, regional blood-matching, and 48.6M-trip</text>
-  <text x="16"  y="233" fill="#94A3B8" font-family="system-ui,-apple-system,sans-serif" font-size="11.5">analytics translated into production-verified software.</text>
-
-  <!-- Card 5: Technology & Product -->
-  <g clip-path="url(#wc5)">
-    <rect x="460" y="134" width="440" height="116" fill="url(#card-bg-gr)" />
-    <rect x="460" y="134" width="440" height="4"   fill="#10B981" />
-  </g>
-  <rect x="460" y="134" width="440" height="116" rx="12" fill="none" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.2" />
-  <rect x="476" y="150" width="28"  height="18"  rx="5"  fill="#052e16" />
-  <text x="490" y="163" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="middle">05</text>
-  <text x="512" y="163" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="10" font-weight="700" letter-spacing="0.5">TECHNOLOGY &amp; PRODUCT DEVELOPMENT</text>
-  <text x="476" y="193" fill="#F1F5F9" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700">End-to-End Ownership</text>
-  <text x="476" y="215" fill="#CBD5E1" font-family="system-ui,-apple-system,sans-serif" font-size="12">Schema contracts, pessimistic locking, SHA-256 audit</text>
-  <text x="476" y="233" fill="#94A3B8" font-family="system-ui,-apple-system,sans-serif" font-size="11.5">ledgers through to responsive UI and cloud deployment.</text>
+  <rect x="459" y="123" width="440" height="108" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
+  <text x="476" y="148" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">Product &amp; Operations</text>
+  <text x="476" y="174" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="600">End-to-End Ownership</text>
+  <text x="476" y="196" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="12">Schema contracts, pessimistic locking, SHA-256 audit</text>
+  <text x="476" y="214" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">ledgers through to responsive UI and cloud deployment.</text>
 </svg>

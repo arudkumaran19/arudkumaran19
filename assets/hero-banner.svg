@@ -1,211 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Arudkumaran Vengadeswaran - AI Engineer, Enterprise Systems Architect, Technical Partner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="100%" role="img" aria-label="Arudkumaran Vengadeswaran - AI Engineer, Enterprise Systems Architect, Technical Partner">
   <defs>
-    <!-- Background gradient: deep navy, three-stop -->
-    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%"   stop-color="#06091280" />
-      <stop offset="40%"  stop-color="#0D1321" />
-      <stop offset="100%" stop-color="#070B16" />
-    </linearGradient>
-
-    <!-- Right-side violet glow — wider, softer -->
-    <radialGradient id="glow-violet" cx="82%" cy="22%" r="50%">
-      <stop offset="0%"   stop-color="#7C3AED" stop-opacity="0.26" />
-      <stop offset="45%"  stop-color="#3B82F6" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#070B16" stop-opacity="0" />
-    </radialGradient>
-
-    <!-- Bottom-left teal glow -->
-    <radialGradient id="glow-teal" cx="12%" cy="90%" r="40%">
-      <stop offset="0%"   stop-color="#0D9488" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#070B16" stop-opacity="0" />
-    </radialGradient>
-
-    <!-- Subtle centre-right accent for depth -->
-    <radialGradient id="glow-mid" cx="60%" cy="50%" r="35%">
-      <stop offset="0%"   stop-color="#1D4ED8" stop-opacity="0.07" />
-      <stop offset="100%" stop-color="#070B16" stop-opacity="0" />
-    </radialGradient>
-
-    <!-- Accent bar at the bottom: violet → blue → teal → amber -->
-    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#7C3AED" />
-      <stop offset="30%"  stop-color="#3B82F6" />
-      <stop offset="65%"  stop-color="#0D9488" />
-      <stop offset="100%" stop-color="#D97706" />
-    </linearGradient>
-
-    <!-- Dot-grid pattern -->
-    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="0" cy="0" r="0.9" fill="#38BDF8" fill-opacity="0.14" />
-    </pattern>
-
-    <!-- Fine hairline grid overlay -->
-    <pattern id="line-grid" width="56" height="56" patternUnits="userSpaceOnUse">
-      <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#1E293B" stroke-width="0.5" stroke-opacity="0.4" />
-    </pattern>
-
-    <!-- Status pill gradient -->
-    <linearGradient id="pill-bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#111827" />
-    </linearGradient>
-
-    <!-- Node pulse ring gradient (for the main ring) -->
-    <radialGradient id="ring-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%"   stop-color="#8B5CF6" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
-    </radialGradient>
-
     <clipPath id="hero-clip">
-      <rect x="1" y="1" width="898" height="258" rx="16" />
+      <rect x="1" y="1" width="898" height="246" rx="12" />
     </clipPath>
+    <pattern id="topo-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1A202E" stroke-width="0.6" />
+    </pattern>
+    <linearGradient id="topo-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0D12" stop-opacity="1" />
+      <stop offset="52%" stop-color="#0B0D12" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0.15" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#hero-clip)">
-    <!-- Layer 0: solid base -->
-    <rect width="900" height="260" fill="#0A0E1A" />
-    <!-- Layer 1: gradient bg -->
-    <rect width="900" height="260" fill="url(#hero-bg)" />
-    <!-- Layer 2: dot grid -->
-    <rect width="900" height="260" fill="url(#dot-grid)" />
-    <!-- Layer 3: hairline grid -->
-    <rect width="900" height="260" fill="url(#line-grid)" />
-    <!-- Layer 4: glow overlays -->
-    <rect width="900" height="260" fill="url(#glow-violet)" />
-    <rect width="900" height="260" fill="url(#glow-teal)" />
-    <rect width="900" height="260" fill="url(#glow-mid)" />
+    <rect width="900" height="248" fill="#0B0D12" />
+    <rect x="460" y="0" width="440" height="248" fill="url(#topo-grid)" />
+    <rect x="460" y="0" width="440" height="248" fill="url(#topo-fade)" />
 
-    <!-- ══════════════════════════════════════════
-         NETWORK TOPOLOGY GRAPH (right panel)
-         Refined: more nodes, cleaner layout
-         ══════════════════════════════════════════ -->
-
-    <!-- Graph edges -->
-    <g stroke-width="1.1" fill="none" stroke-linecap="round">
-      <line x1="638" y1="54"  x2="726" y2="92"  stroke="#8B5CF6" stroke-opacity="0.5" />
-      <line x1="726" y1="92"  x2="838" y2="48"  stroke="#3B82F6" stroke-opacity="0.5" />
-      <line x1="726" y1="92"  x2="800" y2="172" stroke="#0D9488" stroke-opacity="0.5" />
-      <line x1="638" y1="54"  x2="672" y2="158" stroke="#8B5CF6" stroke-opacity="0.3" />
-      <line x1="672" y1="158" x2="800" y2="172" stroke="#0D9488" stroke-opacity="0.38" />
-      <line x1="838" y1="48"  x2="866" y2="136" stroke="#3B82F6" stroke-opacity="0.38" />
-      <line x1="800" y1="172" x2="866" y2="136" stroke="#D97706" stroke-opacity="0.38" />
-      <!-- additional cross-edges for density -->
-      <line x1="726" y1="92"  x2="866" y2="136" stroke="#6366F1" stroke-opacity="0.22" />
-      <line x1="638" y1="54"  x2="838" y2="48"  stroke="#6366F1" stroke-opacity="0.18" />
-      <line x1="672" y1="158" x2="866" y2="136" stroke="#D97706" stroke-opacity="0.22" />
+    <!-- Architectural System Topology (monochrome slate + single live Emerald hub) -->
+    <g stroke="#283144" stroke-width="1.1" fill="none" stroke-linecap="round">
+      <line x1="628" y1="56" x2="722" y2="96" />
+      <line x1="722" y1="96" x2="836" y2="50" />
+      <line x1="722" y1="96" x2="796" y2="174" />
+      <line x1="628" y1="56" x2="668" y2="160" />
+      <line x1="668" y1="160" x2="796" y2="174" />
+      <line x1="836" y1="50" x2="858" y2="138" />
+      <line x1="796" y1="174" x2="858" y2="138" />
+      <line x1="722" y1="96" x2="858" y2="138" stroke-opacity="0.55" />
+      <line x1="722" y1="96" x2="768" y2="38" stroke-opacity="0.55" />
     </g>
-
-    <!-- Graph nodes -->
     <g>
-      <!-- Node: top-left (violet) -->
-      <circle cx="638" cy="54"  r="4.2" fill="#0A0E1A" stroke="#A78BFA" stroke-width="1.8" />
-
-      <!-- Node: hub centre (violet, animated pulse) -->
-      <circle cx="726" cy="92"  r="6.5" fill="#0A0E1A" stroke="#8B5CF6" stroke-width="2.2">
-        <animate attributeName="r" values="5.5;7.5;5.5" dur="4.2s" repeatCount="indefinite" />
-      </circle>
-      <!-- Hub outer ring pulse -->
-      <circle cx="726" cy="92"  r="13"  fill="none" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1">
-        <animate attributeName="r"              values="8;20;8"      dur="4.2s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0.4;0;0.4"   dur="4.2s" repeatCount="indefinite" />
-      </circle>
-
-      <!-- Node: top-right (blue) -->
-      <circle cx="838" cy="48"  r="4.2" fill="#0A0E1A" stroke="#60A5FA" stroke-width="1.8" />
-
-      <!-- Node: mid-left (sky blue) -->
-      <circle cx="672" cy="158" r="3.8" fill="#0A0E1A" stroke="#38BDF8" stroke-width="1.6" />
-
-      <!-- Node: bottom-centre (teal, slow pulse) -->
-      <circle cx="800" cy="172" r="5"   fill="#0A0E1A" stroke="#2DD4BF" stroke-width="1.8">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.6s" repeatCount="indefinite" />
-      </circle>
-
-      <!-- Node: right (amber) -->
-      <circle cx="866" cy="136" r="4"   fill="#0A0E1A" stroke="#FCD34D" stroke-width="1.6" />
-
-      <!-- Extra small satellite node (top, indigo) -->
-      <circle cx="770" cy="38"  r="2.8" fill="#0A0E1A" stroke="#818CF8" stroke-width="1.4" />
-      <line x1="726" y1="92" x2="770" y2="38" stroke="#6366F1" stroke-opacity="0.3" stroke-width="0.9" />
-      <line x1="838" y1="48" x2="770" y2="38" stroke="#6366F1" stroke-opacity="0.22" stroke-width="0.9" />
-
-      <!-- Extra node bottom-right (green) -->
-      <circle cx="852" cy="192" r="3"   fill="#0A0E1A" stroke="#34D399" stroke-width="1.4" />
-      <line x1="800" y1="172" x2="852" y2="192" stroke="#34D399" stroke-opacity="0.3" stroke-width="0.9" />
-      <line x1="866" y1="136" x2="852" y2="192" stroke="#34D399" stroke-opacity="0.22" stroke-width="0.9" />
+      <circle cx="628" cy="56" r="3.8" fill="#0B0D12" stroke="#4B5563" stroke-width="1.6" />
+      <circle cx="768" cy="38" r="2.8" fill="#0B0D12" stroke="#4B5563" stroke-width="1.4" />
+      <circle cx="836" cy="50" r="3.8" fill="#0B0D12" stroke="#6B7280" stroke-width="1.6" />
+      <circle cx="668" cy="160" r="3.6" fill="#0B0D12" stroke="#4B5563" stroke-width="1.6" />
+      <circle cx="796" cy="174" r="4.2" fill="#0B0D12" stroke="#6B7280" stroke-width="1.7" />
+      <circle cx="858" cy="138" r="3.6" fill="#0B0D12" stroke="#4B5563" stroke-width="1.6" />
+      <!-- Single authoritative coordinator node -->
+      <circle cx="722" cy="96" r="6" fill="#0B0D12" stroke="#10B981" stroke-width="2.2" />
+      <circle cx="722" cy="96" r="2.2" fill="#34D399" />
     </g>
 
-    <!-- ══════════════════════════════════════════
-         LEFT CONTENT PANEL
-         ══════════════════════════════════════════ -->
+    <!-- Quiet Availability Line (no pulsing glow pill) -->
+    <circle cx="46" cy="44" r="3.2" fill="#10B981" />
+    <text x="58" y="47.5" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.4">
+      Available for AI &amp; backend engineering roles &#183; Technical partnerships
+    </text>
 
-    <!-- STATUS PILL -->
-    <g transform="translate(44, 34)">
-      <rect x="0" y="0" width="468" height="28" rx="14" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
-      <!-- Pulsing green availability dot -->
-      <circle cx="17" cy="14" r="4">
-        <animate attributeName="fill" values="#10B981;#34D399;#10B981" dur="2.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite" />
-      </circle>
-      <!-- Outer halo for the dot -->
-      <circle cx="17" cy="14" r="8" fill="none" stroke="#10B981" stroke-opacity="0.3">
-        <animate attributeName="r" values="4;10;4" dur="2.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0.4;0;0.4" dur="2.6s" repeatCount="indefinite" />
-      </circle>
-      <text x="32" y="19" fill="#CBD5E1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.7">
-        AVAILABLE &#183; LET&#39;S BUILD TOGETHER &#183; OPEN TO COLLABORATE
-      </text>
-    </g>
-
-    <!-- NAME -->
-    <text x="44" y="112" fill="#F1F5F9"
-          font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
-          font-size="34" font-weight="700" letter-spacing="-0.5">
+    <!-- Primary Display Identity -->
+    <text x="42" y="96" fill="#F4F6FA"
+          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="34" font-weight="600" letter-spacing="-0.6">
       Arudkumaran Vengadeswaran
     </text>
 
-    <!-- ROLE TRIO -->
-    <text x="44" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">
-      <tspan fill="#A78BFA">AI Engineer</tspan>
-      <tspan fill="#334155" dx="8">|</tspan>
-      <tspan fill="#60A5FA" dx="8">Enterprise Systems Architect</tspan>
-      <tspan fill="#334155" dx="8">|</tspan>
-      <tspan fill="#2DD4BF" dx="8">Technical Partner</tspan>
+    <!-- Discipline Subtitle -->
+    <text x="42" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">
+      <tspan fill="#34D399">AI Engineer</tspan>
+      <tspan fill="#374151" dx="8">&#183;</tspan>
+      <tspan fill="#E5E7EB" dx="8">Enterprise Systems Architect</tspan>
+      <tspan fill="#374151" dx="8">&#183;</tspan>
+      <tspan fill="#9CA3AF" dx="8">Full-Stack Developer</tspan>
     </text>
 
-    <!-- DESCRIPTOR LINE -->
-    <text x="44" y="176" fill="#94A3B8"
-          font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
-          font-size="13.5" letter-spacing="0.1">
+    <!-- Core Positioning Copy -->
+    <text x="42" y="162" fill="#9CA3AF"
+          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="13">
       Engineering fault-tolerant AI platforms, regulated backends, and audit-grade software systems.
     </text>
 
-    <!-- SECONDARY DESCRIPTOR -->
-    <text x="44" y="196" fill="#64748B"
-          font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
-          font-size="11.5" letter-spacing="0.1">
-      Open to full-time roles &#183; Technical partnerships &#183; Strategic collaborations &#183; Contract engagements
-    </text>
+    <!-- Quiet Neutral Domain Tags (no rainbow borders/fills) -->
+    <g transform="translate(42, 190)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500">
+      <rect x="0"   y="0" width="136" height="26" rx="6" fill="#11141C" stroke="#232836" stroke-width="1" />
+      <text x="68"  y="16.5" text-anchor="middle" fill="#D1D5DB">LangGraph &#183; PyTorch</text>
 
-    <!-- TECH STACK PILLS -->
-    <g transform="translate(44, 212)" font-family="ui-monospace,monospace" font-size="10.5" font-weight="600">
-      <rect x="0"   y="0" width="128" height="24" rx="7" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1" />
-      <text x="64"  y="16" text-anchor="middle" fill="#C4B5FD">LANGGRAPH &#183; PYTORCH</text>
+      <rect x="146" y="0" width="148" height="26" rx="6" fill="#11141C" stroke="#232836" stroke-width="1" />
+      <text x="220" y="16.5" text-anchor="middle" fill="#D1D5DB">Rust &#183; Java &#183; FastAPI</text>
 
-      <rect x="138" y="0" width="148" height="24" rx="7" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.65" stroke-width="1" />
-      <text x="212" y="16" text-anchor="middle" fill="#93C5FD">RUST &#183; JAVA &#183; FASTAPI</text>
+      <rect x="304" y="0" width="142" height="26" rx="6" fill="#11141C" stroke="#232836" stroke-width="1" />
+      <text x="375" y="16.5" text-anchor="middle" fill="#D1D5DB">PostgreSQL &#183; React</text>
 
-      <rect x="296" y="0" width="140" height="24" rx="7" fill="#042F2E" stroke="#0D9488" stroke-opacity="0.65" stroke-width="1" />
-      <text x="366" y="16" text-anchor="middle" fill="#5EEAD4">POSTGRESQL &#183; REACT</text>
-
-      <rect x="446" y="0" width="130" height="24" rx="7" fill="#451A03" stroke="#D97706" stroke-opacity="0.65" stroke-width="1" />
-      <text x="511" y="16" text-anchor="middle" fill="#FCD34D">SYSTEMS DESIGN</text>
+      <rect x="456" y="0" width="144" height="26" rx="6" fill="#11141C" stroke="#232836" stroke-width="1" />
+      <text x="528" y="16.5" text-anchor="middle" fill="#D1D5DB">Systems Architecture</text>
     </g>
-
-    <!-- BOTTOM ACCENT BAR (gradient stripe) -->
-    <rect x="0" y="256.5" width="900" height="3.5" fill="url(#accent-bar)" />
   </g>
 
-  <!-- Outer border ring -->
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="246" rx="12" fill="none" stroke="#1F2533" stroke-width="1.2" />
 </svg>
