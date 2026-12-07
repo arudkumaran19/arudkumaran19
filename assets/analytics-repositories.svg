@@ -5,27 +5,30 @@
     <clipPath id="rep-card-clip">
       <rect x="1" y="1" width="898" height="266" rx="12" />
     </clipPath>
+    <linearGradient id="rep-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" /><stop offset="50%" stop-color="#14B8A6" /><stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#rep-card-clip)">
-    <rect x="1" y="1" width="898" height="266" fill="#090D16" />
-    <rect x="1" y="1" width="898" height="3" fill="#3B82F6" />
+    <rect x="1" y="1" width="898" height="266" fill="#090E1A" />
+    <rect x="1" y="1" width="898" height="3" fill="url(#rep-top-bar)" />
 
-    <text x="24" y="31" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+    <text x="24" y="31" fill="#5EEAD4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">
       REPOSITORY PORTFOLIO // PUBLIC PROJECT ACTIVITY &amp; GROWTH TRENDS
     </text>
-    <rect x="640" y="15" width="236" height="22" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <rect x="640" y="15" width="236" height="22" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
     <circle cx="653" cy="26" r="3" fill="#10B981" />
-    <text x="663" y="29.5" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">NON-FORK &#183; 2026-12-07 UTC</text>
+    <text x="663" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">NON-FORK &#183; 2026-12-07 UTC</text>
 
     <!-- Left Panel: Creation Growth & Portfolio Breakdown -->
-    <rect x="24" y="46" width="286" height="196" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="24" y="46" width="286" height="196" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.1" />
     <text x="40" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Repository Growth (2026)</text>
     <text x="40" y="88" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
       Active: <tspan fill="#F8FAFC" font-weight="700">18</tspan> (13 Pub / 5 Priv)
     </text>
     <text x="40" y="105" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">
-      PRs: <tspan fill="#5EEAD4" font-weight="700">53</tspan> (47 merged) &#183; New: <tspan fill="#CBD5E1" font-weight="700">11</tspan>
+      PRs: <tspan fill="#5EEAD4" font-weight="700">55</tspan> (49 merged) &#183; New: <tspan fill="#CBD5E1" font-weight="700">11</tspan>
     </text>
     <line x1="40" y1="192" x2="294" y2="192" stroke="#1E293B" stroke-width="1" />
     <text x="60" y="180" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1</text>
@@ -42,37 +45,37 @@
     </text>
 
     <!-- Right Panel: Featured & Active Public Repositories -->
-    <rect x="324" y="46" width="552" height="196" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="324" y="46" width="552" height="196" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.1" />
     <text x="342" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700">Active Public Repositories (Commit Depth vs Last Push)</text>
-    <text x="348" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">REPOSITORY</text>
-    <text x="560" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">STACK</text>
-    <text x="668" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">DEFAULT BRANCH</text>
+    <text x="346" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">REPOSITORY</text>
+    <text x="576" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">STACK</text>
+    <text x="672" y="85" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">DEFAULT BRANCH</text>
     <text x="854" y="85" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9" font-weight="700">LAST PUSH</text>
-    <rect x="338" y="90" width="526" height="21" rx="4" fill="#0F172A" />
-      <text x="348" y="104" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">inventory-management-system</text>
-      <text x="560" y="104" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">TypeScript</text>
-      <text x="668" y="104" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">102 commits</text>
-      <text x="854" y="104" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-11-25</text><rect x="338" y="114" width="526" height="21" rx="4" fill="#111827" />
-      <text x="348" y="128" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">IT3012-Pacman-Search-Algo..</text>
-      <text x="560" y="128" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">Python</text>
-      <text x="668" y="128" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">12 commits &#183; 4 PRs</text>
-      <text x="854" y="128" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-10-11</text><rect x="338" y="138" width="526" height="21" rx="4" fill="#0F172A" />
-      <text x="348" y="152" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">lifedrop</text>
-      <text x="560" y="152" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">JavaScript</text>
-      <text x="668" y="152" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">6 commits</text>
-      <text x="854" y="152" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-12-03</text><rect x="338" y="162" width="526" height="21" rx="4" fill="#111827" />
-      <text x="348" y="176" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">biochem-metabolic-atlas</text>
-      <text x="560" y="176" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">JavaScript</text>
-      <text x="668" y="176" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">3 commits</text>
-      <text x="854" y="176" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-08-05</text><rect x="338" y="186" width="526" height="21" rx="4" fill="#0F172A" />
-      <text x="348" y="200" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">ecommerce-platform</text>
-      <text x="560" y="200" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">TypeScript</text>
-      <text x="668" y="200" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1 commit</text>
-      <text x="854" y="200" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-11-28</text><rect x="338" y="210" width="526" height="21" rx="4" fill="#111827" />
-      <text x="348" y="224" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="600">pedalpower</text>
-      <text x="560" y="224" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">HTML</text>
-      <text x="668" y="224" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1 commit</text>
-      <text x="854" y="224" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">2026-11-28</text>
+    <rect x="338" y="90" width="526" height="21" rx="4" fill="#131C31" />
+      <text x="346" y="104" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">inventory-management-system</text>
+      <text x="576" y="104" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">TypeScript</text>
+      <text x="672" y="104" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">102 commits</text>
+      <text x="854" y="104" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">2026-11-25</text><rect x="338" y="114" width="526" height="21" rx="4" fill="#0B1120" />
+      <text x="346" y="128" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">IT3012-Pacman-Search-Algorithms</text>
+      <text x="576" y="128" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">Python</text>
+      <text x="672" y="128" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">12 commits &#183; 4 PRs</text>
+      <text x="854" y="128" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">2026-10-11</text><rect x="338" y="138" width="526" height="21" rx="4" fill="#131C31" />
+      <text x="346" y="152" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">lifedrop</text>
+      <text x="576" y="152" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">JavaScript</text>
+      <text x="672" y="152" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">6 commits</text>
+      <text x="854" y="152" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">2026-12-03</text><rect x="338" y="162" width="526" height="21" rx="4" fill="#0B1120" />
+      <text x="346" y="176" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">biochem-metabolic-atlas</text>
+      <text x="576" y="176" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">JavaScript</text>
+      <text x="672" y="176" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">3 commits</text>
+      <text x="854" y="176" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">2026-08-05</text><rect x="338" y="186" width="526" height="21" rx="4" fill="#131C31" />
+      <text x="346" y="200" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">ecommerce-platform</text>
+      <text x="576" y="200" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">TypeScript</text>
+      <text x="672" y="200" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1 commit</text>
+      <text x="854" y="200" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">2026-11-28</text><rect x="338" y="210" width="526" height="21" rx="4" fill="#0B1120" />
+      <text x="346" y="224" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">pedalpower</text>
+      <text x="576" y="224" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">HTML</text>
+      <text x="672" y="224" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1 commit</text>
+      <text x="854" y="224" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">2026-11-28</text>
 
     <text x="24" y="256" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="10">
       Note: Last push dates include clean releases and migrations; default-branch commit counts reflect sustained commit history.
