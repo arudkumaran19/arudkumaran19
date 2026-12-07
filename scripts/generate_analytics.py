@@ -608,50 +608,81 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
       <rect x="1" y="1" width="898" height="288" rx="12" />
     </clipPath>
     <clipPath id="lang-bar-clip">
-      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="10" rx="5" />
+      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="12" rx="6" />
     </clipPath>
+    <clipPath id="tel-k1"><rect x="24"  y="52" width="197" height="100" rx="10" /></clipPath>
+    <clipPath id="tel-k2"><rect x="235" y="52" width="197" height="100" rx="10" /></clipPath>
+    <clipPath id="tel-k3"><rect x="446" y="52" width="197" height="100" rx="10" /></clipPath>
+    <clipPath id="tel-k4"><rect x="657" y="52" width="219" height="100" rx="10" /></clipPath>
+    <linearGradient id="tel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="tel-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="tel-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#tel-card-clip)">
-    <rect width="900" height="290" fill="#0B0D12" />
+    <rect width="900" height="290" fill="url(#tel-bg)" />
+    <rect x="1" y="1" width="898" height="2.5" fill="url(#tel-top-rim)" />
 
-    <text x="24" y="33" fill="#F4F6FA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <text x="24" y="33" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       GitHub Executive Overview
     </text>
-    <rect x="618" y="16" width="258" height="22" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
-    <circle cx="632" cy="27" r="3" fill="#10B981" />
-    <text x="643" y="30.5" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
+    <rect x="616" y="16" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <circle cx="630" cy="27" r="3.2" fill="#10B981" />
+    <text x="641" y="30.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
-    <!-- KPI 1: Contributions -->
-    <rect x="24" y="52" width="197" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Total Contributions</text>
-    <text x="40" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">{m["total_contributions"]}</text>
-    <text x="40" y="134" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5">{scope_sub}</text>
+    <!-- KPI 1: Contributions (Burnished Gold brand highlight) -->
+    <g clip-path="url(#tel-k1)">
+      <rect x="24" y="52" width="197" height="100" fill="url(#tel-card-bg)" />
+      <rect x="24" y="52" width="197" height="2.5" fill="#FBBF24" />
+    </g>
+    <rect x="24" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Total Contributions</text>
+    <text x="40" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">{m["total_contributions"]}</text>
+    <text x="40" y="135" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="9.5">{scope_sub}</text>
 
-    <!-- KPI 2: Repositories -->
-    <rect x="235" y="52" width="197" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="251" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Active Repositories</text>
-    <text x="251" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">{m["total_repos"]}</text>
-    <text x="251" y="134" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">{repo_sub}</text>
+    <!-- KPI 2: Repositories (Precision Emerald) -->
+    <g clip-path="url(#tel-k2)">
+      <rect x="235" y="52" width="197" height="100" fill="url(#tel-card-bg)" />
+      <rect x="235" y="52" width="197" height="2.5" fill="#10B981" />
+    </g>
+    <rect x="235" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="251" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Active Repositories</text>
+    <text x="251" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">{m["total_repos"]}</text>
+    <text x="251" y="135" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="9.5">{repo_sub}</text>
 
-    <!-- KPI 3: Pull Requests & Delivery -->
-    <rect x="446" y="52" width="197" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="462" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Pull Requests &amp; Delivery</text>
-    <text x="462" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">{m["pull_requests"]}</text>
-    <text x="462" y="134" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">{m["merged_prs"]} merged &#183; {m["repos_created"]} repos created</text>
+    <!-- KPI 3: Pull Requests & Delivery (Sky Cobalt) -->
+    <g clip-path="url(#tel-k3)">
+      <rect x="446" y="52" width="197" height="100" fill="url(#tel-card-bg)" />
+      <rect x="446" y="52" width="197" height="2.5" fill="#38BDF8" />
+    </g>
+    <rect x="446" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="462" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Pull Requests &amp; Delivery</text>
+    <text x="462" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">{m["pull_requests"]}</text>
+    <text x="462" y="135" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">{m["merged_prs"]} merged &#183; {m["repos_created"]} repos created</text>
 
-    <!-- KPI 4: Language Diversity -->
-    <rect x="657" y="52" width="219" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="673" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Language Diversity</text>
-    <text x="673" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">{lang_count}+</text>
-    <text x="673" y="134" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">Languages across active codebases</text>
+    <!-- KPI 4: Language Diversity (Crisp Slate) -->
+    <g clip-path="url(#tel-k4)">
+      <rect x="657" y="52" width="219" height="100" fill="url(#tel-card-bg)" />
+      <rect x="657" y="52" width="219" height="2.5" fill="#94A3B8" />
+    </g>
+    <rect x="657" y="52" width="219" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="673" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Language Diversity</text>
+    <text x="673" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">{lang_count}+</text>
+    <text x="673" y="135" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">Languages across active codebases</text>
 
     <!-- Language Distribution Strip -->
-    <rect x="24" y="166" width="852" height="106" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="188" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
-      Repository Language Composition <tspan fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="6">Bytes across {m["total_repos"]} non-fork, non-archived repos</tspan>
+    <rect x="24" y="166" width="852" height="106" rx="10" fill="url(#tel-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="188" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
+      Repository Language Composition <tspan fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="6">Bytes across {m["total_repos"]} non-fork, non-archived repos</tspan>
     </text>
 
+    <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="12" rx="6" fill="#0A0F1D" stroke="#334155" stroke-width="0.8" />
     <g clip-path="url(#lang-bar-clip)">
       {''.join(bar_rects)}
     </g>
@@ -660,11 +691,11 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
       {'      '.join(legend_svg)}
     </g>
 
-    <text x="40" y="256" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
+    <text x="40" y="256" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
       Note: Reflects byte share per repository file type, not individual proficiency. Forks and archived repos excluded.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="288" rx="12" fill="none" stroke="#1F2533" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="288" rx="12" fill="none" stroke="#334155" stroke-width="1.3" />
 </svg>
 '''
 
@@ -687,21 +718,21 @@ def render_streak_svg(m: dict[str, Any]) -> str:
         cnt = d["count"]
         cx = start_x + idx * 24
         if cnt == 0:
-            fill = "#161B26"
-            stroke = "#23293A"
+            fill = "#1B253A"
+            stroke = "#334155"
         elif cnt <= max(1, round(max_recent * 0.25)):
-            fill = "#064E3B"
-            stroke = "#065F46"
+            fill = "#065F46"
+            stroke = "#047857"
         elif cnt <= max(2, round(max_recent * 0.6)):
-            fill = "#047857"
-            stroke = "#059669"
+            fill = "#059669"
+            stroke = "#10B981"
         else:
-            fill = "#10B981"
-            stroke = "#34D399"
+            fill = "#FBBF24"
+            stroke = "#FDE68A"
         is_latest = idx == len(recent[-30:]) - 1
-        sw = "1.4" if is_latest else "0.8"
+        sw = "1.5" if is_latest else "0.9"
         if is_latest and cnt > 0:
-            stroke = "#A7F3D0"
+            stroke = "#F8FAFC"
         cells_svg.append(
             f'<rect x="{cx}" y="186" width="19" height="16" rx="4" fill="{fill}" stroke="{stroke}" stroke-width="{sw}">'
             f'<title>{escape(d["date"])}: {cnt} contributions</title></rect>'
@@ -714,55 +745,83 @@ def render_streak_svg(m: dict[str, Any]) -> str:
     <clipPath id="st-clip">
       <rect x="1" y="1" width="898" height="234" rx="12" />
     </clipPath>
+    <clipPath id="st-c1"><rect x="24"  y="48" width="262" height="114" rx="10" /></clipPath>
+    <clipPath id="st-c2"><rect x="302" y="48" width="296" height="114" rx="10" /></clipPath>
+    <clipPath id="st-c3"><rect x="614" y="48" width="262" height="114" rx="10" /></clipPath>
+    <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="st-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="st-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#F59E0B" /><stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="st-ring-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" /><stop offset="100%" stop-color="#FDE047" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#st-clip)">
-    <rect width="900" height="236" fill="#0B0D12" />
+    <rect width="900" height="236" fill="url(#st-bg)" />
+    <rect x="1" y="1" width="898" height="2.5" fill="url(#st-top-rim)" />
 
-    <text x="24" y="32" fill="#F4F6FA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
-      Contribution Streak &amp; 30-Day Strip
+    <text x="24" y="32" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
+      Contribution Streak &amp; 30-Day Activity
     </text>
-    <rect x="618" y="15" width="258" height="22" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
-    <circle cx="632" cy="26" r="3" fill="#10B981" />
-    <text x="643" y="29.5" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
+    <rect x="616" y="15" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <circle cx="630" cy="26" r="3.2" fill="#FBBF24" />
+    <text x="641" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
     <!-- Left Card: Total & Active Days -->
-    <rect x="24" y="48" width="262" height="114" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="42" y="72" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Total Contributions</text>
-    <text x="42" y="109" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">{m["total_contributions"]}</text>
-    <text x="42" y="131" fill="#34D399" font-family="ui-monospace, monospace" font-size="10">{m["active_days"]} active days &#183; {m["avg_per_active_day"]} avg/day</text>
-    <text x="42" y="148" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">{m["tracked_window_len"]}-day UTC window</text>
+    <g clip-path="url(#st-c1)">
+      <rect x="24" y="48" width="262" height="114" fill="url(#st-card-bg)" />
+      <rect x="24" y="48" width="262" height="2.5" fill="#38BDF8" />
+    </g>
+    <rect x="24" y="48" width="262" height="114" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="42" y="73" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Total Contributions</text>
+    <text x="42" y="110" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">{m["total_contributions"]}</text>
+    <text x="42" y="132" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="10">{m["active_days"]} active days &#183; {m["avg_per_active_day"]} avg/day</text>
+    <text x="42" y="149" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">{m["tracked_window_len"]}-day UTC window</text>
 
     <!-- Center Hero: Current Streak Ring -->
-    <rect x="302" y="48" width="296" height="114" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <circle cx="372" cy="107" r="40" fill="none" stroke="#1A202E" stroke-width="7" />
-    <circle cx="372" cy="107" r="40" fill="none" stroke="#10B981" stroke-width="7" stroke-linecap="round"
+    <g clip-path="url(#st-c2)">
+      <rect x="302" y="48" width="296" height="114" fill="url(#st-card-bg)" />
+      <rect x="302" y="48" width="296" height="2.5" fill="#FBBF24" />
+    </g>
+    <rect x="302" y="48" width="296" height="114" rx="10" fill="none" stroke="#475569" stroke-width="1.2" />
+    <circle cx="372" cy="107" r="40" fill="none" stroke="#25324D" stroke-width="7.5" />
+    <circle cx="372" cy="107" r="40" fill="none" stroke="url(#st-ring-grad)" stroke-width="7.5" stroke-linecap="round"
             stroke-dasharray="{dash} {gap}" transform="rotate(-90 372 107)" />
     <g transform="translate(362, 57)">
-      <rect x="2" y="0" width="16" height="18" rx="8" fill="#11141C" />
+      <rect x="2" y="0" width="16" height="18" rx="8" fill="#151E32" />
       <path d="M10 1 C10 1 16 6.5 16 11.5 A6 6 0 0 1 4 11.5 C4 8.5 5.8 6 7 4.8 C6.8 6.8 7.8 7.8 8.6 7.8 C8.1 5.4 10 1 10 1 Z" fill="#F59E0B" />
       <path d="M10 7.2 C10 7.2 13 9.8 13 12.4 A3 3 0 0 1 7 12.4 C7 10.6 8.3 9.2 10 7.2 Z" fill="#FDE047" />
     </g>
-    <text x="372" y="115" text-anchor="middle" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">{cur}d</text>
-    <text x="434" y="84" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Current Streak</text>
-    <text x="434" y="108" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="600">{cur} {"Day" if cur == 1 else "Days"}</text>
-    <text x="434" y="129" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">{escape(m["current_range"])}</text>
+    <text x="372" y="115" text-anchor="middle" fill="#FDE68A" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">{cur}d</text>
+    <text x="434" y="84" fill="#FDE68A" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Current Streak</text>
+    <text x="434" y="108" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">{cur} {"Day" if cur == 1 else "Days"}</text>
+    <text x="434" y="129" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10">{escape(m["current_range"])}</text>
     <circle cx="439" cy="145" r="3" fill="#10B981" />
     <text x="448" y="148" fill="#34D399" font-family="ui-monospace, monospace" font-size="9" font-weight="600">Live UTC Streak</text>
 
     <!-- Right Card: Longest Streak & Peak -->
-    <rect x="614" y="48" width="262" height="114" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="632" y="72" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Longest Streak</text>
-    <text x="632" y="109" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">{m["longest_streak"]}d</text>
-    <text x="632" y="131" fill="#E5E7EB" font-family="ui-monospace, monospace" font-size="10">{escape(m["longest_range"])}</text>
-    <text x="632" y="148" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">Peak day: {m["peak_day_count"]} ({escape(m["peak_day_date"])})</text>
+    <g clip-path="url(#st-c3)">
+      <rect x="614" y="48" width="262" height="114" fill="url(#st-card-bg)" />
+      <rect x="614" y="48" width="262" height="2.5" fill="#10B981" />
+    </g>
+    <rect x="614" y="48" width="262" height="114" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="632" y="73" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Longest Streak</text>
+    <text x="632" y="110" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">{m["longest_streak"]}d</text>
+    <text x="632" y="132" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10">{escape(m["longest_range"])}</text>
+    <text x="632" y="149" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Peak day: {m["peak_day_count"]} ({escape(m["peak_day_date"])})</text>
 
     <!-- Bottom 30-Day Activity Strip -->
-    <rect x="24" y="174" width="852" height="40" rx="8" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="198" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">Last 30 Days</text>
+    <rect x="24" y="174" width="852" height="40" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="198" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">Last 30 Days</text>
     {''.join(cells_svg)}
   </g>
-  <rect x="1" y="1" width="898" height="234" rx="12" fill="none" stroke="#1F2533" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="234" rx="12" fill="none" stroke="#334155" stroke-width="1.3" />
 </svg>
 '''
 
@@ -786,18 +845,18 @@ def render_insights_svg(m: dict[str, Any]) -> str:
         bh = 3 if val == 0 else max(6, round((val / max_month) * max_bar_h))
         by = base_y - bh
         is_peak = val == max_month and val > 0
-        fill = "#10B981" if is_peak else ("#2A3346" if val > 0 else "#191E2A")
-        op = "1" if val > 0 else "0.6"
+        fill = "#10B981" if is_peak else ("#38BDF8" if val > 0 else "#334155")
+        op = "1" if is_peak else ("0.78" if val > 0 else "0.85")
         lbl = MONTH_ABBR.get(ym[5:], ym[5:])
         cx = round(bx + bar_w / 2, 1)
         val_txt = ""
         if val > 0:
-            v_color = "#34D399" if is_peak else "#9CA3AF"
+            v_color = "#34D399" if is_peak else "#BAE6FD"
             val_txt = f'<text x="{cx}" y="{by - 5}" text-anchor="middle" fill="{v_color}" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{val}</text>'
         month_bars.append(
             f'{val_txt}\n'
             f'      <rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="3" fill="{fill}" fill-opacity="{op}" />\n'
-            f'      <text x="{cx}" y="188" text-anchor="middle" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">{lbl}</text>'
+            f'      <text x="{cx}" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">{lbl}</text>'
         )
 
     weekday = m["weekday"]
@@ -810,13 +869,14 @@ def render_insights_svg(m: dict[str, Any]) -> str:
         val = weekday[wd]
         bw = 4 if val == 0 else max(8, round((val / max_wd) * track_w))
         is_top = val == max_wd and val > 0
-        bar_col = "#10B981" if is_top else "#323D54"
-        name_col = "#F4F6FA" if is_top else "#9CA3AF"
-        val_col = "#34D399" if is_top else "#D1D5DB"
+        bar_col = "#10B981" if is_top else "#38BDF8"
+        bar_op = "1" if is_top else "0.82"
+        name_col = "#F8FAFC" if is_top else "#CBD5E1"
+        val_col = "#34D399" if is_top else "#E2E8F0"
         wd_rows.append(
             f'<text x="476" y="{ry + 9}" fill="{name_col}" font-family="ui-monospace, monospace" font-size="10" font-weight="600">{WEEKDAY_NAMES[wd]}</text>\n'
-            f'      <rect x="{track_x}" y="{ry}" width="{track_w}" height="10" rx="5" fill="#0B0D12" />\n'
-            f'      <rect x="{track_x}" y="{ry}" width="{bw}" height="10" rx="5" fill="{bar_col}" />\n'
+            f'      <rect x="{track_x}" y="{ry}" width="{track_w}" height="10" rx="5" fill="#1B253A" stroke="#2D3B55" stroke-width="0.7" />\n'
+            f'      <rect x="{track_x}" y="{ry}" width="{bw}" height="10" rx="5" fill="{bar_col}" fill-opacity="{bar_op}" />\n'
             f'      <text x="858" y="{ry + 9}" text-anchor="end" fill="{val_col}" font-family="ui-monospace, monospace" font-size="10" font-weight="600">{val}</text>'
         )
 
@@ -827,43 +887,53 @@ def render_insights_svg(m: dict[str, Any]) -> str:
     <clipPath id="ins-card-clip">
       <rect x="1" y="1" width="898" height="244" rx="12" />
     </clipPath>
+    <linearGradient id="ins-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="ins-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="ins-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#ins-card-clip)">
-    <rect x="1" y="1" width="898" height="244" fill="#0B0D12" />
+    <rect x="1" y="1" width="898" height="244" fill="url(#ins-bg)" />
+    <rect x="1" y="1" width="898" height="2.5" fill="url(#ins-top-rim)" />
 
-    <text x="24" y="31" fill="#F4F6FA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <text x="24" y="31" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       Contribution Cadence &amp; Insights
     </text>
-    <rect x="632" y="15" width="244" height="22" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
-    <circle cx="646" cy="26" r="3" fill="#10B981" />
-    <text x="656" y="29.5" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">
+    <rect x="632" y="15" width="244" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <circle cx="646" cy="26" r="3.2" fill="#10B981" />
+    <text x="656" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">
       {m["active_days"]} Active Days &#183; {m["avg_per_active_day"]} avg/day
     </text>
 
     <!-- Left Card: Monthly Momentum -->
-    <rect x="24" y="46" width="418" height="152" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="66" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Monthly Contribution Trend (Actual Calendar)</text>
-    <line x1="40" y1="172" x2="424" y2="172" stroke="#1F2533" stroke-width="1" />
-    <line x1="40" y1="135" x2="424" y2="135" stroke="#1F2533" stroke-dasharray="3 3" stroke-width="0.9" />
+    <rect x="24" y="46" width="418" height="152" rx="10" fill="url(#ins-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="66" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Monthly Contribution Trend (Actual Calendar)</text>
+    <line x1="40" y1="172" x2="424" y2="172" stroke="#334155" stroke-width="1.1" />
+    <line x1="40" y1="135" x2="424" y2="135" stroke="#2D3B55" stroke-dasharray="3 3" stroke-width="1" />
     {''.join(month_bars)}
 
     <!-- Right Card: Weekday Engineering Rhythm -->
-    <rect x="458" y="46" width="418" height="152" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="476" y="66" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Weekly Activity Distribution (Mon-Sun UTC)</text>
+    <rect x="458" y="46" width="418" height="152" rx="10" fill="url(#ins-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="476" y="66" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Weekly Activity Distribution (Mon-Sun UTC)</text>
     {''.join(wd_rows)}
 
-    <!-- Quiet Bottom Summary Strip (no rainbow pills) -->
-    <rect x="24" y="207" width="852" height="24" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
-    <text x="40" y="222" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">
+    <!-- Clean Summary Strip (high-contrast border and triad text hierarchy) -->
+    <rect x="24" y="207" width="852" height="26" rx="6" fill="#162038" stroke="#334155" stroke-width="1.1" />
+    <text x="40" y="223" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">
       Peak Day: <tspan fill="#34D399" font-weight="600">{escape(m["peak_weekday_name"])} ({m["peak_weekday_pct"]}% share)</tspan>
-      <tspan fill="#374151" dx="12">&#183;</tspan>
-      <tspan fill="#E5E7EB" dx="12">{escape(m["mom_label"].title())}</tspan>
-      <tspan fill="#374151" dx="12">&#183;</tspan>
-      <tspan fill="#9CA3AF" dx="12">Private Scope: {m["private_pct"]}% &#183; Weekend: {m["weekend_pct"]}%</tspan>
+      <tspan fill="#475569" dx="12">&#183;</tspan>
+      <tspan fill="#FDE68A" dx="12">{escape(m["mom_label"].title())}</tspan>
+      <tspan fill="#475569" dx="12">&#183;</tspan>
+      <tspan fill="#93C5FD" dx="12">Private Scope: {m["private_pct"]}% &#183; Weekend: {m["weekend_pct"]}%</tspan>
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="244" rx="12" fill="none" stroke="#1F2533" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="244" rx="12" fill="none" stroke="#334155" stroke-width="1.3" />
 </svg>
 '''
 
@@ -891,22 +961,22 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
 
     # Transparent normalization against documented benchmarks (0..100%)
     axes = [
-        ("Commits", f"{commits}", min(100, round((commits / 1000.0) * 100))),
-        ("Pull Requests", f"{prs}", min(100, round((prs / 60.0) * 100))),
-        ("Issues", f"{issues}", min(100, round((issues / 35.0) * 100))),
-        ("Active Repos", f"{repos}", min(100, round((repos / 20.0) * 100))),
-        ("Languages", f"{langs}+", min(100, round((langs / 8.0) * 100))),
-        ("Active Days", f"{active_days}d", min(100, round((active_days / 60.0) * 100))),
+        ("Commits", f"{commits}", min(100, round((commits / 1000.0) * 100)), "#FBBF24"),
+        ("Pull Requests", f"{prs}", min(100, round((prs / 60.0) * 100)), "#38BDF8"),
+        ("Issues", f"{issues}", min(100, round((issues / 35.0) * 100)), "#34D399"),
+        ("Active Repos", f"{repos}", min(100, round((repos / 20.0) * 100)), "#10B981"),
+        ("Languages", f"{langs}+", min(100, round((langs / 8.0) * 100)), "#60A5FA"),
+        ("Active Days", f"{active_days}d", min(100, round((active_days / 60.0) * 100)), "#FBBF24"),
     ]
 
     cx, cy, max_r = 217.0, 194.0, 70.0
     rings_svg: list[str] = []
-    # Monochrome slate spider-web bands (no rainbow/neon distraction)
+    # High-contrast alternating slate bands + bright web lines so every ring is unmistakable
     band_specs = [
-        (1.00, "#121622", "#334155", "1.4", "0.90", ""),
-        (0.75, "#161B29", "#283044", "1.0", "0.85", ' stroke-dasharray="3 2"'),
-        (0.50, "#121622", "#283044", "1.0", "0.85", ' stroke-dasharray="3 2"'),
-        (0.25, "#161B29", "#283044", "1.0", "0.80", ' stroke-dasharray="2 2"'),
+        (1.00, "#141D33", "#64748B", "1.5", "0.95", ""),
+        (0.75, "#1B2742", "#475569", "1.1", "0.90", ' stroke-dasharray="3 2"'),
+        (0.50, "#141D33", "#475569", "1.1", "0.90", ' stroke-dasharray="3 2"'),
+        (0.25, "#1B2742", "#475569", "1.0", "0.85", ' stroke-dasharray="2 2"'),
     ]
     for frac, band_fill, stroke_col, sw, op, dash_attr in band_specs:
         pts = " ".join(
@@ -921,60 +991,63 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     for i in range(6):
         px, py = _radar_point(cx, cy, max_r, i)
         spokes_svg.append(
-            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#2A3346" stroke-width="1.0" />'
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#475569" stroke-width="1.15" />'
         )
 
     data_pts_list: list[tuple[float, float]] = []
     active_spokes_svg: list[str] = []
     vertices_svg: list[str] = []
-    for i, (_, _, pct_val) in enumerate(axes):
+    for i, (_, _, pct_val, node_col) in enumerate(axes):
         r_val = max(8.0, max_r * (max(0, min(100, pct_val)) / 100.0))
         vx, vy = _radar_point(cx, cy, r_val, i)
         data_pts_list.append((vx, vy))
         active_spokes_svg.append(
-            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{vx:.1f}" y2="{vy:.1f}" stroke="#10B981" stroke-width="1.2" stroke-opacity="0.35" />'
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{vx:.1f}" y2="{vy:.1f}" stroke="{node_col}" stroke-width="1.3" stroke-opacity="0.55" />'
         )
         vertices_svg.append(
-            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="4.0" fill="#F4F6FA" stroke="#10B981" stroke-width="2.0" />'
+            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="4.3" fill="#F8FAFC" stroke="{node_col}" stroke-width="2.3" />'
         )
     data_pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in data_pts_list)
 
-    # Ring scale markers along -60 deg bisector with quiet backing pills (zero collision)
+    # Ring scale markers along -60 deg bisector with high-contrast backing pills
     scale_ticks_svg: list[str] = []
     for pct_lbl, frac in ((25, 0.25), (50, 0.50), (75, 0.75), (100, 1.00)):
         bx = cx + (max_r * frac) * math.cos(math.radians(-60.0))
         by = cy + (max_r * frac) * math.sin(math.radians(-60.0))
         pw = 19 if pct_lbl == 100 else 15
-        txt_col = "#E5E7EB" if pct_lbl >= 75 else "#9CA3AF"
+        txt_col = "#F8FAFC" if pct_lbl >= 75 else "#CBD5E1"
         scale_ticks_svg.append(
-            f'<rect x="{bx - pw / 2:.1f}" y="{by - 5.5:.1f}" width="{pw}" height="10.5" rx="3" fill="#0B0D12" fill-opacity="0.92" stroke="#1F2533" stroke-width="0.6" />\n'
+            f'<rect x="{bx - pw / 2:.1f}" y="{by - 5.5:.1f}" width="{pw}" height="10.5" rx="3" fill="#0B1120" fill-opacity="0.94" stroke="#475569" stroke-width="0.7" />\n'
             f'      <text x="{bx:.1f}" y="{by + 2.3:.1f}" text-anchor="middle" fill="{txt_col}" font-family="ui-monospace, monospace" font-size="7.2" font-weight="600">{pct_lbl}</text>'
         )
 
-    # Clean neutral callout cards (no side-stripes, quiet hairline frames)
+    # Symmetrical elevated callout cards with crisp borders & indicator dots
     pill_specs = [
-        (167, 80, 100, 31, "Commits", f"{commits} · {axes[0][2]}%"),
-        (294, 131, 106, 31, "Pull Requests", f"{prs} · {axes[1][2]}%"),
-        (294, 224, 106, 31, "Issues", f"{issues} · {axes[2][2]}%"),
-        (167, 276, 100, 31, "Active Repos", f"{repos} · {axes[3][2]}%"),
-        (34, 224, 106, 31, "Languages", f"{langs}+ · {axes[4][2]}%"),
-        (34, 131, 106, 31, "Active Days", f"{active_days}d · {axes[5][2]}%"),
+        (167, 80, 100, 31, "Commits", f"{commits} · {axes[0][2]}%", "#FDE68A", "#FBBF24"),
+        (294, 131, 106, 31, "Pull Requests", f"{prs} · {axes[1][2]}%", "#BAE6FD", "#38BDF8"),
+        (294, 224, 106, 31, "Issues", f"{issues} · {axes[2][2]}%", "#6EE7B7", "#34D399"),
+        (167, 276, 100, 31, "Active Repos", f"{repos} · {axes[3][2]}%", "#A7F3D0", "#10B981"),
+        (34, 224, 106, 31, "Languages", f"{langs}+ · {axes[4][2]}%", "#93C5FD", "#60A5FA"),
+        (34, 131, 106, 31, "Active Days", f"{active_days}d · {axes[5][2]}%", "#FDE68A", "#FBBF24"),
     ]
     labels_svg: list[str] = []
-    for px, py, pw, ph, title, val in pill_specs:
+    for px, py, pw, ph, title, val, val_col, dot_col in pill_specs:
         labels_svg.append(
-            f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="6" fill="#151924" stroke="#23293A" stroke-width="1" />\n'
-            f'      <text x="{px + 9}" y="{py + 12}" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="8.2" font-weight="600">{title}</text>\n'
-            f'      <text x="{px + 9}" y="{py + 24.5}" fill="#F4F6FA" font-family="ui-monospace, monospace" font-size="10" font-weight="600">{val}</text>'
+            f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="6" fill="#162038" stroke="#334155" stroke-width="1.05" />\n'
+            f'      <circle cx="{px + 9}" cy="{py + 9.5}" r="2.3" fill="{dot_col}" />\n'
+            f'      <text x="{px + 15}" y="{py + 12}" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.2" font-weight="600">{title}</text>\n'
+            f'      <text x="{px + 9}" y="{py + 24.5}" fill="{val_col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{val}</text>'
         )
 
-    # PR merge & Issue resolution completion bars
+    # PR merge, Issue resolution, Commit scope, Repo scope bar widths (max 184px inside cards)
     pr_rate = round((merged_prs / prs) * 100) if prs > 0 else 0
     pr_bar_w = max(8 if merged_prs > 0 else 0, round((pr_rate / 100.0) * 184))
     iss_rate = round((closed_issues / issues) * 100) if issues > 0 else 0
     iss_bar_w = max(8 if closed_issues > 0 else 0, round((iss_rate / 100.0) * 184))
     priv_c_rate = round((priv_c / max(1, commits)) * 100)
+    priv_c_bar_w = max(8 if priv_c > 0 else 0, round((priv_c_rate / 100.0) * 184))
     pub_r_rate = round((m["public_repos"] / max(1, repos)) * 100)
+    pub_r_bar_w = max(8 if m["public_repos"] > 0 else 0, round((pub_r_rate / 100.0) * 184))
 
     commit_title = "Commits &amp; Reviews" if reviews > 0 else "Verified Commits"
     commit_sub = (
@@ -1005,92 +1078,131 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     <clipPath id="mix-bar-clip">
       <rect x="442" y="276" width="{mix_bar_w}" height="10" rx="5" />
     </clipPath>
+    <clipPath id="col-c1"><rect x="426" y="48"  width="218" height="88" rx="10" /></clipPath>
+    <clipPath id="col-c2"><rect x="658" y="48"  width="218" height="88" rx="10" /></clipPath>
+    <clipPath id="col-c3"><rect x="426" y="146" width="218" height="86" rx="10" /></clipPath>
+    <clipPath id="col-c4"><rect x="658" y="146" width="218" height="86" rx="10" /></clipPath>
+    <linearGradient id="col-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="col-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="col-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="col-radar-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.28" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#col-clip)">
-    <rect width="900" height="348" fill="#0B0D12" />
+    <rect width="900" height="348" fill="url(#col-bg)" />
+    <rect x="1" y="1" width="898" height="2.5" fill="url(#col-top-rim)" />
 
-    <text x="24" y="32" fill="#F4F6FA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <text x="24" y="32" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       Activity Radar &amp; Collaboration
     </text>
-    <rect x="618" y="15" width="258" height="22" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
-    <circle cx="632" cy="26" r="3" fill="#10B981" />
-    <text x="643" y="29.5" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
+    <rect x="616" y="15" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <circle cx="630" cy="26" r="3.2" fill="#10B981" />
+    <text x="641" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
-    <!-- Left Panel: Crisp 6-Axis Radar (single Emerald accent) -->
-    <rect x="24" y="48" width="386" height="268" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="70" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">
-      6-Axis Delivery Radar <tspan fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="4">0&#8211;100% scale</tspan>
+    <!-- Left Panel: Crisp High-Contrast 6-Axis Radar -->
+    <rect x="24" y="48" width="386" height="268" rx="10" fill="url(#col-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="70" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">
+      6-Axis Delivery Radar <tspan fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="4">0&#8211;100% scale</tspan>
     </text>
     {''.join(rings_svg)}
     {''.join(spokes_svg)}
     {''.join(active_spokes_svg)}
-    <circle cx="{cx:.1f}" cy="{cy:.1f}" r="2.4" fill="#6B7280" />
-    <polygon points="{data_pts}" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="2.1" stroke-linejoin="round" />
+    <circle cx="{cx:.1f}" cy="{cy:.1f}" r="2.5" fill="#94A3B8" />
+    <polygon points="{data_pts}" fill="url(#col-radar-fill)" stroke="#34D399" stroke-width="2.2" stroke-linejoin="round" />
     {''.join(scale_ticks_svg)}
     {''.join(vertices_svg)}
     {''.join(labels_svg)}
 
-    <!-- Right Panel: Clean Typographic 2x2 Cards (completion bars only on rates) -->
+    <!-- Right Panel: 2x2 Elevated KPI Cards with Clipped Top Specular Accents & Visible Tracks -->
     <!-- Card 1: Pull Requests -->
-    <rect x="426" y="48" width="218" height="88" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="442" y="68" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Pull Requests</text>
-    <text x="628" y="68" text-anchor="end" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{pr_rate}% merged</text>
-    <text x="442" y="98" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="600">{prs}</text>
-    <text x="628" y="97" text-anchor="end" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.2">{merged_prs} merged</text>
-    <rect x="442" y="114" width="184" height="5" rx="2.5" fill="#191F2E" />
-    <rect x="442" y="114" width="{pr_bar_w}" height="5" rx="2.5" fill="#10B981" />
+    <g clip-path="url(#col-c1)">
+      <rect x="426" y="48" width="218" height="88" fill="url(#col-card-bg)" />
+      <rect x="426" y="48" width="218" height="2.5" fill="#38BDF8" />
+    </g>
+    <rect x="426" y="48" width="218" height="88" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="442" y="68" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Pull Requests</text>
+    <text x="628" y="68" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{pr_rate}% merged</text>
+    <text x="442" y="98" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">{prs}</text>
+    <text x="628" y="97" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.2">{merged_prs} merged</text>
+    <rect x="442" y="114" width="184" height="5" rx="2.5" fill="#1E293B" stroke="#334155" stroke-width="0.6" />
+    <rect x="442" y="114" width="{pr_bar_w}" height="5" rx="2.5" fill="#38BDF8" />
 
     <!-- Card 2: Issues -->
-    <rect x="658" y="48" width="218" height="88" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="674" y="68" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Issues Tracked</text>
-    <text x="860" y="68" text-anchor="end" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{iss_rate}% closed</text>
-    <text x="674" y="98" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="600">{issues}</text>
-    <text x="860" y="97" text-anchor="end" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.2">{closed_issues} closed &#183; {open_issues} open</text>
-    <rect x="674" y="114" width="184" height="5" rx="2.5" fill="#191F2E" />
+    <g clip-path="url(#col-c2)">
+      <rect x="658" y="48" width="218" height="88" fill="url(#col-card-bg)" />
+      <rect x="658" y="48" width="218" height="2.5" fill="#10B981" />
+    </g>
+    <rect x="658" y="48" width="218" height="88" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="674" y="68" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Issues Tracked</text>
+    <text x="860" y="68" text-anchor="end" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{iss_rate}% closed</text>
+    <text x="674" y="98" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">{issues}</text>
+    <text x="860" y="97" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.2">{closed_issues} closed &#183; {open_issues} open</text>
+    <rect x="674" y="114" width="184" height="5" rx="2.5" fill="#1E293B" stroke="#334155" stroke-width="0.6" />
     <rect x="674" y="114" width="{iss_bar_w}" height="5" rx="2.5" fill="#10B981" />
 
     <!-- Card 3: Verified Commits -->
-    <rect x="426" y="146" width="218" height="86" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="442" y="166" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">{commit_title}</text>
-    <text x="628" y="166" text-anchor="end" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.2" font-weight="500">{priv_c_rate}% private</text>
-    <text x="442" y="198" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="600">{commits}</text>
-    <text x="442" y="217" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.2">{commit_sub}</text>
+    <g clip-path="url(#col-c3)">
+      <rect x="426" y="146" width="218" height="86" fill="url(#col-card-bg)" />
+      <rect x="426" y="146" width="218" height="2.5" fill="#FBBF24" />
+    </g>
+    <rect x="426" y="146" width="218" height="86" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="442" y="166" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">{commit_title}</text>
+    <text x="628" y="166" text-anchor="end" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">{priv_c_rate}% private</text>
+    <text x="442" y="195" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">{commits}</text>
+    <text x="628" y="194" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.8">{commit_sub}</text>
+    <rect x="442" y="211" width="184" height="5" rx="2.5" fill="#1E293B" stroke="#334155" stroke-width="0.6" />
+    <rect x="442" y="211" width="{priv_c_bar_w}" height="5" rx="2.5" fill="#FBBF24" />
 
     <!-- Card 4: Repositories -->
-    <rect x="658" y="146" width="218" height="86" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="674" y="166" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Repositories</text>
-    <text x="860" y="166" text-anchor="end" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.2" font-weight="500">{pub_r_rate}% public</text>
-    <text x="674" y="198" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="600">{repos}</text>
-    <text x="674" y="217" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.2">{created} created &#183; {m["public_repos"]} Pub / {m["private_repos"]} Priv</text>
+    <g clip-path="url(#col-c4)">
+      <rect x="658" y="146" width="218" height="86" fill="url(#col-card-bg)" />
+      <rect x="658" y="146" width="218" height="2.5" fill="#94A3B8" />
+    </g>
+    <rect x="658" y="146" width="218" height="86" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="674" y="166" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Repositories</text>
+    <text x="860" y="166" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">{pub_r_rate}% public</text>
+    <text x="674" y="195" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">{repos}</text>
+    <text x="860" y="194" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.8">{created} new &#183; {m["public_repos"]} Pub / {m["private_repos"]} Priv</text>
+    <rect x="674" y="211" width="184" height="5" rx="2.5" fill="#1E293B" stroke="#334155" stroke-width="0.6" />
+    <rect x="674" y="211" width="{pub_r_bar_w}" height="5" rx="2.5" fill="#94A3B8" />
 
-    <!-- Bottom Right: Activity Mix Bar (quiet slate/emerald/blue proportions) -->
-    <rect x="426" y="242" width="450" height="74" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="442" y="263" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
-      Engineering Activity Mix <tspan fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="4">({mix_total} verified events)</tspan>
+    <!-- Bottom Right: Activity Mix Bar (high-contrast triad stripes) -->
+    <rect x="426" y="242" width="450" height="74" rx="10" fill="url(#col-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="442" y="263" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
+      Engineering Activity Mix <tspan fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="4">({mix_total} verified events)</tspan>
     </text>
+    <rect x="442" y="276" width="{mix_bar_w}" height="10" rx="5" fill="#0A0F1D" stroke="#334155" stroke-width="0.7" />
     <g clip-path="url(#mix-bar-clip)">
       <rect x="442" y="276" width="{c_w}" height="10" fill="#10B981" />
-      <rect x="{442 + c_w}" y="276" width="{p_w}" height="10" fill="#3B82F6" />
-      <rect x="{442 + c_w + p_w}" y="276" width="{i_w}" height="10" fill="#9CA3AF" />
-      <rect x="{442 + c_w + p_w + i_w}" y="276" width="{r_w}" height="10" fill="#4B5563" />
+      <rect x="{442 + c_w}" y="276" width="{p_w}" height="10" fill="#38BDF8" />
+      <rect x="{442 + c_w + p_w}" y="276" width="{i_w}" height="10" fill="#FBBF24" />
+      <rect x="{442 + c_w + p_w + i_w}" y="276" width="{r_w}" height="10" fill="#94A3B8" />
     </g>
     <g font-family="ui-monospace, monospace" font-size="9">
       <circle cx="446" cy="302" r="3.2" fill="#10B981" />
-      <text x="454" y="305" fill="#E5E7EB">Commits <tspan fill="#9CA3AF">{c_pct}%</tspan></text>
-      <circle cx="556" cy="302" r="3.2" fill="#3B82F6" />
-      <text x="564" y="305" fill="#E5E7EB">PRs <tspan fill="#9CA3AF">{p_pct}%</tspan></text>
-      <circle cx="640" cy="302" r="3.2" fill="#9CA3AF" />
-      <text x="648" y="305" fill="#E5E7EB">Issues <tspan fill="#9CA3AF">{i_pct}%</tspan></text>
-      <circle cx="734" cy="302" r="3.2" fill="#4B5563" />
-      <text x="742" y="305" fill="#E5E7EB">Created <tspan fill="#9CA3AF">{r_pct}%</tspan></text>
+      <text x="454" y="305" fill="#E2E8F0">Commits <tspan fill="#94A3B8">{c_pct}%</tspan></text>
+      <circle cx="556" cy="302" r="3.2" fill="#38BDF8" />
+      <text x="564" y="305" fill="#E2E8F0">PRs <tspan fill="#94A3B8">{p_pct}%</tspan></text>
+      <circle cx="640" cy="302" r="3.2" fill="#FBBF24" />
+      <text x="648" y="305" fill="#E2E8F0">Issues <tspan fill="#94A3B8">{i_pct}%</tspan></text>
+      <circle cx="734" cy="302" r="3.2" fill="#94A3B8" />
+      <text x="742" y="305" fill="#E2E8F0">Created <tspan fill="#94A3B8">{r_pct}%</tspan></text>
     </g>
 
-    <text x="24" y="335" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
+    <text x="24" y="335" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
       Normalized 6-axis radar (Commits/1000, PRs/60, Issues/35, Repos/20, Langs/8, ActiveDays/60) with deduplicated private PR &amp; issue counts.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="346" rx="12" fill="none" stroke="#1F2533" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="346" rx="12" fill="none" stroke="#334155" stroke-width="1.3" />
 </svg>
 '''
 
@@ -1107,19 +1219,20 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
         bh = 4 if qv == 0 else max(8, round((qv / max_q) * 48))
         by = 192 - bh
         is_peak_q = qv == max_q and qv > 0
-        bar_col = "#10B981" if is_peak_q else "#2A3346"
-        val_col = "#34D399" if is_peak_q else "#D1D5DB"
+        bar_col = "#10B981" if is_peak_q else "#38BDF8"
+        bar_op = "1" if is_peak_q else "0.75"
+        val_col = "#34D399" if is_peak_q else "#BAE6FD"
         q_bars.append(
-            f'<text x="{bx + 18}" y="{by - 4}" text-anchor="middle" fill="{val_col}" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{qv}</text>\n'
-            f'      <rect x="{bx}" y="{by}" width="36" height="{bh}" rx="4" fill="{bar_col}" />\n'
-            f'      <text x="{bx + 18}" y="206" text-anchor="middle" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">{qk}</text>'
+            f'<text x="{bx + 18}" y="{by - 4}" text-anchor="middle" fill="{val_col}" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{qv}</text>\n'
+            f'      <rect x="{bx}" y="{by}" width="36" height="{bh}" rx="4" fill="{bar_col}" fill-opacity="{bar_op}" />\n'
+            f'      <text x="{bx + 18}" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">{qk}</text>'
         )
 
     rows_svg = []
     top_repos = m["top_public_repos"]
     for idx, r in enumerate(top_repos):
         ry = 104 + idx * 24
-        bg = "#151924" if idx % 2 == 0 else "#11141C"
+        bg = "#1B253A" if idx % 2 == 0 else "#131C30"
         name = r["name"]
         if len(name) > 33:
             name = name[:31] + ".."
@@ -1127,11 +1240,11 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
         commits_lbl = f'{r["commits"]} commits' if r["commits"] != 1 else "1 commit"
         extra = f' &#183; {r["prs"]} PRs' if r["prs"] > 0 else (f' &#183; {r["forks"]} fork' if r["forks"] > 0 else "")
         rows_svg.append(
-            f'<rect x="338" y="{ry - 14}" width="526" height="21" rx="4" fill="{bg}" />\n'
-            f'      <text x="346" y="{ry}" fill="#F4F6FA" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(name)}</text>\n'
-            f'      <text x="576" y="{ry}" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">{escape(lang)}</text>\n'
+            f'<rect x="338" y="{ry - 14}" width="526" height="21" rx="4" fill="{bg}" stroke="#26334D" stroke-width="0.5" />\n'
+            f'      <text x="346" y="{ry}" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{escape(name)}</text>\n'
+            f'      <text x="576" y="{ry}" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">{escape(lang)}</text>\n'
             f'      <text x="672" y="{ry}" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">{commits_lbl}{extra}</text>\n'
-            f'      <text x="854" y="{ry}" text-anchor="end" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">{escape(r["pushed"])}</text>'
+            f'      <text x="854" y="{ry}" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">{escape(r["pushed"])}</text>'
         )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="100%" role="img" aria-label="Repository Portfolio Analytics: Quarterly Growth and Most Active Public Repositories">
@@ -1141,47 +1254,57 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
     <clipPath id="rep-card-clip">
       <rect x="1" y="1" width="898" height="266" rx="12" />
     </clipPath>
+    <linearGradient id="rep-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="rep-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="rep-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#rep-card-clip)">
-    <rect x="1" y="1" width="898" height="266" fill="#0B0D12" />
+    <rect x="1" y="1" width="898" height="266" fill="url(#rep-bg)" />
+    <rect x="1" y="1" width="898" height="2.5" fill="url(#rep-top-rim)" />
 
-    <text x="24" y="31" fill="#F4F6FA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <text x="24" y="31" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       Repository Portfolio &amp; Activity
     </text>
-    <rect x="640" y="15" width="236" height="22" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
-    <circle cx="653" cy="26" r="3" fill="#10B981" />
-    <text x="663" y="29.5" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">NON-FORK &#183; {escape(m["updated_utc"])}</text>
+    <rect x="640" y="15" width="236" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <circle cx="653" cy="26" r="3.2" fill="#10B981" />
+    <text x="663" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">NON-FORK &#183; {escape(m["updated_utc"])}</text>
 
     <!-- Left Panel: Creation Growth & Portfolio Breakdown -->
-    <rect x="24" y="46" width="286" height="196" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="68" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Repository Growth ({escape(m["target_year"])})</text>
-    <text x="40" y="88" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">
-      Active: <tspan fill="#F4F6FA" font-weight="600">{m["total_repos"]}</tspan> ({m["public_repos"]} Pub / {m["private_repos"]} Priv)
+    <rect x="24" y="46" width="286" height="196" rx="10" fill="url(#rep-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Repository Growth ({escape(m["target_year"])})</text>
+    <text x="40" y="88" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10">
+      Active: <tspan fill="#F8FAFC" font-weight="700">{m["total_repos"]}</tspan> ({m["public_repos"]} Pub / {m["private_repos"]} Priv)
     </text>
-    <text x="40" y="105" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10">
-      PRs: <tspan fill="#34D399" font-weight="600">{m["pull_requests"]}</tspan> ({m["merged_prs"]} merged) &#183; New: <tspan fill="#E5E7EB" font-weight="600">{m["repos_created"]}</tspan>
+    <text x="40" y="105" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10">
+      PRs: <tspan fill="#34D399" font-weight="700">{m["pull_requests"]}</tspan> ({m["merged_prs"]} merged) &#183; New: <tspan fill="#FDE68A" font-weight="700">{m["repos_created"]}</tspan>
     </text>
-    <line x1="40" y1="192" x2="294" y2="192" stroke="#1F2533" stroke-width="1" />
+    <line x1="40" y1="192" x2="294" y2="192" stroke="#334155" stroke-width="1.1" />
     {''.join(q_bars)}
-    <text x="40" y="227" fill="#6B7280" font-family="system-ui, sans-serif" font-size="9.5">
+    <text x="40" y="227" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="9.5">
       Private repo totals aggregated; names withheld.
     </text>
 
     <!-- Right Panel: Featured & Active Public Repositories -->
-    <rect x="324" y="46" width="552" height="196" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="342" y="68" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Active Public Repositories (Commit Depth vs Last Push)</text>
-    <text x="346" y="85" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9" font-weight="600">REPOSITORY</text>
-    <text x="576" y="85" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9" font-weight="600">STACK</text>
-    <text x="672" y="85" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9" font-weight="600">DEFAULT BRANCH</text>
-    <text x="854" y="85" text-anchor="end" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9" font-weight="600">LAST PUSH</text>
+    <rect x="324" y="46" width="552" height="196" rx="10" fill="url(#rep-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="342" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Active Public Repositories (Commit Depth vs Last Push)</text>
+    <text x="346" y="85" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9" font-weight="600">REPOSITORY</text>
+    <text x="576" y="85" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9" font-weight="600">STACK</text>
+    <text x="672" y="85" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9" font-weight="600">DEFAULT BRANCH</text>
+    <text x="854" y="85" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9" font-weight="600">LAST PUSH</text>
     {''.join(rows_svg)}
 
-    <text x="24" y="256" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="10">
+    <text x="24" y="256" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="10">
       Note: Last push dates include clean releases and migrations; default-branch commit counts reflect sustained commit history.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="266" rx="12" fill="none" stroke="#1F2533" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="266" rx="12" fill="none" stroke="#334155" stroke-width="1.3" />
 </svg>
 '''
 

@@ -1,23 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" role="img"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="100%" role="img"
      aria-label="Executive Architectural Pillars: Agentic AI and Safety, Transactional Cores, Domain Rigor, Delivery Governance">
-  <!-- Unified Neutral Surface Cards (no rainbow top stripes or neon borders) -->
-  <rect x="1"   y="1" width="214" height="94" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-  <text x="16"  y="26" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">Agentic AI &amp; Safety</text>
-  <text x="16"  y="50" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">LangGraph &#183; RAG &#183; PyTorch</text>
-  <text x="16"  y="72" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11">Fail-closed APIs and guardrails</text>
+  <defs>
+    <clipPath id="afs1"><rect x="1"   y="1" width="214" height="98" rx="10" /></clipPath>
+    <clipPath id="afs2"><rect x="229" y="1" width="214" height="98" rx="10" /></clipPath>
+    <clipPath id="afs3"><rect x="457" y="1" width="214" height="98" rx="10" /></clipPath>
+    <clipPath id="afs4"><rect x="685" y="1" width="214" height="98" rx="10" /></clipPath>
+    <linearGradient id="afs-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
 
-  <rect x="229" y="1" width="214" height="94" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-  <text x="244" y="26" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">Transactional Cores</text>
-  <text x="244" y="50" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">.NET 8 &#183; Rust &#183; Java &#183; FastAPI</text>
-  <text x="244" y="72" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11">Row locks, RLS and audit chains</text>
+  <g clip-path="url(#afs1)">
+    <rect x="1" y="1" width="214" height="98" fill="url(#afs-bg)" />
+    <rect x="1" y="1" width="214" height="2.5" fill="#FBBF24" />
+  </g>
+  <rect x="1" y="1" width="214" height="98" rx="10" fill="none" stroke="#334155" stroke-width="1.2" />
+  <text x="16" y="28" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">Agentic AI &amp; Safety</text>
+  <text x="16" y="52" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">LangGraph &#183; RAG &#183; PyTorch</text>
+  <text x="16" y="74" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11">Fail-closed APIs and guardrails</text>
 
-  <rect x="457" y="1" width="214" height="94" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-  <text x="472" y="26" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">Domain Rigor</text>
-  <text x="472" y="50" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">IT (AI) + Food Tech</text>
-  <text x="472" y="72" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11">Regulated ops and cold-chain</text>
+  <g clip-path="url(#afs2)">
+    <rect x="229" y="1" width="214" height="98" fill="url(#afs-bg)" />
+    <rect x="229" y="1" width="214" height="2.5" fill="#38BDF8" />
+  </g>
+  <rect x="229" y="1" width="214" height="98" rx="10" fill="none" stroke="#334155" stroke-width="1.2" />
+  <text x="244" y="28" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">Transactional Cores</text>
+  <text x="244" y="52" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">.NET 8 &#183; Rust &#183; Java &#183; FastAPI</text>
+  <text x="244" y="74" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11">Row locks, RLS and audit chains</text>
 
-  <rect x="685" y="1" width="214" height="94" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-  <text x="700" y="26" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">Delivery Governance</text>
-  <text x="700" y="50" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">ADRs &#183; CI/CD &#183; Test Suites</text>
-  <text x="700" y="72" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11">Schema to live deployment</text>
+  <g clip-path="url(#afs3)">
+    <rect x="457" y="1" width="214" height="98" fill="url(#afs-bg)" />
+    <rect x="457" y="1" width="214" height="2.5" fill="#10B981" />
+  </g>
+  <rect x="457" y="1" width="214" height="98" rx="10" fill="none" stroke="#334155" stroke-width="1.2" />
+  <text x="472" y="28" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">Domain Rigor</text>
+  <text x="472" y="52" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">IT (AI) + Food Tech</text>
+  <text x="472" y="74" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11">Regulated ops and cold-chain</text>
+
+  <g clip-path="url(#afs4)">
+    <rect x="685" y="1" width="214" height="98" fill="url(#afs-bg)" />
+    <rect x="685" y="1" width="214" height="2.5" fill="#94A3B8" />
+  </g>
+  <rect x="685" y="1" width="214" height="98" rx="10" fill="none" stroke="#334155" stroke-width="1.2" />
+  <text x="700" y="28" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">Delivery Governance</text>
+  <text x="700" y="52" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">ADRs &#183; CI/CD &#183; Test Suites</text>
+  <text x="700" y="74" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11">Schema to live deployment</text>
 </svg>

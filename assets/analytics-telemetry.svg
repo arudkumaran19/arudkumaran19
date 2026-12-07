@@ -6,50 +6,81 @@
       <rect x="1" y="1" width="898" height="288" rx="12" />
     </clipPath>
     <clipPath id="lang-bar-clip">
-      <rect x="40" y="202" width="820" height="10" rx="5" />
+      <rect x="40" y="202" width="820" height="12" rx="6" />
     </clipPath>
+    <clipPath id="tel-k1"><rect x="24"  y="52" width="197" height="100" rx="10" /></clipPath>
+    <clipPath id="tel-k2"><rect x="235" y="52" width="197" height="100" rx="10" /></clipPath>
+    <clipPath id="tel-k3"><rect x="446" y="52" width="197" height="100" rx="10" /></clipPath>
+    <clipPath id="tel-k4"><rect x="657" y="52" width="219" height="100" rx="10" /></clipPath>
+    <linearGradient id="tel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="tel-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="tel-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#tel-card-clip)">
-    <rect width="900" height="290" fill="#0B0D12" />
+    <rect width="900" height="290" fill="url(#tel-bg)" />
+    <rect x="1" y="1" width="898" height="2.5" fill="url(#tel-top-rim)" />
 
-    <text x="24" y="33" fill="#F4F6FA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <text x="24" y="33" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       GitHub Executive Overview
     </text>
-    <rect x="618" y="16" width="258" height="22" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
-    <circle cx="632" cy="27" r="3" fill="#10B981" />
-    <text x="643" y="30.5" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">PUBLIC + PRIVATE &#183; 2026-12-07 UTC</text>
+    <rect x="616" y="16" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <circle cx="630" cy="27" r="3.2" fill="#10B981" />
+    <text x="641" y="30.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">PUBLIC + PRIVATE &#183; 2026-12-07 UTC</text>
 
-    <!-- KPI 1: Contributions -->
-    <rect x="24" y="52" width="197" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Total Contributions</text>
-    <text x="40" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">876</text>
-    <text x="40" y="134" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5">276 Public &#183; 575 Private contribs</text>
+    <!-- KPI 1: Contributions (Burnished Gold brand highlight) -->
+    <g clip-path="url(#tel-k1)">
+      <rect x="24" y="52" width="197" height="100" fill="url(#tel-card-bg)" />
+      <rect x="24" y="52" width="197" height="2.5" fill="#FBBF24" />
+    </g>
+    <rect x="24" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Total Contributions</text>
+    <text x="40" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">876</text>
+    <text x="40" y="135" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="9.5">276 Public &#183; 575 Private contribs</text>
 
-    <!-- KPI 2: Repositories -->
-    <rect x="235" y="52" width="197" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="251" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Active Repositories</text>
-    <text x="251" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">18</text>
-    <text x="251" y="134" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">13 Public &#183; 5 Private (non-fork)</text>
+    <!-- KPI 2: Repositories (Precision Emerald) -->
+    <g clip-path="url(#tel-k2)">
+      <rect x="235" y="52" width="197" height="100" fill="url(#tel-card-bg)" />
+      <rect x="235" y="52" width="197" height="2.5" fill="#10B981" />
+    </g>
+    <rect x="235" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="251" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Active Repositories</text>
+    <text x="251" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">18</text>
+    <text x="251" y="135" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="9.5">13 Public &#183; 5 Private (non-fork)</text>
 
-    <!-- KPI 3: Pull Requests & Delivery -->
-    <rect x="446" y="52" width="197" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="462" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Pull Requests &amp; Delivery</text>
-    <text x="462" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">56</text>
-    <text x="462" y="134" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">50 merged &#183; 11 repos created</text>
+    <!-- KPI 3: Pull Requests & Delivery (Sky Cobalt) -->
+    <g clip-path="url(#tel-k3)">
+      <rect x="446" y="52" width="197" height="100" fill="url(#tel-card-bg)" />
+      <rect x="446" y="52" width="197" height="2.5" fill="#38BDF8" />
+    </g>
+    <rect x="446" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="462" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Pull Requests &amp; Delivery</text>
+    <text x="462" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">56</text>
+    <text x="462" y="135" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">50 merged &#183; 11 repos created</text>
 
-    <!-- KPI 4: Language Diversity -->
-    <rect x="657" y="52" width="219" height="100" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="673" y="75" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Language Diversity</text>
-    <text x="673" y="112" fill="#F4F6FA" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">8+</text>
-    <text x="673" y="134" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">Languages across active codebases</text>
+    <!-- KPI 4: Language Diversity (Crisp Slate) -->
+    <g clip-path="url(#tel-k4)">
+      <rect x="657" y="52" width="219" height="100" fill="url(#tel-card-bg)" />
+      <rect x="657" y="52" width="219" height="2.5" fill="#94A3B8" />
+    </g>
+    <rect x="657" y="52" width="219" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
+    <text x="673" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Language Diversity</text>
+    <text x="673" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">8+</text>
+    <text x="673" y="135" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">Languages across active codebases</text>
 
     <!-- Language Distribution Strip -->
-    <rect x="24" y="166" width="852" height="106" rx="10" fill="#11141C" stroke="#1F2533" stroke-width="1.1" />
-    <text x="40" y="188" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
-      Repository Language Composition <tspan fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="6">Bytes across 18 non-fork, non-archived repos</tspan>
+    <rect x="24" y="166" width="852" height="106" rx="10" fill="url(#tel-card-bg)" stroke="#334155" stroke-width="1.15" />
+    <text x="40" y="188" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
+      Repository Language Composition <tspan fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="6">Bytes across 18 non-fork, non-archived repos</tspan>
     </text>
 
+    <rect x="40" y="202" width="820" height="12" rx="6" fill="#0A0F1D" stroke="#334155" stroke-width="0.8" />
     <g clip-path="url(#lang-bar-clip)">
       <rect x="40" y="202" width="293" height="12" fill="#3B82F6" /><rect x="333" y="202" width="163" height="12" fill="#10B981" /><rect x="496" y="202" width="136" height="12" fill="#8B5CF6" /><rect x="632" y="202" width="72" height="12" fill="#14B8A6" /><rect x="704" y="202" width="59" height="12" fill="#F59E0B" /><rect x="763" y="202" width="50" height="12" fill="#06B6D4" /><rect x="813" y="202" width="24" height="12" fill="#FB7185" /><rect x="837" y="202" width="23" height="12" fill="#A78BFA" />
     </g>
@@ -66,9 +97,9 @@
       <text x="784.0" y="236" fill="#E2E8F0">JS/Rust <tspan fill="#64748B">2.9%</tspan></text>
     </g>
 
-    <text x="40" y="256" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
+    <text x="40" y="256" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
       Note: Reflects byte share per repository file type, not individual proficiency. Forks and archived repos excluded.
     </text>
   </g>
-  <rect x="1" y="1" width="898" height="288" rx="12" fill="none" stroke="#1F2533" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="288" rx="12" fill="none" stroke="#334155" stroke-width="1.3" />
 </svg>

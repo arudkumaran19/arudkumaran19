@@ -14,19 +14,19 @@
 <!-- PRIMARY EXECUTIVE CTAS & NAVIGATION -->
 <p>
   <a href="mailto:arudkumaranv@gmail.com?subject=Collaboration%20%2F%20Technical%20Partnership%20Inquiry">
-    <img src="https://img.shields.io/badge/Let's_Collaborate-0F766E?style=flat-square&logo=gmail&logoColor=white" alt="Email Arudkumaran Vengadeswaran to collaborate or partner" height="28" />
+    <img src="https://img.shields.io/badge/Let's_Collaborate-D97706?style=flat-square&logo=gmail&logoColor=white" alt="Email Arudkumaran Vengadeswaran to collaborate or partner" height="28" />
   </a>
   &nbsp;
   <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/Featured_Projects-11141C?style=flat-square&logo=rocket&logoColor=10B981" alt="View Featured Projects" height="28" />
+    <img src="https://img.shields.io/badge/Featured_Projects-1E293B?style=flat-square&logo=rocket&logoColor=FBBF24" alt="View Featured Projects" height="28" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
-    <img src="https://img.shields.io/badge/LinkedIn_Profile-11141C?style=flat-square&logo=linkedin&logoColor=E5E7EB" alt="Connect on LinkedIn" height="28" />
+    <img src="https://img.shields.io/badge/LinkedIn_Profile-0F766E?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="28" />
   </a>
   &nbsp;
   <a href="https://github.com/arudkumaran19?tab=repositories">
-    <img src="https://img.shields.io/badge/Source_Repositories-11141C?style=flat-square&logo=github&logoColor=9CA3AF" alt="Browse GitHub Repositories" height="28" />
+    <img src="https://img.shields.io/badge/Source_Repositories-1E293B?style=flat-square&logo=github&logoColor=38BDF8" alt="Browse GitHub Repositories" height="28" />
   </a>
 </p>
 
@@ -86,7 +86,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
   </a>
   <br />
   <a href="https://github.com/arudkumaran19/arudkumaran19/releases/download/v1.0-showcase/brag.mp4">
-    <img src="https://img.shields.io/badge/Watch_1080p_Pitch_%26_Showcase_With_Audio-11141C?style=flat-square&logo=youtube&logoColor=10B981" alt="Watch 1080p Engineering Pitch and Featured Projects Video with Audio" height="26" />
+    <img src="https://img.shields.io/badge/Watch_1080p_Pitch_%26_Showcase_With_Audio-D97706?style=flat-square&logo=youtube&logoColor=white" alt="Watch 1080p Engineering Pitch and Featured Projects Video with Audio" height="28" />
   </a>
 </div>
 
@@ -95,10 +95,10 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 ### 1. Aserona Platform: AI-Powered Healthcare Supply Coordination
 
 <p>
-  <img src="https://img.shields.io/badge/Visibility-Private_Repository-11141C?style=flat-square&logo=github&logoColor=10B981" alt="Private Repository" />
-  <img src="https://img.shields.io/badge/Domain-Healthcare_%2B_Agentic_AI-181C26?style=flat-square" alt="Domain: Healthcare and Agentic AI" />
-  <img src="https://img.shields.io/badge/Architecture-Multi--Tier_Distributed-181C26?style=flat-square" alt="Architecture: Multi-Tier Distributed" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-11141C?style=flat-square" alt="Scope: Solo Engineered" />
+  <img src="https://img.shields.io/badge/Visibility-Private_Repository-7C3AED?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Private Repository" />
+  <img src="https://img.shields.io/badge/Domain-Healthcare_%2B_Agentic_AI-0D9488?style=flat-square&labelColor=0F172A" alt="Domain: Healthcare and Agentic AI" />
+  <img src="https://img.shields.io/badge/Architecture-Multi--Tier_Distributed-1E293B?style=flat-square&labelColor=0F172A" alt="Architecture: Multi-Tier Distributed" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square&labelColor=0F172A" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-aserona-platform.svg" width="100%" alt="Aserona Platform Multi-Tier Healthcare and Agentic AI Architecture Diagram" />
@@ -122,10 +122,10 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 ### 2. CANOPIQ: Global Agricultural Intelligence Platform
 
 <p>
-  <img src="https://img.shields.io/badge/Visibility-Private_Repository-11141C?style=flat-square&logo=github&logoColor=10B981" alt="Private Repository" />
-  <img src="https://img.shields.io/badge/Domain-AgriTech_%2B_Computer_Vision-181C26?style=flat-square" alt="Domain: AgriTech and Computer Vision" />
-  <img src="https://img.shields.io/badge/Status-Phase_7_Full--Stack_%26_ML-181C26?style=flat-square" alt="Status: Phase 7 Full-Stack and ML" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-11141C?style=flat-square" alt="Scope: Solo Engineered" />
+  <img src="https://img.shields.io/badge/Visibility-Private_Repository-D97706?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Private Repository" />
+  <img src="https://img.shields.io/badge/Domain-AgriTech_%2B_Computer_Vision-059669?style=flat-square&labelColor=0F172A" alt="Domain: AgriTech and Computer Vision" />
+  <img src="https://img.shields.io/badge/Status-Phase_7_Full--Stack_%26_ML-1E293B?style=flat-square&labelColor=0F172A" alt="Status: Phase 7 Full-Stack and ML" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square&labelColor=0F172A" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-canopiq.svg" width="100%" alt="CANOPIQ Hybrid Rust, Java, Python AI and Phase 7 Full-Stack Architecture Diagram" />
@@ -150,11 +150,11 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://github.com/Sheha-75/UrbanFlow_AI">
-    <img src="https://img.shields.io/badge/Repository-Sheha--75%2FUrbanFlow__AI-0F766E?style=flat-square&logo=github&logoColor=white" alt="Repository: Sheha-75/UrbanFlow_AI" />
+    <img src="https://img.shields.io/badge/Repository-Sheha--75%2FUrbanFlow__AI-0891B2?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: Sheha-75/UrbanFlow_AI" />
   </a>
-  <img src="https://img.shields.io/badge/Domain-Urban_Mobility_%26_ML_Analytics-181C26?style=flat-square" alt="Domain: Urban Mobility and ML Analytics" />
-  <img src="https://img.shields.io/badge/Event-SLIIT_Codefest_Datathon_2026-181C26?style=flat-square" alt="SLIIT Codefest Datathon 2026" />
-  <img src="https://img.shields.io/badge/Team-2--Person_Collaboration_(Team_Noesis)-11141C?style=flat-square" alt="2-Person Team Collaboration: Team Noesis" />
+  <img src="https://img.shields.io/badge/Domain-Urban_Mobility_%26_ML_Analytics-6D28D9?style=flat-square&labelColor=0F172A" alt="Domain: Urban Mobility and ML Analytics" />
+  <img src="https://img.shields.io/badge/Event-SLIIT_Codefest_Datathon_2026-1E293B?style=flat-square&labelColor=0F172A" alt="SLIIT Codefest Datathon 2026" />
+  <img src="https://img.shields.io/badge/Team-2--Person_Collaboration_(Team_Noesis)-1E293B?style=flat-square&labelColor=0F172A" alt="2-Person Team Collaboration: Team Noesis" />
 </p>
 
 <img src="./assets/arch-urbanflow-ai.svg" width="100%" alt="UrbanFlow AI Mobility Analytics and Predictive Operations Platform Architecture Diagram" />
@@ -179,13 +179,13 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://artisan-cafe-pos.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-artisan--cafe--pos.vercel.app-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo: Artisan Café POS" />
+    <img src="https://img.shields.io/badge/Live_Demo-artisan--cafe--pos.vercel.app-D97706?style=flat-square&labelColor=0F172A&logo=vercel&logoColor=F8FAFC" alt="Live Demo: Artisan Café POS" />
   </a>
   <a href="https://github.com/arudkumaran19/inventory-management-system">
-    <img src="https://img.shields.io/badge/Repository-inventory--management--system-11141C?style=flat-square&logo=github&logoColor=10B981" alt="Repository: inventory-management-system" />
+    <img src="https://img.shields.io/badge/Repository-inventory--management--system-2563EB?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: inventory-management-system" />
   </a>
-  <img src="https://img.shields.io/badge/Domain-Enterprise_POS_%26_Concurrency-181C26?style=flat-square" alt="Domain: Enterprise POS and Concurrency" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered_(102_Commits)-11141C?style=flat-square" alt="Solo Engineered: 102 Commits" />
+  <img src="https://img.shields.io/badge/Domain-Enterprise_POS_%26_Concurrency-059669?style=flat-square&labelColor=0F172A" alt="Domain: Enterprise POS and Concurrency" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered_(102_Commits)-1E293B?style=flat-square&labelColor=0F172A" alt="Solo Engineered: 102 Commits" />
 </p>
 
 <img src="./assets/arch-pos-inventory.svg" width="100%" alt="Unified Multi-Outlet POS Concurrency and SHA-256 Audit Architecture Diagram" />
@@ -210,11 +210,11 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://github.com/arudkumaran19/ecommerce-platform">
-    <img src="https://img.shields.io/badge/Repository-ecommerce--platform-0F766E?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/ecommerce-platform" />
+    <img src="https://img.shields.io/badge/Repository-ecommerce--platform-D97706?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/ecommerce-platform" />
   </a>
-  <img src="https://img.shields.io/badge/Domain-Full--Stack_Commerce_%26_Security-181C26?style=flat-square" alt="Domain: Full-Stack Commerce and Security" />
-  <img src="https://img.shields.io/badge/Testing-Pytest_Unit_%2B_Integration-181C26?style=flat-square" alt="Pytest Unit and Integration Suites" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-11141C?style=flat-square" alt="Scope: Solo Engineered" />
+  <img src="https://img.shields.io/badge/Domain-Full--Stack_Commerce_%26_Security-E11D48?style=flat-square&labelColor=0F172A" alt="Domain: Full-Stack Commerce and Security" />
+  <img src="https://img.shields.io/badge/Testing-Pytest_Unit_%2B_Integration-1E293B?style=flat-square&labelColor=0F172A" alt="Pytest Unit and Integration Suites" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square&labelColor=0F172A" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-ecommerce-platform.svg" width="100%" alt="E-Commerce Platform Layered Architecture and Idempotency Flow Diagram" />
@@ -239,10 +239,10 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://github.com/arudkumaran19/lifedrop">
-    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Flifedrop-0F766E?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/lifedrop" />
+    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Flifedrop-E11D48?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/lifedrop" />
   </a>
-  <img src="https://img.shields.io/badge/Domain-Civic_Healthcare_%26_Real--Time-181C26?style=flat-square" alt="Domain: Civic Healthcare and Real-Time" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-11141C?style=flat-square" alt="Scope: Solo Engineered" />
+  <img src="https://img.shields.io/badge/Domain-Civic_Healthcare_%26_Real--Time-0D9488?style=flat-square&labelColor=0F172A" alt="Domain: Civic Healthcare and Real-Time" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square&labelColor=0F172A" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-lifedrop.svg" width="100%" alt="LifeDrop MERN and Socket.IO Real-Time Blood Donor Architecture Diagram" />
@@ -266,11 +266,11 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://github.com/arudkumaran19/erail-lanka">
-    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Ferail--lanka-0F766E?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/erail-lanka" />
+    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Ferail--lanka-D97706?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/erail-lanka" />
   </a>
-  <img src="https://img.shields.io/badge/Domain-Transport_%26_Design_Patterns-181C26?style=flat-square" alt="Domain: Transport and Design Patterns" />
-  <img src="https://img.shields.io/badge/Stack-Java_21_%2B_Spring_Boot_3.2.5-181C26?style=flat-square" alt="Java 21 and Spring Boot 3.2.5" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-11141C?style=flat-square" alt="Scope: Solo Engineered" />
+  <img src="https://img.shields.io/badge/Domain-Transport_%26_Design_Patterns-0284C7?style=flat-square&labelColor=0F172A" alt="Domain: Transport and Design Patterns" />
+  <img src="https://img.shields.io/badge/Stack-Java_21_%2B_Spring_Boot_3.2.5-1E293B?style=flat-square&labelColor=0F172A" alt="Java 21 and Spring Boot 3.2.5" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square&labelColor=0F172A" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-erail-lanka.svg" width="100%" alt="E-Rail Lanka Spring Boot Strategy Pricing and OpenPDF Architecture Diagram" />
@@ -294,11 +294,11 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="https://github.com/arudkumaran19/pedalpower">
-    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Fpedalpower-0F766E?style=flat-square&logo=github&logoColor=white" alt="Repository: arudkumaran19/pedalpower" />
+    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Fpedalpower-059669?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/pedalpower" />
   </a>
-  <img src="https://img.shields.io/badge/Domain-Mobility_%26_Custom_DSA-181C26?style=flat-square" alt="Domain: Mobility and Custom DSA" />
-  <img src="https://img.shields.io/badge/Stack-Java_17_%2B_Spring_Boot_3.4.5-181C26?style=flat-square" alt="Java 17 and Spring Boot 3.4.5" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-11141C?style=flat-square" alt="Scope: Solo Engineered" />
+  <img src="https://img.shields.io/badge/Domain-Mobility_%26_Custom_DSA-2563EB?style=flat-square&labelColor=0F172A" alt="Domain: Mobility and Custom DSA" />
+  <img src="https://img.shields.io/badge/Stack-Java_17_%2B_Spring_Boot_3.4.5-1E293B?style=flat-square&labelColor=0F172A" alt="Java 17 and Spring Boot 3.4.5" />
+  <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square&labelColor=0F172A" alt="Scope: Solo Engineered" />
 </p>
 
 <img src="./assets/arch-pedalpower.svg" width="100%" alt="PedalPower Spring Boot MVC and Custom DSA Architecture Diagram" />
@@ -481,15 +481,15 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 <p>
   <a href="mailto:arudkumaranv@gmail.com?subject=Collaboration%20%2F%20Technical%20Partnership%20Inquiry">
-    <img src="https://img.shields.io/badge/Let's_Collaborate-0F766E?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to collaborate or partner" height="30" />
+    <img src="https://img.shields.io/badge/Let's_Collaborate-D97706?style=flat-square&logo=gmail&logoColor=white" alt="Email arudkumaranv@gmail.com to collaborate or partner" height="30" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
-    <img src="https://img.shields.io/badge/LinkedIn_Executive_Profile-11141C?style=flat-square&logo=linkedin&logoColor=E5E7EB" alt="Connect on LinkedIn" height="30" />
+    <img src="https://img.shields.io/badge/LinkedIn_Executive_Profile-0F766E?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" height="30" />
   </a>
   &nbsp;
   <a href="https://github.com/arudkumaran19?tab=repositories">
-    <img src="https://img.shields.io/badge/Inspect_Source_Codebases-11141C?style=flat-square&logo=github&logoColor=10B981" alt="Browse arudkumaran19 repositories" height="30" />
+    <img src="https://img.shields.io/badge/Inspect_Source_Codebases-1E293B?style=flat-square&logo=github&logoColor=38BDF8" alt="Browse arudkumaran19 repositories" height="30" />
   </a>
 </p>
 
