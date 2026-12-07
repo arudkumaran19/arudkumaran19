@@ -937,14 +937,14 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
         ("ACTIVE DAYS", f"{active_days}d", min(100, round((active_days / 60.0) * 100)), "#FBBF24"),
     ]
 
-    cx, cy, max_r = 214.0, 198.0, 76.0
+    cx, cy, max_r = 214.0, 196.0, 74.0
     rings_svg: list[str] = []
     # Draw outer-to-inner concentric spider-web bands with high-visibility contrast
     band_specs = [
-        (1.00, "#0F172A", "#64748B", "1.5", "0.95", ""),
-        (0.75, "#162038", "#475569", "1.1", "0.75", ' stroke-dasharray="3 2"'),
-        (0.50, "#0F172A", "#475569", "1.1", "0.75", ' stroke-dasharray="3 2"'),
-        (0.25, "#162038", "#475569", "1.0", "0.70", ' stroke-dasharray="2 2"'),
+        (1.00, "#111A2E", "#64748B", "1.6", "0.95", ""),
+        (0.75, "#17223B", "#475569", "1.1", "0.90", ' stroke-dasharray="3 2"'),
+        (0.50, "#111A2E", "#475569", "1.1", "0.90", ' stroke-dasharray="3 2"'),
+        (0.25, "#17223B", "#475569", "1.0", "0.85", ' stroke-dasharray="2 2"'),
     ]
     for frac, band_fill, stroke_col, sw, op, dash_attr in band_specs:
         pts = " ".join(
@@ -959,35 +959,47 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     for i in range(6):
         px, py = _radar_point(cx, cy, max_r, i)
         spokes_svg.append(
-            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#475569" stroke-width="1.1" stroke-opacity="0.85" />'
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#64748B" stroke-width="1.15" stroke-opacity="0.75" />'
         )
 
     data_pts_list: list[tuple[float, float]] = []
+    active_spokes_svg: list[str] = []
     vertices_svg: list[str] = []
     for i, (_, _, pct_val, color) in enumerate(axes):
         r_val = max(8.0, max_r * (max(0, min(100, pct_val)) / 100.0))
         vx, vy = _radar_point(cx, cy, r_val, i)
         data_pts_list.append((vx, vy))
+        active_spokes_svg.append(
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{vx:.1f}" y2="{vy:.1f}" stroke="{color}" stroke-width="1.5" stroke-opacity="0.55" />'
+        )
         vertices_svg.append(
-            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="8.5" fill="{color}" fill-opacity="0.28" />\n'
-            f'      <circle cx="{vx:.1f}" cy="{vy:.1f}" r="4.5" fill="#F8FAFC" stroke="{color}" stroke-width="2.4" />'
+            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="9.0" fill="{color}" fill-opacity="0.30" />\n'
+            f'      <circle cx="{vx:.1f}" cy="{vy:.1f}" r="4.8" fill="#F8FAFC" stroke="{color}" stroke-width="2.5" />'
         )
     data_pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in data_pts_list)
 
-    # Crisp 2-line axis callouts outside the 76px ring
+    # Crisp 2-line axis callouts outside the 74px ring with colored axis dots
     label_specs = [
-        (214, 96, "middle", "COMMITS", f"{commits} · {axes[0][2]}%", "#DDD6FE"),
-        (296, 146, "start", "PULL REQUESTS", f"{prs} · {axes[1][2]}%", "#7DD3FC"),
-        (296, 242, "start", "ISSUES", f"{issues} · {axes[2][2]}%", "#93C5FD"),
-        (214, 290, "middle", "ACTIVE REPOS", f"{repos} · {axes[3][2]}%", "#5EEAD4"),
-        (132, 242, "end", "LANGUAGES", f"{langs}+ · {axes[4][2]}%", "#6EE7B7"),
-        (132, 146, "end", "ACTIVE DAYS", f"{active_days}d · {axes[5][2]}%", "#FDE68A"),
+        (214, 95, "middle", "COMMITS", f"{commits} · {axes[0][2]}%", "#DDD6FE", "#A78BFA"),
+        (296, 146, "start", "PULL REQUESTS", f"{prs} · {axes[1][2]}%", "#7DD3FC", "#38BDF8"),
+        (296, 240, "start", "ISSUES", f"{issues} · {axes[2][2]}%", "#93C5FD", "#60A5FA"),
+        (214, 288, "middle", "ACTIVE REPOS", f"{repos} · {axes[3][2]}%", "#5EEAD4", "#2DD4BF"),
+        (132, 240, "end", "LANGUAGES", f"{langs}+ · {axes[4][2]}%", "#6EE7B7", "#34D399"),
+        (132, 146, "end", "ACTIVE DAYS", f"{active_days}d · {axes[5][2]}%", "#FDE68A", "#FBBF24"),
     ]
-    labels_svg = [
-        f'<text x="{lx}" y="{ly}" text-anchor="{anchor}" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="0.4">{title}</text>\n'
-        f'      <text x="{lx}" y="{ly + 12}" text-anchor="{anchor}" fill="{col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{val}</text>'
-        for lx, ly, anchor, title, val, col in label_specs
-    ]
+    labels_svg: list[str] = []
+    for lx, ly, anchor, title, val, col, dot_col in label_specs:
+        if anchor == "start":
+            dot_x = lx - 7
+        elif anchor == "end":
+            dot_x = lx + 7
+        else:
+            dot_x = lx - (len(title) * 3.1 + 7)
+        labels_svg.append(
+            f'<circle cx="{dot_x:.1f}" cy="{ly - 3}" r="2.8" fill="{dot_col}" />\n'
+            f'      <text x="{lx}" y="{ly}" text-anchor="{anchor}" fill="#F1F5F9" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.4">{title}</text>\n'
+            f'      <text x="{lx}" y="{ly + 12}" text-anchor="{anchor}" fill="{col}" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">{val}</text>'
+        )
 
     # PR merge & Issue resolution bar widths (max 184px inside cards)
     pr_rate = round((merged_prs / prs) * 100) if prs > 0 else 0
@@ -1067,18 +1079,20 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
 
     <!-- Left Panel: Realistic 6-Axis Activity Radar -->
     <rect x="24" y="48" width="386" height="268" rx="12" fill="#0B101D" stroke="#1E293B" stroke-width="1.2" />
-    <circle cx="214" cy="198" r="96" fill="url(#col-radar-glow)" />
+    <circle cx="214" cy="196" r="96" fill="url(#col-radar-glow)" />
     <text x="40" y="70" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.5">
-      6-AXIS DELIVERY RADAR <tspan fill="#64748B">(0-100% SCALE)</tspan>
+      6-AXIS DELIVERY RADAR <tspan fill="#94A3B8">(0-100% SCALE)</tspan>
     </text>
     {''.join(rings_svg)}
     {''.join(spokes_svg)}
-    <circle cx="{cx:.1f}" cy="{cy:.1f}" r="2.2" fill="#64748B" />
-    <text x="218" y="183" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">25</text>
-    <text x="218" y="166" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">50</text>
-    <text x="218" y="149" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">75</text>
-    <text x="218" y="133" fill="#64748B" font-family="ui-monospace, monospace" font-size="7.5">100</text>
-    <polygon points="{data_pts}" fill="url(#col-radar-fill)" stroke="#5EEAD4" stroke-width="2.6" stroke-linejoin="round" filter="url(#radar-glow)" />
+    {''.join(active_spokes_svg)}
+    <circle cx="{cx:.1f}" cy="{cy:.1f}" r="2.8" fill="#CBD5E1" />
+    <polygon points="{data_pts}" fill="url(#col-radar-fill)" stroke="#5EEAD4" stroke-width="2.8" stroke-linejoin="round" filter="url(#radar-glow)" />
+    <polygon points="{data_pts}" fill="none" stroke="#F8FAFC" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round" />
+    <text x="219" y="180" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="7.5" font-weight="600">25</text>
+    <text x="219" y="162" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="7.5" font-weight="600">50</text>
+    <text x="219" y="143" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="7.5" font-weight="600">75</text>
+    <text x="219" y="126" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="7.5" font-weight="700">100</text>
     {''.join(vertices_svg)}
     {''.join(labels_svg)}
 

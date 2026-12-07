@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across 18 active repositories">
   <title>GitHub Executive Overview &amp; Language Composition</title>
-  <desc>Total contributions (862), active repositories (18), pull requests (53), and repository language byte composition.</desc>
+  <desc>Total contributions (863), active repositories (18), pull requests (53), and repository language byte composition.</desc>
   <defs>
     <clipPath id="tel-card-clip">
       <rect x="1" y="1" width="898" height="288" rx="14" />
@@ -40,8 +40,8 @@
     <rect x="24" y="52" width="197" height="100" rx="11" fill="url(#kpi1-bg)" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1.2" />
     <rect x="24" y="52" width="4" height="100" rx="2" fill="#8B5CF6" />
     <text x="40" y="75" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">TOTAL CONTRIBUTIONS</text>
-    <text x="40" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">862</text>
-    <text x="40" y="133" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5">271 Public &#183; 566 Private commits</text>
+    <text x="40" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">863</text>
+    <text x="40" y="133" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5">272 Public &#183; 566 Private commits</text>
 
     <!-- KPI 2: Repositories -->
     <rect x="235" y="52" width="197" height="100" rx="11" fill="url(#kpi2-bg)" stroke="#14B8A6" stroke-opacity="0.4" stroke-width="1.2" />
@@ -71,17 +71,17 @@
     </text>
 
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="40" y="202" width="297" height="12" fill="#3B82F6" /><rect x="337" y="202" width="152" height="12" fill="#10B981" /><rect x="489" y="202" width="138" height="12" fill="#8B5CF6" /><rect x="627" y="202" width="73" height="12" fill="#14B8A6" /><rect x="700" y="202" width="60" height="12" fill="#F59E0B" /><rect x="760" y="202" width="51" height="12" fill="#06B6D4" /><rect x="811" y="202" width="25" height="12" fill="#FB7185" /><rect x="836" y="202" width="24" height="12" fill="#A78BFA" />
+      <rect x="40" y="202" width="293" height="12" fill="#3B82F6" /><rect x="333" y="202" width="163" height="12" fill="#10B981" /><rect x="496" y="202" width="136" height="12" fill="#8B5CF6" /><rect x="632" y="202" width="72" height="12" fill="#14B8A6" /><rect x="704" y="202" width="59" height="12" fill="#F59E0B" /><rect x="763" y="202" width="50" height="12" fill="#06B6D4" /><rect x="813" y="202" width="24" height="12" fill="#FB7185" /><rect x="837" y="202" width="23" height="12" fill="#A78BFA" />
     </g>
 
     <g font-family="ui-monospace, monospace" font-size="10">
       <circle cx="44.0" cy="232" r="4" fill="#3B82F6" />
-      <text x="54.0" y="236" fill="#E2E8F0">TypeScript <tspan fill="#64748B">36.2%</tspan></text>      <circle cx="176.6" cy="232" r="4" fill="#10B981" />
-      <text x="186.6" y="236" fill="#E2E8F0">Python <tspan fill="#64748B">18.5%</tspan></text>      <circle cx="285.1" cy="232" r="4" fill="#8B5CF6" />
-      <text x="295.1" y="236" fill="#E2E8F0">C# <tspan fill="#64748B">16.9%</tspan></text>      <circle cx="369.7" cy="232" r="4" fill="#14B8A6" />
-      <text x="379.7" y="236" fill="#E2E8F0">Dart <tspan fill="#64748B">8.9%</tspan></text>      <circle cx="460.3" cy="232" r="4" fill="#F59E0B" />
-      <text x="470.3" y="236" fill="#E2E8F0">Jupyter <tspan fill="#64748B">7.3%</tspan></text>      <circle cx="568.9" cy="232" r="4" fill="#06B6D4" />
-      <text x="578.9" y="236" fill="#E2E8F0">CSS/HTML <tspan fill="#64748B">6.2%</tspan></text>      <circle cx="683.4" cy="232" r="4" fill="#FB7185" />
+      <text x="54.0" y="236" fill="#E2E8F0">TypeScript <tspan fill="#64748B">35.7%</tspan></text>      <circle cx="176.6" cy="232" r="4" fill="#10B981" />
+      <text x="186.6" y="236" fill="#E2E8F0">Python <tspan fill="#64748B">19.9%</tspan></text>      <circle cx="285.1" cy="232" r="4" fill="#8B5CF6" />
+      <text x="295.1" y="236" fill="#E2E8F0">C# <tspan fill="#64748B">16.5%</tspan></text>      <circle cx="369.7" cy="232" r="4" fill="#14B8A6" />
+      <text x="379.7" y="236" fill="#E2E8F0">Dart <tspan fill="#64748B">8.7%</tspan></text>      <circle cx="460.3" cy="232" r="4" fill="#F59E0B" />
+      <text x="470.3" y="236" fill="#E2E8F0">Jupyter <tspan fill="#64748B">7.2%</tspan></text>      <circle cx="568.9" cy="232" r="4" fill="#06B6D4" />
+      <text x="578.9" y="236" fill="#E2E8F0">CSS/HTML <tspan fill="#64748B">6.1%</tspan></text>      <circle cx="683.4" cy="232" r="4" fill="#FB7185" />
       <text x="693.4" y="236" fill="#E2E8F0">Java <tspan fill="#64748B">3.0%</tspan></text>      <circle cx="774.0" cy="232" r="4" fill="#A78BFA" />
       <text x="784.0" y="236" fill="#E2E8F0">JS/Rust <tspan fill="#64748B">2.9%</tspan></text>
     </g>
