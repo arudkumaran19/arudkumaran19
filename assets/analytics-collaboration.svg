@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 348" width="100%" role="img" aria-label="Engineering Activity Radar and Pull Requests, Issues, and Reviews Breakdown">
   <title>Engineering Activity Radar &amp; PR / Issue Collaboration Breakdown</title>
-  <desc>6-axis GitHub activity radar (792 commits, 55 pull requests, 31 issues, 18 active repos, 8 languages, 43 active days) with PR merge and issue resolution metrics.</desc>
+  <desc>6-axis GitHub activity radar (793 commits, 55 pull requests, 31 issues, 18 active repos, 8 languages, 43 active days) with PR merge and issue resolution metrics.</desc>
   <defs>
     <clipPath id="col-clip">
       <rect x="1" y="1" width="898" height="346" rx="12" />
@@ -83,7 +83,7 @@
     <rect x="167" y="80" width="100" height="31" rx="6" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1" />
       <rect x="170" y="85" width="2.5" height="21" rx="1.25" fill="#A78BFA" />
       <text x="178" y="92" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4">COMMITS</text>
-      <text x="178" y="104.5" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="10" font-weight="700">792 · 79%</text><rect x="294" y="131" width="106" height="31" rx="6" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1" />
+      <text x="178" y="104.5" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="10" font-weight="700">793 · 79%</text><rect x="294" y="131" width="106" height="31" rx="6" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1" />
       <rect x="297" y="136" width="2.5" height="21" rx="1.25" fill="#38BDF8" />
       <text x="305" y="143" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4">PULL REQUESTS</text>
       <text x="305" y="155.5" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="10" font-weight="700">55 · 92%</text><rect x="294" y="224" width="106" height="31" rx="6" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1" />
@@ -126,8 +126,8 @@
     <rect x="429" y="157" width="3" height="64" rx="1.5" fill="#14B8A6" />
     <text x="443" y="166" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.5">VERIFIED COMMITS</text>
     <text x="628" y="166" text-anchor="end" fill="#2DD4BF" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">65% PRIVATE</text>
-    <text x="443" y="195" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">792</text>
-    <text x="628" y="194" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8.8">274 Public &#183; 518 Private</text>
+    <text x="443" y="195" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">793</text>
+    <text x="628" y="194" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8.8">275 Public &#183; 518 Private</text>
     <rect x="443" y="211" width="184" height="5" rx="2.5" fill="#090E1A" />
     <rect x="443" y="211" width="120" height="5" rx="2.5" fill="#14B8A6" />
 
@@ -144,7 +144,7 @@
     <!-- Bottom Right: Contribution Mix Bar -->
     <rect x="426" y="242" width="450" height="74" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.1" />
     <text x="442" y="263" fill="#F1F5F9" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">
-      ENGINEERING ACTIVITY MIX <tspan fill="#64748B">(889 VERIFIED EVENTS)</tspan>
+      ENGINEERING ACTIVITY MIX <tspan fill="#64748B">(890 VERIFIED EVENTS)</tspan>
     </text>
     <g clip-path="url(#mix-bar-clip)">
       <rect x="442" y="276" width="372" height="10" fill="#8B5CF6" />

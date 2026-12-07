@@ -46,7 +46,7 @@
       <rect x="311.0" y="160" width="21" height="12" rx="3" fill="#6366F1" fill-opacity="1" />
       <text x="321.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Oct</text><text x="358.5" y="123" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">278</text>
       <rect x="348.0" y="128" width="21" height="44" rx="3" fill="#6366F1" fill-opacity="1" />
-      <text x="358.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">469</text>
+      <text x="358.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">470</text>
       <rect x="385.0" y="98" width="21" height="74" rx="3" fill="#14B8A6" fill-opacity="1" />
       <text x="395.5" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">Dec</text>
 
@@ -56,7 +56,7 @@
     <text x="476" y="85" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Mon</text>
       <rect x="516" y="76" width="296" height="10" rx="5" fill="#090D16" />
       <rect x="516" y="76" width="58" height="10" rx="5" fill="#3B82F6" />
-      <text x="858" y="85" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">109</text><text x="476" y="102" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
+      <text x="858" y="85" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">110</text><text x="476" y="102" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
       <rect x="516" y="93" width="296" height="10" rx="5" fill="#090D16" />
       <rect x="516" y="93" width="15" height="10" rx="5" fill="#3B82F6" />
       <text x="858" y="102" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">29</text><text x="476" y="119" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Wed</text>
