@@ -80,6 +80,16 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 > Production-grade software and AI systems engineered for reliability, concurrency safety, and real-world impact. Expand any technical drawer for schema design, locking behavior, and API internals.
 
+<div align="center">
+  <a href="https://github.com/arudkumaran19/arudkumaran19/releases/download/v1.0-showcase/brag.mp4">
+    <img src="./assets/featured-projects-showcase.webp" width="100%" alt="Featured Projects Showcase Reel (Public and Private Systems) — Click for 1080p Video with Audio" />
+  </a>
+  <br />
+  <a href="https://github.com/arudkumaran19/arudkumaran19/releases/download/v1.0-showcase/brag.mp4">
+    <img src="https://img.shields.io/badge/Watch_1080p_Showcase_With_Audio-8B5CF6?style=flat-square&logo=youtube&logoColor=white" alt="Watch 1080p Featured Projects Video with Audio" height="26" />
+  </a>
+</div>
+
 <br />
 
 ### 1. Aserona Platform: AI-Powered Healthcare Supply Coordination
