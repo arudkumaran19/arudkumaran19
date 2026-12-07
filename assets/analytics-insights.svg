@@ -52,7 +52,7 @@
       <rect x="311.0" y="160" width="21" height="12" rx="3" fill="#38BDF8" fill-opacity="0.78" />
       <text x="321.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Oct</text><text x="358.5" y="124" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">278</text>
       <rect x="348.0" y="129" width="21" height="43" rx="3" fill="#38BDF8" fill-opacity="0.78" />
-      <text x="358.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">474</text>
+      <text x="358.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">475</text>
       <rect x="385.0" y="98" width="21" height="74" rx="3" fill="#10B981" fill-opacity="1" />
       <text x="395.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Dec</text>
 
@@ -61,8 +61,8 @@
     <text x="476" y="66" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Weekly Activity Distribution (Mon-Sun UTC)</text>
     <text x="476" y="85" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Mon</text>
       <rect x="516" y="76" width="296" height="10" rx="5" fill="#1B253A" stroke="#2D3B55" stroke-width="0.7" />
-      <rect x="516" y="76" width="60" height="10" rx="5" fill="#38BDF8" fill-opacity="0.82" />
-      <text x="858" y="85" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="600">114</text><text x="476" y="102" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
+      <rect x="516" y="76" width="61" height="10" rx="5" fill="#38BDF8" fill-opacity="0.82" />
+      <text x="858" y="85" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="600">115</text><text x="476" y="102" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
       <rect x="516" y="93" width="296" height="10" rx="5" fill="#1B253A" stroke="#2D3B55" stroke-width="0.7" />
       <rect x="516" y="93" width="15" height="10" rx="5" fill="#38BDF8" fill-opacity="0.82" />
       <text x="858" y="102" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="600">29</text><text x="476" y="119" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Wed</text>
