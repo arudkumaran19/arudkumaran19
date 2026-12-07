@@ -86,7 +86,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
   </a>
   <br />
   <a href="https://github.com/arudkumaran19/arudkumaran19/releases/download/v1.0-showcase/brag.mp4">
-    <img src="https://img.shields.io/badge/Watch_1080p_Showcase_With_Audio-8B5CF6?style=flat-square&logo=youtube&logoColor=white" alt="Watch 1080p Featured Projects Video with Audio" height="26" />
+    <img src="https://img.shields.io/badge/Watch_1080p_Pitch_%26_Showcase_With_Audio-D97706?style=flat-square&logo=youtube&logoColor=white" alt="Watch 1080p Engineering Pitch and Featured Projects Video with Audio" height="26" />
   </a>
 </div>
 
