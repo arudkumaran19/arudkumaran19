@@ -16,7 +16,7 @@
     <rect x="632" y="15" width="244" height="22" rx="6" fill="#11141C" stroke="#1F2533" stroke-width="1" />
     <circle cx="646" cy="26" r="3" fill="#10B981" />
     <text x="656" y="29.5" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">
-      43 Active Days &#183; 20.3 avg/day
+      43 Active Days &#183; 20.4 avg/day
     </text>
 
     <!-- Left Card: Monthly Momentum -->
@@ -42,7 +42,7 @@
       <rect x="311.0" y="160" width="21" height="12" rx="3" fill="#2A3346" fill-opacity="1" />
       <text x="321.5" y="188" text-anchor="middle" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">Oct</text><text x="358.5" y="124" text-anchor="middle" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">278</text>
       <rect x="348.0" y="129" width="21" height="43" rx="3" fill="#2A3346" fill-opacity="1" />
-      <text x="358.5" y="188" text-anchor="middle" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">473</text>
+      <text x="358.5" y="188" text-anchor="middle" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">474</text>
       <rect x="385.0" y="98" width="21" height="74" rx="3" fill="#10B981" fill-opacity="1" />
       <text x="395.5" y="188" text-anchor="middle" fill="#6B7280" font-family="ui-monospace, monospace" font-size="9.5">Dec</text>
 
@@ -52,7 +52,7 @@
     <text x="476" y="85" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Mon</text>
       <rect x="516" y="76" width="296" height="10" rx="5" fill="#0B0D12" />
       <rect x="516" y="76" width="60" height="10" rx="5" fill="#323D54" />
-      <text x="858" y="85" text-anchor="end" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10" font-weight="600">113</text><text x="476" y="102" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
+      <text x="858" y="85" text-anchor="end" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10" font-weight="600">114</text><text x="476" y="102" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
       <rect x="516" y="93" width="296" height="10" rx="5" fill="#0B0D12" />
       <rect x="516" y="93" width="15" height="10" rx="5" fill="#323D54" />
       <text x="858" y="102" text-anchor="end" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="10" font-weight="600">29</text><text x="476" y="119" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Wed</text>
@@ -77,7 +77,7 @@
     <text x="40" y="222" fill="#9CA3AF" font-family="ui-monospace, monospace" font-size="9.5">
       Peak Day: <tspan fill="#34D399" font-weight="600">Sunday (64% share)</tspan>
       <tspan fill="#374151" dx="12">&#183;</tspan>
-      <tspan fill="#E5E7EB" dx="12">Dec Velocity: +70% Mo/Mo</tspan>
+      <tspan fill="#E5E7EB" dx="12">Dec Velocity: +71% Mo/Mo</tspan>
       <tspan fill="#374151" dx="12">&#183;</tspan>
       <tspan fill="#9CA3AF" dx="12">Private Scope: 66% &#183; Weekend: 69%</tspan>
     </text>
