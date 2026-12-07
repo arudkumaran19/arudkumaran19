@@ -929,37 +929,37 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
 
     # Transparent normalization against documented benchmarks (0..100%)
     axes = [
-        ("COMMITS", f"{commits}", min(100, round((commits / 600.0) * 100)), "#8B5CF6"),
-        ("PULL REQUESTS", f"{prs}", min(100, round((prs / 60.0) * 100)), "#A78BFA"),
-        ("ISSUES", f"{issues}", min(100, round((issues / 35.0) * 100)), "#3B82F6"),
-        ("ACTIVE REPOS", f"{repos}", min(100, round((repos / 20.0) * 100)), "#14B8A6"),
-        ("LANGUAGES", f"{langs}+", min(100, round((langs / 8.0) * 100)), "#10B981"),
-        ("ACTIVE DAYS", f"{active_days}d", min(100, round((active_days / 60.0) * 100)), "#F59E0B"),
+        ("COMMITS", f"{commits}", min(100, round((commits / 1000.0) * 100)), "#A78BFA"),
+        ("PULL REQUESTS", f"{prs}", min(100, round((prs / 60.0) * 100)), "#38BDF8"),
+        ("ISSUES", f"{issues}", min(100, round((issues / 35.0) * 100)), "#60A5FA"),
+        ("ACTIVE REPOS", f"{repos}", min(100, round((repos / 20.0) * 100)), "#2DD4BF"),
+        ("LANGUAGES", f"{langs}+", min(100, round((langs / 8.0) * 100)), "#34D399"),
+        ("ACTIVE DAYS", f"{active_days}d", min(100, round((active_days / 60.0) * 100)), "#FBBF24"),
     ]
 
-    cx, cy, max_r = 214.0, 198.0, 68.0
+    cx, cy, max_r = 214.0, 198.0, 76.0
     rings_svg: list[str] = []
-    # Draw outer-to-inner concentric spider-web bands for depth
+    # Draw outer-to-inner concentric spider-web bands with high-visibility contrast
     band_specs = [
-        (1.00, "#0F172A", "0.95", ""),
-        (0.75, "#131D33", "0.55", ' stroke-dasharray="3 2"'),
-        (0.50, "#0F172A", "0.55", ' stroke-dasharray="3 2"'),
-        (0.25, "#131D33", "0.55", ' stroke-dasharray="2 2"'),
+        (1.00, "#0F172A", "#64748B", "1.5", "0.95", ""),
+        (0.75, "#162038", "#475569", "1.1", "0.75", ' stroke-dasharray="3 2"'),
+        (0.50, "#0F172A", "#475569", "1.1", "0.75", ' stroke-dasharray="3 2"'),
+        (0.25, "#162038", "#475569", "1.0", "0.70", ' stroke-dasharray="2 2"'),
     ]
-    for frac, band_fill, op, dash_attr in band_specs:
+    for frac, band_fill, stroke_col, sw, op, dash_attr in band_specs:
         pts = " ".join(
             f"{_radar_point(cx, cy, max_r * frac, i)[0]:.1f},{_radar_point(cx, cy, max_r * frac, i)[1]:.1f}"
             for i in range(6)
         )
         rings_svg.append(
-            f'<polygon points="{pts}" fill="{band_fill}" stroke="#334155" stroke-width="1" stroke-opacity="{op}"{dash_attr} />'
+            f'<polygon points="{pts}" fill="{band_fill}" stroke="{stroke_col}" stroke-width="{sw}" stroke-opacity="{op}"{dash_attr} />'
         )
 
     spokes_svg: list[str] = []
     for i in range(6):
         px, py = _radar_point(cx, cy, max_r, i)
         spokes_svg.append(
-            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#334155" stroke-width="1" stroke-opacity="0.7" />'
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="#475569" stroke-width="1.1" stroke-opacity="0.85" />'
         )
 
     data_pts_list: list[tuple[float, float]] = []
@@ -969,23 +969,23 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
         vx, vy = _radar_point(cx, cy, r_val, i)
         data_pts_list.append((vx, vy))
         vertices_svg.append(
-            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="7" fill="{color}" fill-opacity="0.22" />\n'
-            f'      <circle cx="{vx:.1f}" cy="{vy:.1f}" r="4" fill="#090D16" stroke="{color}" stroke-width="2.2" />'
+            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="8.5" fill="{color}" fill-opacity="0.28" />\n'
+            f'      <circle cx="{vx:.1f}" cy="{vy:.1f}" r="4.5" fill="#F8FAFC" stroke="{color}" stroke-width="2.4" />'
         )
     data_pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in data_pts_list)
 
-    # Distinctive 2-line axis callouts: Axis Name + Exact Value / Benchmark %
+    # Crisp 2-line axis callouts outside the 76px ring
     label_specs = [
-        (214, 102, "middle", "COMMITS", f"{commits} · {axes[0][2]}%", "#C4B5FD"),
-        (292, 148, "start", "PULL REQUESTS", f"{prs} · {axes[1][2]}%", "#DDD6FE"),
-        (292, 240, "start", "ISSUES", f"{issues} · {axes[2][2]}%", "#93C5FD"),
-        (214, 286, "middle", "ACTIVE REPOS", f"{repos} · {axes[3][2]}%", "#5EEAD4"),
-        (136, 240, "end", "LANGUAGES", f"{langs}+ · {axes[4][2]}%", "#6EE7B7"),
-        (136, 148, "end", "ACTIVE DAYS", f"{active_days}d · {axes[5][2]}%", "#FCD34D"),
+        (214, 96, "middle", "COMMITS", f"{commits} · {axes[0][2]}%", "#DDD6FE"),
+        (296, 146, "start", "PULL REQUESTS", f"{prs} · {axes[1][2]}%", "#7DD3FC"),
+        (296, 242, "start", "ISSUES", f"{issues} · {axes[2][2]}%", "#93C5FD"),
+        (214, 290, "middle", "ACTIVE REPOS", f"{repos} · {axes[3][2]}%", "#5EEAD4"),
+        (132, 242, "end", "LANGUAGES", f"{langs}+ · {axes[4][2]}%", "#6EE7B7"),
+        (132, 146, "end", "ACTIVE DAYS", f"{active_days}d · {axes[5][2]}%", "#FDE68A"),
     ]
     labels_svg = [
-        f'<text x="{lx}" y="{ly}" text-anchor="{anchor}" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" letter-spacing="0.4">{title}</text>\n'
-        f'      <text x="{lx}" y="{ly + 12}" text-anchor="{anchor}" fill="{col}" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">{val}</text>'
+        f'<text x="{lx}" y="{ly}" text-anchor="{anchor}" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="0.4">{title}</text>\n'
+        f'      <text x="{lx}" y="{ly + 12}" text-anchor="{anchor}" fill="{col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{val}</text>'
         for lx, ly, anchor, title, val, col in label_specs
     ]
 
@@ -1078,7 +1078,7 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     <text x="218" y="166" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">50</text>
     <text x="218" y="149" fill="#475569" font-family="ui-monospace, monospace" font-size="7.5">75</text>
     <text x="218" y="133" fill="#64748B" font-family="ui-monospace, monospace" font-size="7.5">100</text>
-    <polygon points="{data_pts}" fill="url(#col-radar-fill)" stroke="#2DD4BF" stroke-width="2.2" stroke-linejoin="round" filter="url(#radar-glow)" />
+    <polygon points="{data_pts}" fill="url(#col-radar-fill)" stroke="#5EEAD4" stroke-width="2.6" stroke-linejoin="round" filter="url(#radar-glow)" />
     {''.join(vertices_svg)}
     {''.join(labels_svg)}
 
@@ -1140,7 +1140,7 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     </g>
 
     <text x="24" y="335" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
-      Normalized 6-axis radar (Commits/600, PRs/60, Issues/35, Repos/20, Langs/8, ActiveDays/60) with verified repo-level Issue &amp; PR totals.
+      Normalized 6-axis radar (Commits/1000, PRs/60, Issues/35, Repos/20, Langs/8, ActiveDays/60) with verified repo-level Issue &amp; PR totals.
     </text>
   </g>
   <rect x="1" y="1" width="898" height="346" rx="14" fill="none" stroke="#1E293B" stroke-width="1.3" />
