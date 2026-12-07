@@ -139,6 +139,10 @@ class AnalyticsTests(unittest.TestCase):
         self.assertEqual(metrics["fork_or_archived"], 2)
         self.assertEqual(metrics["total_stars"], 3)
         self.assertEqual(metrics["total_forks"], 1)
+        # Deduplicated verified commits: 30 public + (20 restricted - 1 private PR - 0 private issues) = 49
+        self.assertEqual(metrics["private_commits"], 19)
+        self.assertEqual(metrics["verified_commits"], 49)
+        self.assertEqual(metrics["total_contributions"], 50)
         lang_labels = {seg["label"] for seg in metrics["lang_segments"]}
         self.assertNotIn("Ruby", lang_labels)
         self.assertNotIn("Go", lang_labels)

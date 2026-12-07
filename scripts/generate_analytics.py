@@ -373,6 +373,8 @@ def compute_metrics(user: dict[str, Any], now_utc: datetime | None = None) -> di
     repo_closed_issues = sum(int((r.get("closedIssues") or {}).get("totalCount") or 0) for r in active_repos)
     repo_prs = sum(int((r.get("pullRequests") or {}).get("totalCount") or 0) for r in active_repos)
     repo_merged_prs = sum(int((r.get("mergedPRs") or {}).get("totalCount") or 0) for r in active_repos)
+    private_repo_prs = sum(int((r.get("pullRequests") or {}).get("totalCount") or 0) for r in private_repos)
+    private_repo_issues = sum(int((r.get("issues") or {}).get("totalCount") or 0) for r in private_repos)
 
     contrib = user["contributionsCollection"]
     cal = contrib["contributionCalendar"]
@@ -471,6 +473,9 @@ def compute_metrics(user: dict[str, Any], now_utc: datetime | None = None) -> di
     total_cal = max(1, int(cal["totalContributions"]))
     private_count = int(contrib.get("restrictedContributionsCount") or 0)
     public_commits = int(contrib.get("totalCommitContributions") or 0)
+    # restrictedContributionsCount bundles private commits, PRs, and issues; subtract private PRs/issues to avoid double-counting.
+    private_commits = max(0, private_count - private_repo_prs - private_repo_issues)
+    verified_commits = public_commits + private_commits
 
     mom_label = "ACTIVE BUILD CADENCE"
     non_zero_months = [(ym, v) for ym, v in active_months if v > 0]
@@ -511,6 +516,8 @@ def compute_metrics(user: dict[str, Any], now_utc: datetime | None = None) -> di
         "auth_scope": auth_scope,
         "total_contributions": int(cal["totalContributions"]),
         "public_commits": public_commits,
+        "private_commits": private_commits,
+        "verified_commits": verified_commits,
         "private_contributions": private_count,
         "total_repos": len(active_repos),
         "public_repos": len(public_repos),
@@ -582,7 +589,7 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
         lx += w_est + extra_gap
 
     scope_sub = (
-        f'{m["public_commits"]} Public &#183; {m["private_contributions"]} Private commits'
+        f'{m["public_commits"]} Public &#183; {m["private_contributions"]} Private contribs'
         if m["private_contributions"] > 0
         else f'{m["public_commits"]} Public commits (public scope)'
     )
@@ -922,7 +929,8 @@ def _radar_point(cx: float, cy: float, radius: float, idx: int, total_axes: int 
 
 def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     """Render assets/analytics-collaboration.svg (900x348): Realistic 6-axis activity radar + PR/Issues breakdown."""
-    commits = m["public_commits"] + m["private_contributions"]
+    priv_c = m.get("private_commits", m["private_contributions"])
+    commits = m.get("verified_commits", m["public_commits"] + priv_c)
     prs = m["pull_requests"]
     merged_prs = m.get("merged_prs", 0)
     issues = m["issues"]
@@ -1020,16 +1028,16 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     pr_bar_w = max(8 if merged_prs > 0 else 0, round((pr_rate / 100.0) * 184))
     iss_rate = round((closed_issues / issues) * 100) if issues > 0 else 0
     iss_bar_w = max(8 if closed_issues > 0 else 0, round((iss_rate / 100.0) * 184))
-    priv_c_rate = round((m["private_contributions"] / max(1, commits)) * 100)
-    priv_c_bar_w = max(8 if m["private_contributions"] > 0 else 0, round((priv_c_rate / 100.0) * 184))
+    priv_c_rate = round((priv_c / max(1, commits)) * 100)
+    priv_c_bar_w = max(8 if priv_c > 0 else 0, round((priv_c_rate / 100.0) * 184))
     pub_r_rate = round((m["public_repos"] / max(1, repos)) * 100)
     pub_r_bar_w = max(8 if m["public_repos"] > 0 else 0, round((pub_r_rate / 100.0) * 184))
 
     commit_title = "COMMITS &amp; REVIEWS" if reviews > 0 else "VERIFIED COMMITS"
     commit_sub = (
-        f'{m["public_commits"]} Pub &#183; {m["private_contributions"]} Priv &#183; {reviews} Rev'
+        f'{m["public_commits"]} Pub &#183; {priv_c} Priv &#183; {reviews} Rev'
         if reviews > 0
-        else f'{m["public_commits"]} Public &#183; {m["private_contributions"]} Private'
+        else f'{m["public_commits"]} Public &#183; {priv_c} Private'
     )
 
     # Contribution Mix bar (Commits, PRs, Issues, Repos Created)
