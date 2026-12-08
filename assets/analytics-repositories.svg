@@ -25,7 +25,7 @@
     </text>
     <rect x="640" y="15" width="236" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
     <circle cx="653" cy="26" r="3.2" fill="#10B981" />
-    <text x="663" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">NON-FORK &#183; 2026-12-07 UTC</text>
+    <text x="663" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">NON-FORK &#183; 2026-12-08 UTC</text>
 
     <!-- Left Panel: Creation Growth & Portfolio Breakdown -->
     <rect x="24" y="46" width="286" height="196" rx="10" fill="url(#rep-card-bg)" stroke="#334155" stroke-width="1.15" />
@@ -34,7 +34,7 @@
       Active: <tspan fill="#F8FAFC" font-weight="700">18</tspan> (13 Pub / 5 Priv)
     </text>
     <text x="40" y="105" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10">
-      PRs: <tspan fill="#34D399" font-weight="700">58</tspan> (52 merged) &#183; New: <tspan fill="#FDE68A" font-weight="700">11</tspan>
+      PRs: <tspan fill="#34D399" font-weight="700">60</tspan> (54 merged) &#183; New: <tspan fill="#FDE68A" font-weight="700">11</tspan>
     </text>
     <line x1="40" y1="192" x2="294" y2="192" stroke="#334155" stroke-width="1.1" />
     <text x="60" y="180" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1</text>
