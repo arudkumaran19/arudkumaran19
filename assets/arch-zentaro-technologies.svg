@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="100%" role="img" aria-label="Zentaro Technologies Enterprise 3D Web, SEO Engine, and SQLite Insights CMS Architecture">
+  <defs>
+    <linearGradient id="zt-top-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3457D5" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <pattern id="zt-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+    <marker id="zt-arr-cobalt" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1.5 L6.5 4 L1 6.5 Z" fill="#60A5FA" />
+    </marker>
+    <marker id="zt-arr-gold" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1.5 L6.5 4 L1 6.5 Z" fill="#FBBF24" />
+    </marker>
+    <clipPath id="zt-arch-clip">
+      <rect x="1" y="1" width="898" height="226" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#zt-arch-clip)">
+    <rect x="1" y="1" width="898" height="226" fill="#0A0F1D" />
+    <rect x="1" y="74" width="898" height="153" fill="url(#zt-grid)" />
+    <rect x="1" y="1" width="898" height="3" fill="url(#zt-top-bar)" />
+
+    <!-- Header -->
+    <g transform="translate(22, 15)">
+      <rect x="0" y="0" width="44" height="44" rx="10" fill="#131B2E" stroke="#3B82F6" stroke-opacity="0.7" stroke-width="1.2" />
+      <polygon points="22,9.5 32.5,15.5 32.5,28.5 22,34.5 11.5,28.5 11.5,15.5" fill="#0F172A" stroke="#60A5FA" stroke-width="1.6" stroke-linejoin="round" />
+      <path d="M11.5 15.5 L22 21.5 L32.5 15.5 M22 21.5 V34.5" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-linejoin="round" />
+      <circle cx="22" cy="21.5" r="2.2" fill="#F8FAFC" />
+    </g>
+    <text x="80" y="33" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">
+      Zentaro Technologies: Enterprise 3D Web Platform &amp; Insights CMS
+    </text>
+    <text x="80" y="52" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      <tspan fill="#60A5FA" font-weight="600">ENTERPRISE WEB + 3D</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#FBBF24" font-weight="600">REACT 19 + R3F + EXPRESS 5</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#CBD5E1">167 Commits &#183; SEO/AEO/GEO &amp; node:sqlite CMS</tspan>
+    </text>
+    <line x1="20" y1="74" x2="880" y2="74" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Directional Connectors -->
+    <g fill="none" stroke-width="1.5">
+      <path d="M214 147 H240" stroke="#60A5FA" stroke-opacity="0.9" marker-end="url(#zt-arr-cobalt)" />
+      <path d="M448 147 H474" stroke="#FBBF24" stroke-opacity="0.9" marker-end="url(#zt-arr-gold)" />
+      <path d="M668 147 H694" stroke="#60A5FA" stroke-opacity="0.9" marker-end="url(#zt-arr-cobalt)" />
+    </g>
+
+    <!-- 4-Column Pipeline -->
+    <rect x="24" y="90" width="190" height="114" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1.2" />
+    <line x1="32" y1="90" x2="206" y2="90" stroke="#60A5FA" stroke-width="2" />
+    <text x="119" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">3D &amp; Motion Surfaces</text>
+    <text x="119" y="139" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5">React 19 &#183; R3F &#183; Three.js</text>
+    <text x="119" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">GSAP · Framer · Diagrams</text>
+    <text x="119" y="182" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Reduced-Motion Safe UI</text>
+
+    <rect x="242" y="90" width="206" height="114" rx="8" fill="#172036" stroke="#3B82F6" stroke-width="1.4" />
+    <line x1="251" y1="90" x2="439" y2="90" stroke="#60A5FA" stroke-width="2.5" />
+    <text x="345" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Express 5 CMS API</text>
+    <text x="345" y="139" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5">scrypt + HttpOnly Auth</text>
+    <text x="345" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">TipTap Studio &amp; Revisions</text>
+    <text x="345" y="182" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="10">XSS Sanitize &#183; Magic Uploads</text>
+
+    <rect x="476" y="90" width="192" height="114" rx="8" fill="#172036" stroke="#D97706" stroke-width="1.4" />
+    <line x1="485" y1="90" x2="659" y2="90" stroke="#FBBF24" stroke-width="2.5" />
+    <text x="572" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">SEO / AEO / GEO Engine</text>
+    <text x="572" y="139" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="10.5">SSR JSON-LD Graphs</text>
+    <text x="572" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Canonical · OG Overrides</text>
+    <text x="572" y="182" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="10">IndexNow &#183; Crawler Tests</text>
+
+    <rect x="696" y="90" width="180" height="114" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1.2" />
+    <line x1="704" y1="90" x2="868" y2="90" stroke="#60A5FA" stroke-width="2" />
+    <text x="786" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Node Native SQLite</text>
+    <text x="786" y="139" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5">node:sqlite Store</text>
+    <text x="786" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Articles · Authors · Leads</text>
+    <text x="786" y="182" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">node --test API Verified</text>
+  </g>
+  <rect x="1" y="1" width="898" height="226" rx="12" fill="none" stroke="#334155" stroke-width="1.2" />
+</svg>
