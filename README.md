@@ -350,6 +350,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
           <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV, Scikit-learn" height="28" />
         </a>
         <img src="https://img.shields.io/badge/LangGraph-1E293B?style=flat-square&logo=langchain&logoColor=A78BFA" alt="LangGraph" height="28" />
+        <img src="https://img.shields.io/badge/Google_ADK_%2F_Gemini-1E293B?style=flat-square&logo=googlegemini&logoColor=38BDF8" alt="Google ADK and Gemini" height="28" />
         <img src="https://img.shields.io/badge/RAG_Pipelines-1E293B?style=flat-square&logo=databricks&logoColor=2DD4BF" alt="RAG Pipelines" height="28" />
         <img src="https://img.shields.io/badge/Pandas_%2F_NumPy-1E293B?style=flat-square&logo=pandas&logoColor=60A5FA" alt="Pandas and NumPy" height="28" />
         <img src="https://img.shields.io/badge/Pydantic_v2-1E293B?style=flat-square&logo=pydantic&logoColor=38BDF8" alt="Pydantic v2" height="28" />
@@ -359,7 +360,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       <td><strong>03 &middot; Backends &amp; Real-Time</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js" height="28" />
+          <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express,nodejs&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js, Node.js" height="28" />
         </a>
         <img src="https://img.shields.io/badge/Axum_%2F_Tokio-1E293B?style=flat-square&logo=rust&logoColor=F59E0B" alt="Rust Axum and Tokio" height="28" />
         <img src="https://img.shields.io/badge/SQLAlchemy_%2F_Flyway-1E293B?style=flat-square&logo=sqlalchemy&logoColor=FCD34D" alt="SQLAlchemy and Flyway" height="28" />
@@ -372,6 +373,8 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="28" />
         </a>
+        <img src="https://img.shields.io/badge/Three.js_%2F_R3F-1E293B?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="Three.js and React Three Fiber" height="28" />
+        <img src="https://img.shields.io/badge/GSAP_%2F_Motion-1E293B?style=flat-square&logo=greensock&logoColor=34D399" alt="GSAP and Framer Motion" height="28" />
         <img src="https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square&logo=thymeleaf&logoColor=34D399" alt="Thymeleaf" height="28" />
       </td>
     </tr>
@@ -379,10 +382,10 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       <td><strong>05 &middot; Persistence &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&theme=dark" alt="PostgreSQL, MongoDB, Supabase" height="28" />
+          <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,sqlite&theme=dark" alt="PostgreSQL, MongoDB, Supabase, SQLite" height="28" />
         </a>
         <img src="https://img.shields.io/badge/MS_SQL_Server-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=F59E0B" alt="Microsoft SQL Server" height="28" />
-        <img src="https://img.shields.io/badge/Argon2id_%2F_RLS_%2F_SHA--256-1E293B?style=flat-square&logo=letsencrypt&logoColor=34D399" alt="Argon2id, PostgreSQL RLS, and SHA-256" height="28" />
+        <img src="https://img.shields.io/badge/Argon2id_%2F_RLS_%2F_SHA--256_%2F_MFA-1E293B?style=flat-square&logo=letsencrypt&logoColor=34D399" alt="Argon2id, PostgreSQL RLS, SHA-256, and TOTP MFA" height="28" />
       </td>
     </tr>
     <tr>
@@ -391,7 +394,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Pytest_%2F_Cargo_%2F_JUnit-1E293B?style=flat-square&logo=pytest&logoColor=60A5FA" alt="Pytest, Cargo Test, and JUnit" height="28" />
+        <img src="https://img.shields.io/badge/Pytest_%2F_Cargo_%2F_JUnit_%2F_Node_Test-1E293B?style=flat-square&logo=pytest&logoColor=60A5FA" alt="Pytest, Cargo Test, JUnit, and Node Test" height="28" />
       </td>
     </tr>
   </tbody>
