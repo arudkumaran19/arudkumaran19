@@ -82,18 +82,18 @@
 
     <rect x="40" y="202" width="820" height="12" rx="6" fill="#0A0F1D" stroke="#334155" stroke-width="0.8" />
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="40" y="202" width="294" height="12" fill="#3B82F6" /><rect x="334" y="202" width="164" height="12" fill="#10B981" /><rect x="498" y="202" width="135" height="12" fill="#8B5CF6" /><rect x="633" y="202" width="71" height="12" fill="#14B8A6" /><rect x="704" y="202" width="59" height="12" fill="#F59E0B" /><rect x="763" y="202" width="50" height="12" fill="#06B6D4" /><rect x="813" y="202" width="24" height="12" fill="#FB7185" /><rect x="837" y="202" width="23" height="12" fill="#A78BFA" />
+      <rect x="40" y="202" width="296" height="12" fill="#3B82F6" /><rect x="336" y="202" width="163" height="12" fill="#10B981" /><rect x="499" y="202" width="135" height="12" fill="#8B5CF6" /><rect x="634" y="202" width="71" height="12" fill="#14B8A6" /><rect x="705" y="202" width="58" height="12" fill="#F59E0B" /><rect x="763" y="202" width="50" height="12" fill="#06B6D4" /><rect x="813" y="202" width="24" height="12" fill="#FB7185" /><rect x="837" y="202" width="23" height="12" fill="#A78BFA" />
     </g>
 
     <g font-family="ui-monospace, monospace" font-size="10">
       <circle cx="44.0" cy="232" r="4" fill="#3B82F6" />
-      <text x="54.0" y="236" fill="#E2E8F0">TypeScript <tspan fill="#64748B">35.9%</tspan></text>      <circle cx="176.6" cy="232" r="4" fill="#10B981" />
+      <text x="54.0" y="236" fill="#E2E8F0">TypeScript <tspan fill="#64748B">36.1%</tspan></text>      <circle cx="176.6" cy="232" r="4" fill="#10B981" />
       <text x="186.6" y="236" fill="#E2E8F0">Python <tspan fill="#64748B">19.9%</tspan></text>      <circle cx="285.1" cy="232" r="4" fill="#8B5CF6" />
-      <text x="295.1" y="236" fill="#E2E8F0">C# <tspan fill="#64748B">16.5%</tspan></text>      <circle cx="369.7" cy="232" r="4" fill="#14B8A6" />
+      <text x="295.1" y="236" fill="#E2E8F0">C# <tspan fill="#64748B">16.4%</tspan></text>      <circle cx="369.7" cy="232" r="4" fill="#14B8A6" />
       <text x="379.7" y="236" fill="#E2E8F0">Dart <tspan fill="#64748B">8.7%</tspan></text>      <circle cx="460.3" cy="232" r="4" fill="#F59E0B" />
-      <text x="470.3" y="236" fill="#E2E8F0">Jupyter <tspan fill="#64748B">7.2%</tspan></text>      <circle cx="568.9" cy="232" r="4" fill="#06B6D4" />
+      <text x="470.3" y="236" fill="#E2E8F0">Jupyter <tspan fill="#64748B">7.1%</tspan></text>      <circle cx="568.9" cy="232" r="4" fill="#06B6D4" />
       <text x="578.9" y="236" fill="#E2E8F0">CSS/HTML <tspan fill="#64748B">6.0%</tspan></text>      <circle cx="683.4" cy="232" r="4" fill="#FB7185" />
-      <text x="693.4" y="236" fill="#E2E8F0">Java <tspan fill="#64748B">3.0%</tspan></text>      <circle cx="774.0" cy="232" r="4" fill="#A78BFA" />
+      <text x="693.4" y="236" fill="#E2E8F0">Java <tspan fill="#64748B">2.9%</tspan></text>      <circle cx="774.0" cy="232" r="4" fill="#A78BFA" />
       <text x="784.0" y="236" fill="#E2E8F0">JS/Rust <tspan fill="#64748B">2.8%</tspan></text>
     </g>
 
