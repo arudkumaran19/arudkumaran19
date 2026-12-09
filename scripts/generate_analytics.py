@@ -33,9 +33,10 @@ USERNAME = os.environ.get("GITHUB_ACTOR_OVERRIDE") or "arudkumaran19"
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT_DIR / "assets"
 
-# Repositories excluded from public portfolio tables (private, empty scaffolds, or legacy).
+# Repositories excluded from public portfolio tables (private, company, empty scaffolds, or legacy).
 EXCLUDED_PUBLIC_REPOS = {
     "medistock",
+    "zentaro-technologies",
     "duinophile",
     "techloom",
     "lab-test",

@@ -146,38 +146,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 3. Zentaro Technologies: Enterprise 3D Web Platform &amp; Insights CMS
-
-<p>
-  <a href="https://zentaro-technologies.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-zentaro--technologies.vercel.app-D97706?style=flat-square&labelColor=0F172A&logo=vercel&logoColor=F8FAFC" alt="Live Demo: Zentaro Technologies" />
-  </a>
-  <a href="https://github.com/arudkumaran19/zentaro-technologies">
-    <img src="https://img.shields.io/badge/Repository-zentaro--technologies-2563EB?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/zentaro-technologies" />
-  </a>
-  <img src="https://img.shields.io/badge/Domain-Enterprise_Web_%2B_3D_%2B_CMS-3457D5?style=flat-square&labelColor=0F172A" alt="Domain: Enterprise Web, 3D and CMS" />
-  <img src="https://img.shields.io/badge/Scope-Solo_Engineered_(167_Commits)-1E293B?style=flat-square&labelColor=0F172A" alt="Solo Engineered: 167 Commits" />
-</p>
-
-<img src="./assets/arch-zentaro-technologies.svg" width="100%" alt="Zentaro Technologies Enterprise 3D Web, SEO Engine and SQLite CMS Architecture Diagram" />
-
-**Problem &amp; Solution:** Engineering consultancies need technical credibility without bloated headless CMS infrastructure or brittle SEO metadata. Engineered an enterprise web platform (`167` commits) combining **React 19 + Three.js (`@react-three/fiber`)** 3D WebGL sculptures, inspectable architecture diagrams, an **Express 5 + TipTap + `node:sqlite`** Insights CMS with `scrypt` authentication and revision history, and verified SSR SEO/AEO/GEO + IndexNow telemetry.
-
-- **Stack:** `React 19` · `TypeScript` · `Three.js (R3F)` · `GSAP / Framer Motion` · `Express 5` · `node:sqlite` · `TipTap` · `Zod` · `Node Test Runner`
-
-<details>
-<summary><strong>Expand 3D WebGL, SEO Engine &amp; CMS Deep-Dive:</strong> SSR Graphs, Sanitization &amp; Verification</summary>
-<br />
-<ul>
-  <li><strong>Interactive 3D &amp; Architecture Diagrams:</strong> Studio-lit WebGL scenes (<code>HeroScene</code>, <code>AmbientScene</code>, <code>NeuralCanvas</code>) wrapped in error boundaries with <code>prefers-reduced-motion</code> compliance alongside 7 inspectable technical architecture diagrams.</li>
-  <li><strong>Hardened Insights CMS &amp; Media:</strong> Protected TipTap studio with HTML sanitization (<code>DOMPurify</code> + <code>sanitize-html</code>), <code>scrypt</code> + signed <code>HttpOnly</code> sessions, magic-byte validated image uploads, and revision history persisted on native <code>node:sqlite</code>.</li>
-  <li><strong>SEO / AEO / GEO &amp; Automated Tests:</strong> Dynamic <code>sitemap.xml</code>, canonical/OG article overrides, <code>CollectionPage</code> &amp; author JSON-LD graphs, IndexNow notifications, and automated backend API &amp; crawler verification suites (<code>node --test</code>).</li>
-</ul>
-</details>
-
----
-
-### 4. UrbanFlow AI: Urban Mobility Analytics &amp; Predictive Operations
+### 3. UrbanFlow AI: Urban Mobility Analytics &amp; Predictive Operations
 
 <p>
   <a href="https://github.com/Sheha-75/UrbanFlow_AI">
@@ -206,7 +175,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 5. Unified Multi-Outlet POS &amp; Inventory Platform
+### 4. Unified Multi-Outlet POS &amp; Inventory Platform
 
 <p>
   <a href="https://artisan-cafe-pos.vercel.app">
@@ -237,7 +206,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 6. E-Commerce Platform: Hardened Storefront &amp; Admin Console
+### 5. E-Commerce Platform: Hardened Storefront &amp; Admin Console
 
 <p>
   <a href="https://github.com/arudkumaran19/ecommerce-platform">
@@ -266,7 +235,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 7. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
+### 6. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/lifedrop">
@@ -293,7 +262,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 8. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
+### 7. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
 
 <p>
   <a href="https://github.com/arudkumaran19/erail-lanka">
@@ -321,7 +290,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 9. PedalPower: Bike Rental &amp; Ride-Sharing Platform
+### 8. PedalPower: Bike Rental &amp; Ride-Sharing Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/pedalpower">
@@ -403,7 +372,6 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Three.js_%2F_R3F-1E293B?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="Three.js and React Three Fiber" height="28" />
         <img src="https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square&logo=thymeleaf&logoColor=34D399" alt="Thymeleaf" height="28" />
       </td>
     </tr>
@@ -411,7 +379,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       <td><strong>05 &middot; Persistence &amp; Security</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,sqlite&theme=dark" alt="PostgreSQL, MongoDB, Supabase, SQLite" height="28" />
+          <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&theme=dark" alt="PostgreSQL, MongoDB, Supabase" height="28" />
         </a>
         <img src="https://img.shields.io/badge/MS_SQL_Server-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=F59E0B" alt="Microsoft SQL Server" height="28" />
         <img src="https://img.shields.io/badge/Argon2id_%2F_RLS_%2F_SHA--256-1E293B?style=flat-square&logo=letsencrypt&logoColor=34D399" alt="Argon2id, PostgreSQL RLS, and SHA-256" height="28" />
