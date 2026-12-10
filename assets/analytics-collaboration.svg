@@ -36,7 +36,7 @@
     </text>
     <rect x="616" y="15" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
     <circle cx="630" cy="26" r="3.2" fill="#10B981" />
-    <text x="641" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">PUBLIC + PRIVATE &#183; 2026-12-09 UTC</text>
+    <text x="641" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">PUBLIC + PRIVATE &#183; 2026-12-10 UTC</text>
 
     <!-- Left Panel: Crisp High-Contrast 6-Axis Radar -->
     <rect x="24" y="48" width="386" height="268" rx="10" fill="url(#col-card-bg)" stroke="#334155" stroke-width="1.15" />
