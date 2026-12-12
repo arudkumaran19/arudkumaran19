@@ -34,7 +34,7 @@
       Active: <tspan fill="#F8FAFC" font-weight="700">18</tspan> (14 Pub / 4 Priv)
     </text>
     <text x="40" y="105" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10">
-      PRs: <tspan fill="#34D399" font-weight="700">58</tspan> (54 merged) &#183; New: <tspan fill="#FDE68A" font-weight="700">12</tspan>
+      PRs: <tspan fill="#34D399" font-weight="700">64</tspan> (58 merged) &#183; New: <tspan fill="#FDE68A" font-weight="700">12</tspan>
     </text>
     <line x1="40" y1="192" x2="294" y2="192" stroke="#334155" stroke-width="1.1" />
     <text x="60" y="180" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1</text>
@@ -68,7 +68,7 @@
       <text x="854" y="128" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">2026-12-10</text><rect x="338" y="138" width="526" height="21" rx="4" fill="#1B253A" stroke="#26334D" stroke-width="0.5" />
       <text x="346" y="152" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">IT3012-Pacman-Search-Algorithms</text>
       <text x="576" y="152" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">Python</text>
-      <text x="672" y="152" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">12 commits &#183; 3 PRs</text>
+      <text x="672" y="152" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">12 commits &#183; 4 PRs</text>
       <text x="854" y="152" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">2026-10-11</text><rect x="338" y="162" width="526" height="21" rx="4" fill="#131C30" stroke="#26334D" stroke-width="0.5" />
       <text x="346" y="176" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">lifedrop</text>
       <text x="576" y="176" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">JavaScript</text>
