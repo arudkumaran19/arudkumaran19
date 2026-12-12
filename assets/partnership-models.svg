@@ -18,7 +18,7 @@
   <text x="20" y="80" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">Full architectural ownership from ADRs</text>
   <text x="20" y="98" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">and DB invariants to CI/CD &amp; cloud launch.</text>
   <line x1="20" y1="124" x2="268" y2="124" stroke="#334155" stroke-width="1" />
-  <text x="20" y="148" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">8 Flagship Systems &#183; Production Shipped</text>
+  <text x="20" y="148" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">9 Flagship Systems &#183; Production Shipped</text>
 
   <g clip-path="url(#pm2)">
     <rect x="306" y="1" width="288" height="174" fill="url(#pm-bg)" />

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="100%" role="img" aria-label="REVALORIS AI-Assisted B2B Circular Materials Marketplace Architecture">
+  <defs>
+    <linearGradient id="rv-top-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="55%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <pattern id="rv-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+    <marker id="rv-arr-em" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1.5 L6.5 4 L1 6.5 Z" fill="#10B981" />
+    </marker>
+    <marker id="rv-arr-sky" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1.5 L6.5 4 L1 6.5 Z" fill="#0EA5E9" />
+    </marker>
+    <clipPath id="rv-arch-clip">
+      <rect x="1" y="1" width="898" height="226" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rv-arch-clip)">
+    <rect x="1" y="1" width="898" height="226" fill="#0A0F1D" />
+    <rect x="1" y="74" width="898" height="153" fill="url(#rv-grid)" />
+    <rect x="1" y="1" width="898" height="3" fill="url(#rv-top-bar)" />
+
+    <!-- Header -->
+    <g transform="translate(22, 15)">
+      <rect x="0" y="0" width="44" height="44" rx="10" fill="#131B2E" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.2" />
+      <path d="M16 14 H28 L33 22 L28 30 H16 L11 22 Z" fill="#0F172A" stroke="#10B981" stroke-width="1.6" stroke-linejoin="round" />
+      <path d="M18 18 L26 22 L18 26 M26 22 H15" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="80" y="33" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">
+      REVALORIS: AI-Assisted B2B Circular Materials Marketplace
+    </text>
+    <text x="80" y="52" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      <tspan fill="#34D399" font-weight="600">CIRCULAR B2B + AGENTIC ADK</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#38BDF8" font-weight="600">FASTAPI 0.165 + GOOGLE ADK 2.15</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#CBD5E1">31 Merged PRs &#183; 36 Closed Issues &#183; TOTP MFA</tspan>
+    </text>
+    <line x1="20" y1="74" x2="880" y2="74" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Directional Connectors -->
+    <g fill="none" stroke-width="1.5">
+      <path d="M214 147 H240" stroke="#10B981" stroke-opacity="0.9" marker-end="url(#rv-arr-em)" />
+      <path d="M448 147 H474" stroke="#0EA5E9" stroke-opacity="0.9" marker-end="url(#rv-arr-sky)" />
+      <path d="M668 147 H694" stroke="#10B981" stroke-opacity="0.9" marker-end="url(#rv-arr-em)" />
+    </g>
+
+    <!-- 4-Column Pipeline -->
+    <rect x="24" y="90" width="190" height="114" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1.2" />
+    <line x1="32" y1="90" x2="206" y2="90" stroke="#10B981" stroke-width="2" />
+    <text x="119" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">React 19.3 Console</text>
+    <text x="119" y="139" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5">TanStack Query &#183; Phases 0-15</text>
+    <text x="119" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Supabase Auth &amp; TOTP MFA</text>
+    <text x="119" y="182" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Moderation &amp; Lab Workspaces</text>
+
+    <rect x="242" y="90" width="206" height="114" rx="8" fill="#172036" stroke="#10B981" stroke-width="1.4" />
+    <line x1="251" y1="90" x2="439" y2="90" stroke="#34D399" stroke-width="2.5" />
+    <text x="345" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">FastAPI 0.165 Core</text>
+    <text x="345" y="139" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5">Deterministic Match Scoring</text>
+    <text x="345" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Rate Limit &amp; Verification</text>
+    <text x="345" y="182" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="10">RBAC &#183; Analytics &#183; OpenAPI</text>
+
+    <rect x="476" y="90" width="192" height="114" rx="8" fill="#172036" stroke="#0EA5E9" stroke-width="1.4" />
+    <line x1="485" y1="90" x2="659" y2="90" stroke="#38BDF8" stroke-width="2.5" />
+    <text x="572" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Google ADK + Gemini</text>
+    <text x="572" y="139" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="10.5">response_schema Contracts</text>
+    <text x="572" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Extraction &amp; Explainability</text>
+    <text x="572" y="182" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10">Draft-Until-Confirmed Gates</text>
+
+    <rect x="696" y="90" width="180" height="114" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1.2" />
+    <line x1="704" y1="90" x2="868" y2="90" stroke="#10B981" stroke-width="2" />
+    <text x="786" y="117" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">PostgreSQL 17 + CI</text>
+    <text x="786" y="139" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5">Alembic &#183; SQLAlchemy 2.0</text>
+    <text x="786" y="158" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">Profile Merge Deduplication</text>
+    <text x="786" y="182" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Pytest &#183; Mypy &#183; Ruff &#183; Security</text>
+  </g>
+  <rect x="1" y="1" width="898" height="226" rx="12" fill="none" stroke="#334155" stroke-width="1.2" />
+</svg>

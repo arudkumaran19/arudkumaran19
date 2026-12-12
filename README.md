@@ -146,7 +146,36 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 3. UrbanFlow AI: Urban Mobility Analytics &amp; Predictive Operations
+### 3. REVALORIS: AI-Assisted B2B Circular Materials Marketplace
+
+<p>
+  <a href="https://github.com/arudkumaran19/revaloris-ai">
+    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Frevaloris--ai-059669?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/revaloris-ai" />
+  </a>
+  <img src="https://img.shields.io/badge/Domain-Circular_B2B_%2B_Google_ADK-0284C7?style=flat-square&labelColor=0F172A" alt="Domain: Circular B2B and Google ADK" />
+  <img src="https://img.shields.io/badge/Delivery-31_Merged_PRs_%C2%B7_36_Issues-1E293B?style=flat-square&labelColor=0F172A" alt="31 Merged PRs and 36 Closed Issues" />
+  <img src="https://img.shields.io/badge/Scope-Team_Engineered_(57_Commits)-1E293B?style=flat-square&labelColor=0F172A" alt="Team Engineered: 57 Commits" />
+</p>
+
+<img src="./assets/arch-revaloris-ai.svg" width="100%" alt="REVALORIS AI-Assisted B2B Circular Materials Marketplace Architecture Diagram" />
+
+**Problem &amp; Solution:** Industrial manufacturers and recyclers struggle to match secondary material streams cleanly without hallucinated scoring or fragmented supplier records. Co-engineered in a structured 3-engineer contract architecture (`57` commits, `31/31` merged PRs, `36/36` closed issues) pairing a **FastAPI `0.165` + PostgreSQL 17** core (`Alembic`, rate limiting, analytics, verification services, deterministic Python scoring) with **Google ADK `2.15` + Gemini** structured extraction and a **React `19.3` + TypeScript + Supabase TOTP MFA** enterprise workspace.
+
+- **Stack:** `Python 3.12` · `FastAPI 0.165` · `Google ADK 2.15 (Gemini)` · `PostgreSQL 17` · `SQLAlchemy 2.0` · `Alembic` · `Supabase (TOTP MFA)` · `React 19.3` · `TanStack Query` · `Pytest / Mypy / Ruff`
+
+<details>
+<summary><strong>Expand Architecture, ADK Agents &amp; Security Deep-Dive:</strong> Schema Contracts, Deterministic Matching &amp; TOTP MFA</summary>
+<br />
+<ul>
+  <li><strong>Deterministic Core &amp; Verification Services:</strong> FastAPI backend serves business, material, enquiry, analytics, and verification endpoints with rate limiting, deduplicated JSON/DB profile merging, and deterministic Python compatibility scoring (AI drafts remain unconfirmed until validated).</li>
+  <li><strong>Structured ADK + Gemini Extraction:</strong> Uses Google ADK <code>2.15</code> with strict JSON schema contracts (<code>response_schema</code> stripped of incompatible <code>additionalProperties</code>) for document extraction, knowledge lookup, and match explainability with ADK evaluation suites.</li>
+  <li><strong>Phased Enterprise UI &amp; MFA Hardening:</strong> Phased UI/UX transformation (Phases 0&#8211;15) across Moderation, Lab, and Operate workspaces backed by Supabase local TOTP MFA enrollment/verification and cross-service security test suites.</li>
+</ul>
+</details>
+
+---
+
+### 4. UrbanFlow AI: Urban Mobility Analytics &amp; Predictive Operations
 
 <p>
   <a href="https://github.com/Sheha-75/UrbanFlow_AI">
@@ -175,7 +204,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 4. Unified Multi-Outlet POS &amp; Inventory Platform
+### 5. Unified Multi-Outlet POS &amp; Inventory Platform
 
 <p>
   <a href="https://artisan-cafe-pos.vercel.app">
@@ -206,7 +235,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 5. E-Commerce Platform: Hardened Storefront &amp; Admin Console
+### 6. E-Commerce Platform: Hardened Storefront &amp; Admin Console
 
 <p>
   <a href="https://github.com/arudkumaran19/ecommerce-platform">
@@ -235,7 +264,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 6. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
+### 7. LifeDrop: Voluntary Blood Donor &amp; Urgent Request Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/lifedrop">
@@ -262,7 +291,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 7. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
+### 8. E-Rail Lanka: Railway Payment, Strategy Pricing &amp; PDF Receipt Engine
 
 <p>
   <a href="https://github.com/arudkumaran19/erail-lanka">
@@ -290,7 +319,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-### 8. PedalPower: Bike Rental &amp; Ride-Sharing Platform
+### 9. PedalPower: Bike Rental &amp; Ride-Sharing Platform
 
 <p>
   <a href="https://github.com/arudkumaran19/pedalpower">
@@ -323,7 +352,6 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 | Project | Domain &amp; Architectural Scope | Link / Status |
 | :--- | :--- | :--- |
 | **Biochem Metabolic Atlas** | Solo-engineered zero-build Vanilla JS SPA (`121.8 KB` JS) featuring an SM-2 spaced-repetition scheduler, compartment explorer, clinical cases, and offline `file://` persistence. | [arudkumaran19/biochem-metabolic-atlas](https://github.com/arudkumaran19/biochem-metabolic-atlas) |
-| **REVALORIS AI Marketplace** | Enterprise AI B2B circular-materials marketplace (`30/30` merged PRs, `36/36` closed issues) pairing FastAPI `0.165` + Alembic business/matching APIs, deterministic Python scoring, Supabase local TOTP MFA, Google ADK `2.15` (`response_schema` structured extraction &amp; match explainability), and a React `19.3` enterprise console with moderation &amp; security tests. | `Private Repository` |
 | **IT3012 Pacman Search Algorithms** | Python AI graph search implementations (DFS and BFS solutions). | [IT24103156/IT3012-Pacman-Search-Algorithms](https://github.com/IT24103156/IT3012-Pacman-Search-Algorithms) |
 
 ---
