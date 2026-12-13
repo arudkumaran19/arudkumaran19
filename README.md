@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <!-- HERO / EXECUTIVE POSITIONING -->
 <img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran | AI Engineer, Enterprise Systems Architect, Technical Partner" />
@@ -6,18 +6,19 @@
 <br />
 
 <p>
+  <strong>AI Engineer</strong> &nbsp;&middot;&nbsp; <strong>Enterprise Systems Architect</strong> &nbsp;&middot;&nbsp; <strong>Full-Stack Developer</strong><br />
   <sub>BSc (Hons) IT: Artificial Intelligence (SLIIT Malabe) &nbsp;&middot;&nbsp; BSc Food Production &amp; Technology Management (Wayamba University)</sub><br />
-  <sub><strong>Engagements:</strong> Full-Time AI &amp; Systems Engineering Roles &nbsp;&middot;&nbsp; Technical Partnerships &nbsp;&middot;&nbsp; Architecture Advisory</sub>
+  <sub><strong>Open to Collaborate:</strong> Full-Time Roles (AI &amp; Software Engineering) &nbsp;&middot;&nbsp; Technical Partnerships &nbsp;&middot;&nbsp; Contract Engagements</sub>
 </p>
 
 <!-- PRIMARY EXECUTIVE CTAS & NAVIGATION -->
 <p>
   <a href="mailto:arudkumaranv@gmail.com?subject=Collaboration%20%2F%20Technical%20Partnership%20Inquiry">
-    <img src="https://img.shields.io/badge/Contact_%2F_Partner-D97706?style=flat-square&logo=gmail&logoColor=white" alt="Email Arudkumaran Vengadeswaran to collaborate or partner" height="28" />
+    <img src="https://img.shields.io/badge/Let's_Collaborate-D97706?style=flat-square&logo=gmail&logoColor=white" alt="Email Arudkumaran Vengadeswaran to collaborate or partner" height="28" />
   </a>
   &nbsp;
   <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/Architecture_Portfolio-1E293B?style=flat-square&logo=rocket&logoColor=FBBF24" alt="View Featured Projects" height="28" />
+    <img src="https://img.shields.io/badge/Featured_Projects-1E293B?style=flat-square&logo=rocket&logoColor=FBBF24" alt="View Featured Projects" height="28" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arudkumaran-vengadeswaran">
@@ -38,7 +39,7 @@
     <a href="#enterprise-technology-matrix">Technology Matrix</a> &nbsp;&middot;&nbsp;
     <a href="#engineering-telemetry--governance-metrics">Telemetry</a> &nbsp;&middot;&nbsp;
     <a href="#daily-contribution-streak">Streak</a> &nbsp;&middot;&nbsp;
-    <a href="#strategic-engagement--partnerships">Engage</a>
+    <a href="#lets-work-together">Collaborate</a>
   </sub>
 </p>
 
@@ -77,19 +78,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ## Featured Projects
 
-> Production-grade software and AI systems engineered for reliability, concurrency safety, and verifiable auditability.
-
-| # | System | Domain | Core Stack | Architectural Highlight |
-| :---: | :--- | :--- | :--- | :--- |
-| **01** | [**Aserona Platform**](#1-aserona-platform-ai-powered-healthcare-supply-coordination) | Healthcare &amp; Agentic AI | `.NET 8 · FastAPI · LangGraph · PostgreSQL 17` | 21 CFR Part 11 dual-signature &amp; multi-agent swarm |
-| **02** | [**CANOPIQ**](#2-canopiq-global-agricultural-intelligence-platform) | AgriTech &amp; Computer Vision | `Java 21 · Rust (Axum) · PyTorch · PostgreSQL 18` | `FORCE RLS`, Rust media inspector &amp; CUDA AMP runtime |
-| **03** | [**REVALORIS**](#3-revaloris-ai-assisted-b2b-circular-materials-marketplace) | Circular B2B &amp; Google ADK | `FastAPI 0.165 · Google ADK 2.15 · React 19.3` | `70` commits, `44/44` merged PRs &amp; TOTP MFA |
-| **04** | [**UrbanFlow AI**](#4-urbanflow-ai-urban-mobility-analytics--predictive-operations) | Mobility &amp; ML Analytics | `Scikit-learn · FastAPI · React · Leaflet` | `48.6M`-record pipeline &amp; `HistGradientBoosting` models |
-| **05** | [**Multi-Outlet POS**](#5-unified-multi-outlet-pos--inventory-platform) | Retail &amp; Concurrency | `FastAPI · PostgreSQL 16 · React 19` | `SELECT ... FOR UPDATE` &amp; SHA-256 forward-chained ledger |
-| **06** | [**E-Commerce Platform**](#6-e-commerce-platform-hardened-storefront--admin-console) | Hardened Commerce | `FastAPI 0.141 · Argon2id · PostgreSQL` | `Idempotency-Key` payments &amp; 300s hold recovery |
-| **07** | [**LifeDrop**](#7-lifedrop-voluntary-blood-donor--urgent-request-platform) | Civic Healthcare | `MongoDB · Express · React 18 · Socket.IO` | 25-district real-time donor matching &amp; RBAC |
-| **08** | [**E-Rail Lanka**](#8-e-rail-lanka-railway-payment-strategy-pricing--pdf-receipt-engine) | Transport &amp; Pricing | `Java 21 · Spring Boot 3.2.5 · SQL Server` | Strategy pattern fare engine &amp; OpenPDF receipts |
-| **09** | [**PedalPower**](#9-pedalpower-bike-rental--ride-sharing-platform) | Mobility &amp; Custom DSA | `Java 17 · Spring Boot 3.4.5 · Thymeleaf` | Custom circular `CustomQueue<T>` &amp; sorters |
+> Production-grade software and AI systems engineered for reliability, concurrency safety, and real-world impact. Expand any technical drawer for schema design, locking behavior, and API internals.
 
 <div align="center">
   <a href="https://github.com/arudkumaran19/arudkumaran19/releases/download/v1.0-showcase/brag.mp4">
@@ -97,7 +86,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
   </a>
   <br />
   <a href="https://github.com/arudkumaran19/arudkumaran19/releases/download/v1.0-showcase/brag.mp4">
-    <img src="https://img.shields.io/badge/Watch_26s_Executive_Showcase_(1080p_Audio)-D97706?style=flat-square&logo=youtube&logoColor=white" alt="Watch 26s Executive Engineering Pitch and Featured Projects Video with Audio" height="28" />
+    <img src="https://img.shields.io/badge/Watch_1080p_Pitch_%26_Showcase_With_Audio-D97706?style=flat-square&logo=youtube&logoColor=white" alt="Watch 1080p Engineering Pitch and Featured Projects Video with Audio" height="28" />
   </a>
 </div>
 
@@ -379,7 +368,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=py,java,rust,ts,cs,js,dart&theme=dark" alt="Python, Java, Rust, TypeScript, C#, JavaScript, Dart" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=2DD4BF" alt="SQL" height="28" />
+        <img src="https://img.shields.io/badge/SQL-0B1120?style=flat-square&logo=postgresql&logoColor=10B981" alt="SQL" height="28" />
       </td>
     </tr>
     <tr>
@@ -388,11 +377,11 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV, Scikit-learn" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/LangGraph-1E293B?style=flat-square&logo=langchain&logoColor=A78BFA" alt="LangGraph" height="28" />
-        <img src="https://img.shields.io/badge/Google_ADK_%2F_Gemini-1E293B?style=flat-square&logo=googlegemini&logoColor=38BDF8" alt="Google ADK and Gemini" height="28" />
-        <img src="https://img.shields.io/badge/RAG_Pipelines-1E293B?style=flat-square&logo=databricks&logoColor=2DD4BF" alt="RAG Pipelines" height="28" />
-        <img src="https://img.shields.io/badge/Pandas_%2F_NumPy-1E293B?style=flat-square&logo=pandas&logoColor=60A5FA" alt="Pandas and NumPy" height="28" />
-        <img src="https://img.shields.io/badge/Pydantic_v2-1E293B?style=flat-square&logo=pydantic&logoColor=38BDF8" alt="Pydantic v2" height="28" />
+        <img src="https://img.shields.io/badge/LangGraph-0B1120?style=flat-square&logo=langchain&logoColor=FBBF24" alt="LangGraph" height="28" />
+        <img src="https://img.shields.io/badge/Google_ADK_%2F_Gemini-0B1120?style=flat-square&logo=googlegemini&logoColor=38BDF8" alt="Google ADK and Gemini" height="28" />
+        <img src="https://img.shields.io/badge/RAG_Pipelines-0B1120?style=flat-square&logo=databricks&logoColor=10B981" alt="RAG Pipelines" height="28" />
+        <img src="https://img.shields.io/badge/Pandas_%2F_NumPy-0B1120?style=flat-square&logo=pandas&logoColor=38BDF8" alt="Pandas and NumPy" height="28" />
+        <img src="https://img.shields.io/badge/Pydantic_v2-0B1120?style=flat-square&logo=pydantic&logoColor=38BDF8" alt="Pydantic v2" height="28" />
       </td>
     </tr>
     <tr>
@@ -401,9 +390,9 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=fastapi,spring,dotnet,express,nodejs&theme=dark" alt="FastAPI, Spring Boot, .NET 8, Express.js, Node.js" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Axum_%2F_Tokio-1E293B?style=flat-square&logo=rust&logoColor=F59E0B" alt="Rust Axum and Tokio" height="28" />
-        <img src="https://img.shields.io/badge/SQLAlchemy_%2F_Flyway-1E293B?style=flat-square&logo=sqlalchemy&logoColor=FCD34D" alt="SQLAlchemy and Flyway" height="28" />
-        <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-1E293B?style=flat-square&logo=socketdotio&logoColor=38BDF8" alt="Socket.IO and SignalR" height="28" />
+        <img src="https://img.shields.io/badge/Axum_%2F_Tokio-0B1120?style=flat-square&logo=rust&logoColor=FBBF24" alt="Rust Axum and Tokio" height="28" />
+        <img src="https://img.shields.io/badge/SQLAlchemy_%2F_Flyway-0B1120?style=flat-square&logo=sqlalchemy&logoColor=FBBF24" alt="SQLAlchemy and Flyway" height="28" />
+        <img src="https://img.shields.io/badge/Socket.IO_%2F_SignalR-0B1120?style=flat-square&logo=socketdotio&logoColor=38BDF8" alt="Socket.IO and SignalR" height="28" />
       </td>
     </tr>
     <tr>
@@ -412,9 +401,9 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,html,css&theme=dark" alt="React, Vite, Tailwind CSS, Flutter, HTML5, CSS3" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Three.js_%2F_R3F-1E293B?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="Three.js and React Three Fiber" height="28" />
-        <img src="https://img.shields.io/badge/GSAP_%2F_Motion-1E293B?style=flat-square&logo=greensock&logoColor=34D399" alt="GSAP and Framer Motion" height="28" />
-        <img src="https://img.shields.io/badge/Thymeleaf-1E293B?style=flat-square&logo=thymeleaf&logoColor=34D399" alt="Thymeleaf" height="28" />
+        <img src="https://img.shields.io/badge/Three.js_%2F_R3F-0B1120?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="Three.js and React Three Fiber" height="28" />
+        <img src="https://img.shields.io/badge/GSAP_%2F_Motion-0B1120?style=flat-square&logo=greensock&logoColor=10B981" alt="GSAP and Framer Motion" height="28" />
+        <img src="https://img.shields.io/badge/Thymeleaf-0B1120?style=flat-square&logo=thymeleaf&logoColor=10B981" alt="Thymeleaf" height="28" />
       </td>
     </tr>
     <tr>
@@ -423,8 +412,8 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,sqlite&theme=dark" alt="PostgreSQL, MongoDB, Supabase, SQLite" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/MS_SQL_Server-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=F59E0B" alt="Microsoft SQL Server" height="28" />
-        <img src="https://img.shields.io/badge/Argon2id_%2F_RLS_%2F_SHA--256_%2F_MFA-1E293B?style=flat-square&logo=letsencrypt&logoColor=34D399" alt="Argon2id, PostgreSQL RLS, SHA-256, and TOTP MFA" height="28" />
+        <img src="https://img.shields.io/badge/MS_SQL_Server-0B1120?style=flat-square&logo=microsoftsqlserver&logoColor=FBBF24" alt="Microsoft SQL Server" height="28" />
+        <img src="https://img.shields.io/badge/Argon2id_%2F_RLS_%2F_SHA--256_%2F_MFA-0B1120?style=flat-square&logo=letsencrypt&logoColor=10B981" alt="Argon2id, PostgreSQL RLS, SHA-256, and TOTP MFA" height="28" />
       </td>
     </tr>
     <tr>
@@ -433,7 +422,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Vercel" height="28" />
         </a>
-        <img src="https://img.shields.io/badge/Pytest_%2F_Cargo_%2F_JUnit_%2F_Node_Test-1E293B?style=flat-square&logo=pytest&logoColor=60A5FA" alt="Pytest, Cargo Test, JUnit, and Node Test" height="28" />
+        <img src="https://img.shields.io/badge/Pytest_%2F_Cargo_%2F_JUnit_%2F_Node_Test-0B1120?style=flat-square&logo=pytest&logoColor=38BDF8" alt="Pytest, Cargo Test, JUnit, and Node Test" height="28" />
       </td>
     </tr>
   </tbody>
@@ -499,15 +488,15 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 ---
 
-## Engineering Standards &amp; Research Focus
+## Research &amp; Engineering Priorities
 
-- **Agentic AI &amp; Deterministic Governance:** Multi-agent routing policies, explicit tool-permission boundaries, circuit breakers, and mandatory human-in-the-loop sign-off.
-- **Computer Vision &amp; Data Provenance:** SHA-256 deduplication, leakage-safe dataset splitting, temperature-scaled calibration, and reproducible PyTorch evaluation pipelines.
-- **Distributed &amp; Regulated Systems:** Containerized inference, Rust/Java/Python service boundaries, PostgreSQL `FORCE ROW LEVEL SECURITY`, and fail-closed `503` API contracts.
+- **Agentic AI &amp; Governance:** Multi-agent routing policies, tool-permission boundaries, circuit breakers, and mandatory human-in-the-loop sign-off.
+- **Computer Vision &amp; Data Provenance:** SHA-256 deduplication, leakage-safe splitting, temperature calibration, and PyTorch evaluation pipelines.
+- **Distributed &amp; Hybrid Systems:** Containerized inference, Rust/Java/Python service boundaries, PostgreSQL RLS isolation, and fail-closed API contracts.
 
 ---
 
-## Strategic Engagement &amp; Partnerships
+## Let's Work Together
 
 > Open to full-time engineering roles, technical partnerships, and high-impact collaborations: building reliable AI platforms, distributed backend systems, and audit-grade software products.
 

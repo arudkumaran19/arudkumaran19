@@ -13,10 +13,10 @@
     <clipPath id="tel-k3"><rect x="446" y="52" width="197" height="100" rx="10" /></clipPath>
     <clipPath id="tel-k4"><rect x="657" y="52" width="219" height="100" rx="10" /></clipPath>
     <linearGradient id="tel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#060A14" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
     <linearGradient id="tel-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0E1526" /><stop offset="100%" stop-color="#070B14" />
     </linearGradient>
     <linearGradient id="tel-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
@@ -30,7 +30,7 @@
     <text x="24" y="33" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       GitHub Executive Overview
     </text>
-    <rect x="616" y="16" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <rect x="616" y="16" width="260" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="630" cy="27" r="3.2" fill="#10B981" />
     <text x="641" y="30.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">PUBLIC + PRIVATE &#183; 2026-12-13 UTC</text>
 

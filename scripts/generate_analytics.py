@@ -615,10 +615,10 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
     <clipPath id="tel-k3"><rect x="446" y="52" width="197" height="100" rx="10" /></clipPath>
     <clipPath id="tel-k4"><rect x="657" y="52" width="219" height="100" rx="10" /></clipPath>
     <linearGradient id="tel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#060A14" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
     <linearGradient id="tel-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0E1526" /><stop offset="100%" stop-color="#070B14" />
     </linearGradient>
     <linearGradient id="tel-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
@@ -632,7 +632,7 @@ def render_telemetry_svg(m: dict[str, Any]) -> str:
     <text x="24" y="33" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       GitHub Executive Overview
     </text>
-    <rect x="616" y="16" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <rect x="616" y="16" width="260" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="630" cy="27" r="3.2" fill="#10B981" />
     <text x="641" y="30.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
@@ -749,10 +749,10 @@ def render_streak_svg(m: dict[str, Any]) -> str:
     <clipPath id="st-c2"><rect x="302" y="48" width="296" height="114" rx="10" /></clipPath>
     <clipPath id="st-c3"><rect x="614" y="48" width="262" height="114" rx="10" /></clipPath>
     <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#060A14" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
     <linearGradient id="st-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0E1526" /><stop offset="100%" stop-color="#070B14" />
     </linearGradient>
     <linearGradient id="st-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#F59E0B" /><stop offset="100%" stop-color="#10B981" />
@@ -769,7 +769,7 @@ def render_streak_svg(m: dict[str, Any]) -> str:
     <text x="24" y="32" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       Contribution Streak &amp; 30-Day Activity
     </text>
-    <rect x="616" y="15" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <rect x="616" y="15" width="260" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="630" cy="26" r="3.2" fill="#FBBF24" />
     <text x="641" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
@@ -817,7 +817,7 @@ def render_streak_svg(m: dict[str, Any]) -> str:
     <text x="632" y="149" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Peak day: {m["peak_day_count"]} ({escape(m["peak_day_date"])})</text>
 
     <!-- Bottom 30-Day Activity Strip -->
-    <rect x="24" y="174" width="852" height="40" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1.15" />
+    <rect x="24" y="174" width="852" height="40" rx="8" fill="#0B1120" stroke="#334155" stroke-width="1.15" />
     <text x="40" y="198" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">Last 30 Days</text>
     {''.join(cells_svg)}
   </g>
@@ -888,10 +888,10 @@ def render_insights_svg(m: dict[str, Any]) -> str:
       <rect x="1" y="1" width="898" height="244" rx="12" />
     </clipPath>
     <linearGradient id="ins-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#060A14" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
     <linearGradient id="ins-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0E1526" /><stop offset="100%" stop-color="#070B14" />
     </linearGradient>
     <linearGradient id="ins-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
@@ -905,7 +905,7 @@ def render_insights_svg(m: dict[str, Any]) -> str:
     <text x="24" y="31" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       Contribution Cadence &amp; Insights
     </text>
-    <rect x="632" y="15" width="244" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <rect x="632" y="15" width="244" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="646" cy="26" r="3.2" fill="#10B981" />
     <text x="656" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">
       {m["active_days"]} Active Days &#183; {m["avg_per_active_day"]} avg/day
@@ -924,7 +924,7 @@ def render_insights_svg(m: dict[str, Any]) -> str:
     {''.join(wd_rows)}
 
     <!-- Clean Summary Strip (high-contrast border and triad text hierarchy) -->
-    <rect x="24" y="207" width="852" height="26" rx="6" fill="#162038" stroke="#334155" stroke-width="1.1" />
+    <rect x="24" y="207" width="852" height="26" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1.1" />
     <text x="40" y="223" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">
       Peak Day: <tspan fill="#34D399" font-weight="600">{escape(m["peak_weekday_name"])} ({m["peak_weekday_pct"]}% share)</tspan>
       <tspan fill="#475569" dx="12">&#183;</tspan>
@@ -1033,7 +1033,7 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     labels_svg: list[str] = []
     for px, py, pw, ph, title, val, val_col, dot_col in pill_specs:
         labels_svg.append(
-            f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="6" fill="#162038" stroke="#334155" stroke-width="1.05" />\n'
+            f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1.05" />\n'
             f'      <circle cx="{px + 9}" cy="{py + 9.5}" r="2.3" fill="{dot_col}" />\n'
             f'      <text x="{px + 15}" y="{py + 12}" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.2" font-weight="600">{title}</text>\n'
             f'      <text x="{px + 9}" y="{py + 24.5}" fill="{val_col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{val}</text>'
@@ -1083,10 +1083,10 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     <clipPath id="col-c3"><rect x="426" y="146" width="218" height="86" rx="10" /></clipPath>
     <clipPath id="col-c4"><rect x="658" y="146" width="218" height="86" rx="10" /></clipPath>
     <linearGradient id="col-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#060A14" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
     <linearGradient id="col-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0E1526" /><stop offset="100%" stop-color="#070B14" />
     </linearGradient>
     <linearGradient id="col-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
@@ -1104,7 +1104,7 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     <text x="24" y="32" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       Activity Radar &amp; Collaboration
     </text>
-    <rect x="616" y="15" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <rect x="616" y="15" width="260" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="630" cy="26" r="3.2" fill="#10B981" />
     <text x="641" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">{escape(m["auth_scope"])} &#183; {escape(m["updated_utc"])}</text>
 
@@ -1255,10 +1255,10 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
       <rect x="1" y="1" width="898" height="266" rx="12" />
     </clipPath>
     <linearGradient id="rep-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0F1D" /><stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#060A14" /><stop offset="100%" stop-color="#0B1120" />
     </linearGradient>
     <linearGradient id="rep-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0E1526" /><stop offset="100%" stop-color="#070B14" />
     </linearGradient>
     <linearGradient id="rep-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FBBF24" /><stop offset="50%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#10B981" />
@@ -1272,7 +1272,7 @@ def render_repositories_svg(m: dict[str, Any]) -> str:
     <text x="24" y="31" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">
       Repository Portfolio &amp; Activity
     </text>
-    <rect x="640" y="15" width="236" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
+    <rect x="640" y="15" width="236" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="653" cy="26" r="3.2" fill="#10B981" />
     <text x="663" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">NON-FORK &#183; {escape(m["updated_utc"])}</text>
 
