@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="100%" role="img" aria-label="Ways to Partner With Arudkumaran Vengadeswaran: Founding Builds, AI Systems, Backend Hardening">
   <defs>
-    <clipPath id="pm1"><rect x="1"   y="1" width="288" height="174" rx="10" /></clipPath>
-    <clipPath id="pm2"><rect x="306" y="1" width="288" height="174" rx="10" /></clipPath>
-    <clipPath id="pm3"><rect x="611" y="1" width="288" height="174" rx="10" /></clipPath>
+    <clipPath id="pm1"><rect x="1"   y="1" width="288" height="174" rx="8" /></clipPath>
+    <clipPath id="pm2"><rect x="306" y="1" width="288" height="174" rx="8" /></clipPath>
+    <clipPath id="pm3"><rect x="611" y="1" width="288" height="174" rx="8" /></clipPath>
     <linearGradient id="pm-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172036" /><stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#0E1526" /><stop offset="100%" stop-color="#070B14" />
     </linearGradient>
   </defs>
 
   <g clip-path="url(#pm1)">
     <rect x="1" y="1" width="288" height="174" fill="url(#pm-bg)" />
-    <rect x="1" y="1" width="288" height="2.5" fill="#FBBF24" />
+    <rect x="1" y="1" width="288" height="2" fill="#FBBF24" />
   </g>
-  <rect x="1" y="1" width="288" height="174" rx="10" fill="none" stroke="#334155" stroke-width="1.2" />
-  <text x="20" y="28" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Enterprise Architecture</text>
-  <text x="20" y="54" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Zero-to-One System Builds</text>
-  <text x="20" y="80" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">Full architectural ownership from ADRs</text>
-  <text x="20" y="98" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">and DB invariants to CI/CD &amp; cloud launch.</text>
-  <line x1="20" y1="124" x2="268" y2="124" stroke="#334155" stroke-width="1" />
-  <text x="20" y="148" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">9 Flagship Systems &#183; Production Shipped</text>
+  <rect x="1" y="1" width="288" height="174" rx="8" fill="none" stroke="#1E293B" stroke-width="1.2" />
+  <text x="20" y="28" fill="#FBBF24" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.0">01 / ENTERPRISE ARCHITECTURE</text>
+  <text x="20" y="54" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">Zero-to-One System Builds</text>
+  <text x="20" y="80" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Full architectural ownership from ADRs</text>
+  <text x="20" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">and DB invariants to CI/CD &amp; cloud launch.</text>
+  <line x1="20" y1="124" x2="268" y2="124" stroke="#1E293B" stroke-width="1" />
+  <text x="20" y="148" fill="#FBBF24" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600">9 Flagship Systems &#183; Production Shipped</text>
 
   <g clip-path="url(#pm2)">
     <rect x="306" y="1" width="288" height="174" fill="url(#pm-bg)" />
-    <rect x="306" y="1" width="288" height="2.5" fill="#38BDF8" />
+    <rect x="306" y="1" width="288" height="2" fill="#38BDF8" />
   </g>
-  <rect x="306" y="1" width="288" height="174" rx="10" fill="none" stroke="#334155" stroke-width="1.2" />
-  <text x="325" y="28" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">AI Agents &amp; Vision</text>
-  <text x="325" y="54" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Guarded AI &amp; ML Engineering</text>
-  <text x="325" y="80" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">LangGraph swarms, RAG citations, PyTorch</text>
-  <text x="325" y="98" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">vision &amp; fail-closed 503 inference contracts.</text>
-  <line x1="325" y1="124" x2="573" y2="124" stroke="#334155" stroke-width="1" />
-  <text x="325" y="148" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">196k Audited Images &#183; 48.6M Trips ML</text>
+  <rect x="306" y="1" width="288" height="174" rx="8" fill="none" stroke="#1E293B" stroke-width="1.2" />
+  <text x="325" y="28" fill="#38BDF8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.0">02 / AI AGENTS &amp; VISION</text>
+  <text x="325" y="54" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">Guarded AI &amp; ML Engineering</text>
+  <text x="325" y="80" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">LangGraph swarms, RAG citations, PyTorch</text>
+  <text x="325" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">vision &amp; fail-closed 503 inference contracts.</text>
+  <line x1="325" y1="124" x2="573" y2="124" stroke="#1E293B" stroke-width="1" />
+  <text x="325" y="148" fill="#38BDF8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600">196k Audited Images &#183; 48.6M Trips ML</text>
 
   <g clip-path="url(#pm3)">
     <rect x="611" y="1" width="288" height="174" fill="url(#pm-bg)" />
-    <rect x="611" y="1" width="288" height="2.5" fill="#10B981" />
+    <rect x="611" y="1" width="288" height="2" fill="#10B981" />
   </g>
-  <rect x="611" y="1" width="288" height="174" rx="10" fill="none" stroke="#334155" stroke-width="1.2" />
-  <text x="630" y="28" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">High-Integrity Core</text>
-  <text x="630" y="54" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Backend &amp; Security Hardening</text>
-  <text x="630" y="80" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">Row-locked stock, SHA-256 audit chains,</text>
-  <text x="630" y="98" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="12">PostgreSQL RLS, Argon2id &amp; idempotency.</text>
-  <line x1="630" y1="124" x2="878" y2="124" stroke="#334155" stroke-width="1" />
-  <text x="630" y="148" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Rust &#183; Java 21 &#183; FastAPI &#183; .NET 8</text>
+  <rect x="611" y="1" width="288" height="174" rx="8" fill="none" stroke="#1E293B" stroke-width="1.2" />
+  <text x="630" y="28" fill="#10B981" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.0">03 / HIGH-INTEGRITY CORE</text>
+  <text x="630" y="54" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">Backend &amp; Security Hardening</text>
+  <text x="630" y="80" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Row-locked stock, SHA-256 audit chains,</text>
+  <text x="630" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">PostgreSQL RLS, Argon2id &amp; idempotency.</text>
+  <line x1="630" y1="124" x2="878" y2="124" stroke="#1E293B" stroke-width="1" />
+  <text x="630" y="148" fill="#10B981" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Rust &#183; Java 21 &#183; FastAPI &#183; .NET 8</text>
 </svg>
