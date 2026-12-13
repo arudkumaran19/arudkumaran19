@@ -962,7 +962,7 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     # Transparent normalization against documented benchmarks (0..100%)
     axes = [
         ("Commits", f"{commits}", min(100, round((commits / 1000.0) * 100)), "#FBBF24"),
-        ("Pull Requests", f"{prs}", min(100, round((prs / 75.0) * 100)), "#38BDF8"),
+        ("Pull Requests", f"{prs}", min(100, round((prs / 90.0) * 100)), "#38BDF8"),
         ("Issues", f"{issues}", min(100, round((issues / 40.0) * 100)), "#34D399"),
         ("Active Repos", f"{repos}", min(100, round((repos / 20.0) * 100)), "#10B981"),
         ("Languages", f"{langs}+", min(100, round((langs / 8.0) * 100)), "#60A5FA"),
@@ -1199,7 +1199,7 @@ def render_collaboration_radar_svg(m: dict[str, Any]) -> str:
     </g>
 
     <text x="24" y="335" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
-      Normalized 6-axis radar (Commits/1000, PRs/75, Issues/40, Repos/20, Langs/8, ActiveDays/60) with deduplicated private PR &amp; issue counts.
+      Normalized 6-axis radar (Commits/1000, PRs/90, Issues/40, Repos/20, Langs/8, ActiveDays/60) with deduplicated private PR &amp; issue counts.
     </text>
   </g>
   <rect x="1" y="1" width="898" height="346" rx="12" fill="none" stroke="#334155" stroke-width="1.3" />

@@ -153,13 +153,13 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Frevaloris--ai-059669?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/revaloris-ai" />
   </a>
   <img src="https://img.shields.io/badge/Domain-Circular_B2B_%2B_Google_ADK-0284C7?style=flat-square&labelColor=0F172A" alt="Domain: Circular B2B and Google ADK" />
-  <img src="https://img.shields.io/badge/Delivery-38_Merged_PRs_%C2%B7_36_Issues-1E293B?style=flat-square&labelColor=0F172A" alt="38 Merged PRs and 36 Closed Issues" />
-  <img src="https://img.shields.io/badge/Scope-Team_Engineered_(64_Commits)-1E293B?style=flat-square&labelColor=0F172A" alt="Team Engineered: 64 Commits" />
+  <img src="https://img.shields.io/badge/Delivery-44_Merged_PRs_%C2%B7_36_Issues-1E293B?style=flat-square&labelColor=0F172A" alt="44 Merged PRs and 36 Closed Issues" />
+  <img src="https://img.shields.io/badge/Scope-Team_Engineered_(70_Commits)-1E293B?style=flat-square&labelColor=0F172A" alt="Team Engineered: 70 Commits" />
 </p>
 
 <img src="./assets/arch-revaloris-ai.svg" width="100%" alt="REVALORIS AI-Assisted B2B Circular Materials Marketplace Architecture Diagram" />
 
-**Problem &amp; Solution:** Industrial manufacturers and recyclers struggle to match secondary material streams cleanly without hallucinated scoring or fragmented supplier records. Co-engineered in a structured 3-engineer contract architecture (`64` commits, `38/38` merged PRs, `36/36` closed issues) pairing a **FastAPI `0.165` + PostgreSQL 17** core (`Alembic`, rate limiting, analytics, verification services, deterministic Python scoring) with **Google ADK `2.15` + Gemini** structured extraction and a **React `19.3` + TypeScript + Supabase TOTP MFA** enterprise workspace.
+**Problem &amp; Solution:** Industrial manufacturers and recyclers struggle to match secondary material streams cleanly without hallucinated scoring or fragmented supplier records. Co-engineered in a structured 3-engineer contract architecture (`70` commits, `44/44` merged PRs, `36/36` closed issues) pairing a **FastAPI `0.165` + PostgreSQL 17** core (`Alembic`, rate limiting, analytics, verification services, deterministic Python scoring) with **Google ADK `2.15` + Gemini** structured extraction and a **React `19.3` + Astryx Design System + Supabase TOTP MFA** enterprise workspace.
 
 - **Stack:** `Python 3.12` · `FastAPI 0.165` · `Google ADK 2.15 (Gemini)` · `PostgreSQL 17` · `SQLAlchemy 2.0` · `Alembic` · `Supabase (TOTP MFA)` · `React 19.3` · `TanStack Query` · `Pytest / Mypy / Ruff`
 
@@ -167,9 +167,9 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 <summary><strong>Expand Architecture, ADK Agents &amp; Security Deep-Dive:</strong> Schema Contracts, Deterministic Matching &amp; TOTP MFA</summary>
 <br />
 <ul>
-  <li><strong>Deterministic Core &amp; Verification Services:</strong> FastAPI backend enforces quantity/staleness and counterparty completion invariants on enquiries/exchanges, lab report &amp; <code>LAB_VERIFIED</code> reset guards, impact mass normalization, scoped detail reads, and deterministic compatibility scoring (AI drafts remain unconfirmed until validated).</li>
-  <li><strong>Structured ADK + Gemini Extraction &amp; Q&amp;A:</strong> Uses Google ADK <code>2.15</code> with strict JSON schema contracts (<code>response_schema</code> stripped of incompatible <code>additionalProperties</code>) for document extraction, grounded application Q&amp;A explain endpoints, and persisted/cached match explainability with ADK evaluation suites.</li>
-  <li><strong>Phased Enterprise UI &amp; MFA Hardening:</strong> Phased UI/UX transformation (Phases 0&#8211;15) across Moderation, Lab, and Operate workspaces backed by Supabase local TOTP MFA enrollment/verification and cross-service security test suites.</li>
+  <li><strong>Deterministic Core &amp; Verification Services:</strong> FastAPI backend enforces quantity/staleness and counterparty completion invariants on enquiries/exchanges, curated synonym matching, unverified evidence redaction, lab report &amp; <code>LAB_VERIFIED</code> reset guards, admin restore queues, and deterministic compatibility scoring (AI drafts remain unconfirmed until validated).</li>
+  <li><strong>Structured ADK + Gemini Extraction &amp; Q&amp;A:</strong> Uses Google ADK <code>2.15</code> with strict JSON schema contracts (<code>response_schema</code> stripped of incompatible <code>additionalProperties</code>) for document extraction, grounded application Q&amp;A, value sensitivity explainers, lab recommendation endpoints, and persisted/cached match explainability with ADK eval suites.</li>
+  <li><strong>Astryx Design System &amp; MFA Hardening:</strong> Adopts Astryx Design System <code>v0.7.23</code> across shared UI primitives, Moderation, Lab, and Operate workspaces backed by Supabase local TOTP MFA enrollment/verification and cross-service security test suites.</li>
 </ul>
 </details>
 
