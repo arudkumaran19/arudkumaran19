@@ -32,7 +32,7 @@
     </text>
     <rect x="616" y="16" width="260" height="22" rx="6" fill="#162038" stroke="#334155" stroke-width="1" />
     <circle cx="630" cy="27" r="3.2" fill="#10B981" />
-    <text x="641" y="30.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">PUBLIC + PRIVATE &#183; 2026-12-12 UTC</text>
+    <text x="641" y="30.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">PUBLIC + PRIVATE &#183; 2026-12-13 UTC</text>
 
     <!-- KPI 1: Contributions (Burnished Gold brand highlight) -->
     <g clip-path="url(#tel-k1)">
@@ -82,7 +82,7 @@
 
     <rect x="40" y="202" width="820" height="12" rx="6" fill="#0A0F1D" stroke="#334155" stroke-width="0.8" />
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="40" y="202" width="302" height="12" fill="#3B82F6" /><rect x="342" y="202" width="161" height="12" fill="#10B981" /><rect x="503" y="202" width="133" height="12" fill="#8B5CF6" /><rect x="636" y="202" width="70" height="12" fill="#14B8A6" /><rect x="706" y="202" width="58" height="12" fill="#F59E0B" /><rect x="764" y="202" width="49" height="12" fill="#06B6D4" /><rect x="813" y="202" width="24" height="12" fill="#FB7185" /><rect x="837" y="202" width="23" height="12" fill="#A78BFA" />
+      <rect x="40" y="202" width="303" height="12" fill="#3B82F6" /><rect x="343" y="202" width="161" height="12" fill="#10B981" /><rect x="504" y="202" width="133" height="12" fill="#8B5CF6" /><rect x="637" y="202" width="70" height="12" fill="#14B8A6" /><rect x="707" y="202" width="58" height="12" fill="#F59E0B" /><rect x="765" y="202" width="49" height="12" fill="#06B6D4" /><rect x="814" y="202" width="24" height="12" fill="#FB7185" /><rect x="838" y="202" width="22" height="12" fill="#A78BFA" />
     </g>
 
     <g font-family="ui-monospace, monospace" font-size="10">
