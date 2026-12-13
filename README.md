@@ -1,7 +1,7 @@
 ﻿<div align="center">
 
 <!-- HERO / EXECUTIVE POSITIONING -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Arudkumaran Vengadeswaran | AI Engineer, Enterprise Systems Architect, Technical Partner" />
+<img src="./assets/hero-banner.png" width="100%" alt="Arudkumaran Vengadeswaran | AI Engineer, Enterprise Systems Architect, Technical Partner" />
 
 <br />
 
