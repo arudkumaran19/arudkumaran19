@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 246" width="100%" role="img" aria-label="Contribution Intelligence: Consistency, Monthly Momentum and Weekly Coding Rhythm">
   <title>Contribution Intelligence &amp; Engineering Activity Insights</title>
-  <desc>17.1% active-day consistency, monthly contribution trends, and Mon-Sun coding rhythm.</desc>
+  <desc>17.0% active-day consistency, monthly contribution trends, and Mon-Sun coding rhythm.</desc>
   <defs>
     <clipPath id="ins-card-clip">
       <rect x="1" y="1" width="898" height="244" rx="12" />
@@ -26,7 +26,7 @@
     <rect x="632" y="15" width="244" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="646" cy="26" r="3.2" fill="#10B981" />
     <text x="656" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">
-      50 Active Days &#183; 25.3 avg/day
+      50 Active Days &#183; 25.4 avg/day
     </text>
 
     <!-- Left Card: Monthly Momentum -->
@@ -52,7 +52,7 @@
       <rect x="311.0" y="166" width="21" height="6" rx="3" fill="#38BDF8" fill-opacity="0.78" />
       <text x="321.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Oct</text><text x="358.5" y="143" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">278</text>
       <rect x="348.0" y="148" width="21" height="24" rx="3" fill="#38BDF8" fill-opacity="0.78" />
-      <text x="358.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">861</text>
+      <text x="358.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Nov</text><text x="395.5" y="93" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">866</text>
       <rect x="385.0" y="98" width="21" height="74" rx="3" fill="#10B981" fill-opacity="1" />
       <text x="395.5" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Dec</text>
 
@@ -64,8 +64,8 @@
       <rect x="516" y="76" width="92" height="10" rx="5" fill="#38BDF8" fill-opacity="0.82" />
       <text x="858" y="85" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="600">207</text><text x="476" y="102" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Tue</text>
       <rect x="516" y="93" width="296" height="10" rx="5" fill="#1B253A" stroke="#2D3B55" stroke-width="0.7" />
-      <rect x="516" y="93" width="67" height="10" rx="5" fill="#38BDF8" fill-opacity="0.82" />
-      <text x="858" y="102" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="600">151</text><text x="476" y="119" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Wed</text>
+      <rect x="516" y="93" width="69" height="10" rx="5" fill="#38BDF8" fill-opacity="0.82" />
+      <text x="858" y="102" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="600">156</text><text x="476" y="119" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Wed</text>
       <rect x="516" y="110" width="296" height="10" rx="5" fill="#1B253A" stroke="#2D3B55" stroke-width="0.7" />
       <rect x="516" y="110" width="24" height="10" rx="5" fill="#38BDF8" fill-opacity="0.82" />
       <text x="858" y="119" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10" font-weight="600">55</text><text x="476" y="136" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10" font-weight="600">Thu</text>
@@ -87,7 +87,7 @@
     <text x="40" y="223" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5">
       Peak Day: <tspan fill="#34D399" font-weight="600">Sunday (53% share)</tspan>
       <tspan fill="#475569" dx="12">&#183;</tspan>
-      <tspan fill="#FDE68A" dx="12">Dec Velocity: +210% Mo/Mo</tspan>
+      <tspan fill="#FDE68A" dx="12">Dec Velocity: +212% Mo/Mo</tspan>
       <tspan fill="#475569" dx="12">&#183;</tspan>
       <tspan fill="#93C5FD" dx="12">Private Scope: 40% &#183; Weekend: 57%</tspan>
     </text>
