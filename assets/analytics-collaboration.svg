@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 348" width="100%" role="img" aria-label="Engineering Activity Radar and Pull Requests, Issues, and Reviews Breakdown">
   <title>Engineering Activity Radar &amp; PR / Issue Collaboration Breakdown</title>
-  <desc>6-axis GitHub activity radar (1196 commits, 79 pull requests, 36 issues, 18 active repos, 8 languages, 51 active days) with PR merge and issue resolution metrics.</desc>
+  <desc>6-axis GitHub activity radar (1195 commits, 79 pull requests, 36 issues, 18 active repos, 8 languages, 51 active days) with PR merge and issue resolution metrics.</desc>
   <defs>
     <clipPath id="col-clip">
       <rect x="1" y="1" width="898" height="346" rx="12" />
@@ -57,7 +57,7 @@
     <rect x="167" y="80" width="100" height="31" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1.05" />
       <circle cx="176" cy="89.5" r="2.3" fill="#FBBF24" />
       <text x="182" y="92" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.2" font-weight="600">Commits</text>
-      <text x="176" y="104.5" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="10" font-weight="700">1196 · 100%</text><rect x="294" y="131" width="106" height="31" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1.05" />
+      <text x="176" y="104.5" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="10" font-weight="700">1195 · 100%</text><rect x="294" y="131" width="106" height="31" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1.05" />
       <circle cx="303" cy="140.5" r="2.3" fill="#38BDF8" />
       <text x="309" y="143" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.2" font-weight="600">Pull Requests</text>
       <text x="303" y="155.5" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">79 · 88%</text><rect x="294" y="224" width="106" height="31" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1.05" />
@@ -108,11 +108,11 @@
     </g>
     <rect x="426" y="146" width="218" height="86" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
     <text x="442" y="166" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Verified Commits</text>
-    <text x="628" y="166" text-anchor="end" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">43% private</text>
-    <text x="442" y="195" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">1196</text>
-    <text x="628" y="194" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.8">687 Public &#183; 509 Private</text>
+    <text x="628" y="166" text-anchor="end" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">11% private</text>
+    <text x="442" y="195" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">1195</text>
+    <text x="628" y="194" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.8">1065 Public &#183; 130 Private</text>
     <rect x="442" y="211" width="184" height="5" rx="2.5" fill="#1E293B" stroke="#334155" stroke-width="0.6" />
-    <rect x="442" y="211" width="79" height="5" rx="2.5" fill="#FBBF24" />
+    <rect x="442" y="211" width="20" height="5" rx="2.5" fill="#FBBF24" />
 
     <!-- Card 4: Repositories -->
     <g clip-path="url(#col-c4)">
@@ -121,11 +121,11 @@
     </g>
     <rect x="658" y="146" width="218" height="86" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
     <text x="674" y="166" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Repositories</text>
-    <text x="860" y="166" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">78% public</text>
+    <text x="860" y="166" text-anchor="end" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">83% public</text>
     <text x="674" y="195" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">18</text>
-    <text x="860" y="194" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.8">12 new &#183; 14 Pub / 4 Priv</text>
+    <text x="860" y="194" text-anchor="end" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="8.8">13 new &#183; 15 Pub / 3 Priv</text>
     <rect x="674" y="211" width="184" height="5" rx="2.5" fill="#1E293B" stroke="#334155" stroke-width="0.6" />
-    <rect x="674" y="211" width="144" height="5" rx="2.5" fill="#94A3B8" />
+    <rect x="674" y="211" width="153" height="5" rx="2.5" fill="#94A3B8" />
 
     <!-- Bottom Right: Activity Mix Bar (high-contrast triad stripes) -->
     <rect x="426" y="242" width="450" height="74" rx="10" fill="url(#col-card-bg)" stroke="#334155" stroke-width="1.15" />
@@ -141,13 +141,13 @@
     </g>
     <g font-family="ui-monospace, monospace" font-size="9">
       <circle cx="446" cy="302" r="3.2" fill="#10B981" />
-      <text x="454" y="305" fill="#E2E8F0">Commits <tspan fill="#94A3B8">90.4%</tspan></text>
+      <text x="454" y="305" fill="#E2E8F0">Commits <tspan fill="#94A3B8">90.3%</tspan></text>
       <circle cx="556" cy="302" r="3.2" fill="#38BDF8" />
       <text x="564" y="305" fill="#E2E8F0">PRs <tspan fill="#94A3B8">6.0%</tspan></text>
       <circle cx="640" cy="302" r="3.2" fill="#FBBF24" />
       <text x="648" y="305" fill="#E2E8F0">Issues <tspan fill="#94A3B8">2.7%</tspan></text>
       <circle cx="734" cy="302" r="3.2" fill="#94A3B8" />
-      <text x="742" y="305" fill="#E2E8F0">Created <tspan fill="#94A3B8">0.9%</tspan></text>
+      <text x="742" y="305" fill="#E2E8F0">Created <tspan fill="#94A3B8">1.0%</tspan></text>
     </g>
 
     <text x="24" y="335" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
