@@ -95,7 +95,9 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 ### 1. Aserona Platform: AI-Powered Healthcare Supply Coordination
 
 <p>
-  <img src="https://img.shields.io/badge/Visibility-Private_Repository-7C3AED?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Private Repository" />
+  <a href="https://github.com/arudkumaran19/aserona-healthcare-platform">
+    <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Faserona--healthcare--platform-0D9488?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/aserona-healthcare-platform" />
+  </a>
   <img src="https://img.shields.io/badge/Domain-Healthcare_%2B_Agentic_AI-0D9488?style=flat-square&labelColor=0F172A" alt="Domain: Healthcare and Agentic AI" />
   <img src="https://img.shields.io/badge/Architecture-Multi--Tier_Distributed-1E293B?style=flat-square&labelColor=0F172A" alt="Architecture: Multi-Tier Distributed" />
   <img src="https://img.shields.io/badge/Scope-Solo_Engineered-1E293B?style=flat-square&labelColor=0F172A" alt="Scope: Solo Engineered" />
