@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across 18 active repositories">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="100%" role="img" aria-label="Executive GitHub Overview and Language Byte Distribution across 20 active repositories">
   <title>GitHub Executive Overview &amp; Language Composition</title>
-  <desc>Total contributions (1322), active repositories (18), pull requests (79), and repository language byte composition.</desc>
+  <desc>Total contributions (1373), active repositories (20), pull requests (79), and repository language byte composition.</desc>
   <defs>
     <clipPath id="tel-card-clip">
       <rect x="1" y="1" width="898" height="288" rx="12" />
@@ -41,8 +41,8 @@
     </g>
     <rect x="24" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
     <text x="40" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Total Contributions</text>
-    <text x="40" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">1322</text>
-    <text x="40" y="135" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="9.5">1082 Public &#183; 131 Private contribs</text>
+    <text x="40" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">1373</text>
+    <text x="40" y="135" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="9.5">1131 Public &#183; 131 Private contribs</text>
 
     <!-- KPI 2: Repositories (Precision Emerald) -->
     <g clip-path="url(#tel-k2)">
@@ -51,8 +51,8 @@
     </g>
     <rect x="235" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
     <text x="251" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Active Repositories</text>
-    <text x="251" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">18</text>
-    <text x="251" y="135" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="9.5">15 Public &#183; 3 Private (non-fork)</text>
+    <text x="251" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">20</text>
+    <text x="251" y="135" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="9.5">17 Public &#183; 3 Private (non-fork)</text>
 
     <!-- KPI 3: Pull Requests & Delivery (Sky Cobalt) -->
     <g clip-path="url(#tel-k3)">
@@ -62,7 +62,7 @@
     <rect x="446" y="52" width="197" height="100" rx="10" fill="none" stroke="#334155" stroke-width="1.15" />
     <text x="462" y="76" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500">Pull Requests &amp; Delivery</text>
     <text x="462" y="113" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">79</text>
-    <text x="462" y="135" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">73 merged &#183; 13 repos created</text>
+    <text x="462" y="135" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">73 merged &#183; 15 repos created</text>
 
     <!-- KPI 4: Language Diversity (Crisp Slate) -->
     <g clip-path="url(#tel-k4)">
@@ -77,24 +77,24 @@
     <!-- Language Distribution Strip -->
     <rect x="24" y="166" width="852" height="106" rx="10" fill="url(#tel-card-bg)" stroke="#334155" stroke-width="1.15" />
     <text x="40" y="188" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">
-      Repository Language Composition <tspan fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="6">Bytes across 18 non-fork, non-archived repos</tspan>
+      Repository Language Composition <tspan fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500" dx="6">Bytes across 20 non-fork, non-archived repos</tspan>
     </text>
 
     <rect x="40" y="202" width="820" height="12" rx="6" fill="#0A0F1D" stroke="#334155" stroke-width="0.8" />
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="40" y="202" width="311" height="12" fill="#3B82F6" /><rect x="351" y="202" width="159" height="12" fill="#10B981" /><rect x="510" y="202" width="129" height="12" fill="#8B5CF6" /><rect x="639" y="202" width="68" height="12" fill="#14B8A6" /><rect x="707" y="202" width="56" height="12" fill="#F59E0B" /><rect x="763" y="202" width="51" height="12" fill="#06B6D4" /><rect x="814" y="202" width="23" height="12" fill="#FB7185" /><rect x="837" y="202" width="23" height="12" fill="#A78BFA" />
+      <rect x="40" y="202" width="306" height="12" fill="#3B82F6" /><rect x="346" y="202" width="156" height="12" fill="#10B981" /><rect x="502" y="202" width="127" height="12" fill="#8B5CF6" /><rect x="629" y="202" width="74" height="12" fill="#14B8A6" /><rect x="703" y="202" width="55" height="12" fill="#F59E0B" /><rect x="758" y="202" width="51" height="12" fill="#06B6D4" /><rect x="809" y="202" width="28" height="12" fill="#A78BFA" /><rect x="837" y="202" width="23" height="12" fill="#FB7185" />
     </g>
 
     <g font-family="ui-monospace, monospace" font-size="10">
       <circle cx="44.0" cy="232" r="4" fill="#3B82F6" />
-      <text x="54.0" y="236" fill="#E2E8F0">TypeScript <tspan fill="#64748B">38.0%</tspan></text>      <circle cx="176.6" cy="232" r="4" fill="#10B981" />
-      <text x="186.6" y="236" fill="#E2E8F0">Python <tspan fill="#64748B">19.4%</tspan></text>      <circle cx="285.1" cy="232" r="4" fill="#8B5CF6" />
-      <text x="295.1" y="236" fill="#E2E8F0">C# <tspan fill="#64748B">15.7%</tspan></text>      <circle cx="369.7" cy="232" r="4" fill="#14B8A6" />
-      <text x="379.7" y="236" fill="#E2E8F0">Dart <tspan fill="#64748B">8.3%</tspan></text>      <circle cx="460.3" cy="232" r="4" fill="#F59E0B" />
-      <text x="470.3" y="236" fill="#E2E8F0">Jupyter <tspan fill="#64748B">6.8%</tspan></text>      <circle cx="568.9" cy="232" r="4" fill="#06B6D4" />
-      <text x="578.9" y="236" fill="#E2E8F0">CSS/HTML <tspan fill="#64748B">6.3%</tspan></text>      <circle cx="683.4" cy="232" r="4" fill="#FB7185" />
-      <text x="693.4" y="236" fill="#E2E8F0">Java <tspan fill="#64748B">2.8%</tspan></text>      <circle cx="774.0" cy="232" r="4" fill="#A78BFA" />
-      <text x="784.0" y="236" fill="#E2E8F0">JS/Rust <tspan fill="#64748B">2.7%</tspan></text>
+      <text x="54.0" y="236" fill="#E2E8F0">TypeScript <tspan fill="#64748B">37.4%</tspan></text>      <circle cx="176.6" cy="232" r="4" fill="#10B981" />
+      <text x="186.6" y="236" fill="#E2E8F0">Python <tspan fill="#64748B">19.1%</tspan></text>      <circle cx="285.1" cy="232" r="4" fill="#8B5CF6" />
+      <text x="295.1" y="236" fill="#E2E8F0">C# <tspan fill="#64748B">15.5%</tspan></text>      <circle cx="369.7" cy="232" r="4" fill="#14B8A6" />
+      <text x="379.7" y="236" fill="#E2E8F0">Dart <tspan fill="#64748B">9.0%</tspan></text>      <circle cx="460.3" cy="232" r="4" fill="#F59E0B" />
+      <text x="470.3" y="236" fill="#E2E8F0">Jupyter <tspan fill="#64748B">6.7%</tspan></text>      <circle cx="568.9" cy="232" r="4" fill="#06B6D4" />
+      <text x="578.9" y="236" fill="#E2E8F0">CSS/HTML <tspan fill="#64748B">6.2%</tspan></text>      <circle cx="683.4" cy="232" r="4" fill="#A78BFA" />
+      <text x="693.4" y="236" fill="#E2E8F0">JS/Rust <tspan fill="#64748B">3.4%</tspan></text>      <circle cx="792.0" cy="232" r="4" fill="#FB7185" />
+      <text x="802.0" y="236" fill="#E2E8F0">Java <tspan fill="#64748B">2.8%</tspan></text>
     </g>
 
     <text x="40" y="256" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5">
