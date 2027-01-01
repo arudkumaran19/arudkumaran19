@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="100%" role="img" aria-label="Repository Portfolio Analytics: Quarterly Growth and Most Active Public Repositories">
   <title>Repository Portfolio &amp; Development Activity</title>
-  <desc>Quarterly repository creation trends across 2026 and public non-fork repository activity separating commit depth from last pushed dates.</desc>
+  <desc>Quarterly repository creation trends across 2027 and public non-fork repository activity separating commit depth from last pushed dates.</desc>
   <defs>
     <clipPath id="rep-card-clip">
       <rect x="1" y="1" width="898" height="266" rx="12" />
@@ -25,11 +25,11 @@
     </text>
     <rect x="640" y="15" width="236" height="22" rx="6" fill="#0E1526" stroke="#334155" stroke-width="1" />
     <circle cx="653" cy="26" r="3.2" fill="#10B981" />
-    <text x="663" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">NON-FORK &#183; 2026-12-31 UTC</text>
+    <text x="663" y="29.5" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9.5" font-weight="500">NON-FORK &#183; 2027-01-01 UTC</text>
 
     <!-- Left Panel: Creation Growth & Portfolio Breakdown -->
     <rect x="24" y="46" width="286" height="196" rx="10" fill="url(#rep-card-bg)" stroke="#334155" stroke-width="1.15" />
-    <text x="40" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Repository Growth (2026)</text>
+    <text x="40" y="68" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Repository Growth (2027)</text>
     <text x="40" y="88" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="10">
       Active: <tspan fill="#F8FAFC" font-weight="700">20</tspan> (17 Pub / 3 Priv)
     </text>
@@ -37,14 +37,14 @@
       PRs: <tspan fill="#34D399" font-weight="700">79</tspan> (73 merged) &#183; New: <tspan fill="#FDE68A" font-weight="700">15</tspan>
     </text>
     <line x1="40" y1="192" x2="294" y2="192" stroke="#334155" stroke-width="1.1" />
-    <text x="60" y="180" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">1</text>
-      <rect x="42" y="184" width="36" height="8" rx="4" fill="#38BDF8" fill-opacity="0.75" />
-      <text x="60" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Q1</text><text x="122" y="180" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">2</text>
-      <rect x="104" y="184" width="36" height="8" rx="4" fill="#38BDF8" fill-opacity="0.75" />
-      <text x="122" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Q2</text><text x="184" y="173" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">4</text>
-      <rect x="166" y="177" width="36" height="15" rx="4" fill="#38BDF8" fill-opacity="0.75" />
-      <text x="184" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Q3</text><text x="246" y="140" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">13</text>
-      <rect x="228" y="144" width="36" height="48" rx="4" fill="#10B981" fill-opacity="1" />
+    <text x="60" y="184" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">0</text>
+      <rect x="42" y="188" width="36" height="4" rx="4" fill="#38BDF8" fill-opacity="0.75" />
+      <text x="60" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Q1</text><text x="122" y="184" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">0</text>
+      <rect x="104" y="188" width="36" height="4" rx="4" fill="#38BDF8" fill-opacity="0.75" />
+      <text x="122" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Q2</text><text x="184" y="184" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">0</text>
+      <rect x="166" y="188" width="36" height="4" rx="4" fill="#38BDF8" fill-opacity="0.75" />
+      <text x="184" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Q3</text><text x="246" y="184" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">0</text>
+      <rect x="228" y="188" width="36" height="4" rx="4" fill="#38BDF8" fill-opacity="0.75" />
       <text x="246" y="206" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Q4</text>
     <text x="40" y="227" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="9.5">
       Private repo totals aggregated; names withheld.
