@@ -353,6 +353,8 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
 
 | Project | Domain &amp; Architectural Scope | Link / Status |
 | :--- | :--- | :--- |
+| **LifeOS** | Personalized all-in-one Android personal productivity &amp; life management app built with Flutter (tasks, habits, Keep-style notes, calendar, smart reminders, custom analytics). | [arudkumaran19/lifeos](https://github.com/arudkumaran19/lifeos) |
+| **PulseIR** | Minimalist Android universal IR remote app built with Kotlin, Jetpack Compose, Material 3, and `ConsumerIrManager`. | [arudkumaran19/PulseIR](https://github.com/arudkumaran19/PulseIR) |
 | **Biochem Metabolic Atlas** | Solo-engineered zero-build Vanilla JS SPA (`121.8 KB` JS) featuring an SM-2 spaced-repetition scheduler, compartment explorer, clinical cases, and offline `file://` persistence. | [arudkumaran19/biochem-metabolic-atlas](https://github.com/arudkumaran19/biochem-metabolic-atlas) |
 | **IT3012 Pacman Search Algorithms** | Python AI graph search implementations (DFS and BFS solutions). | [IT24103156/IT3012-Pacman-Search-Algorithms](https://github.com/IT24103156/IT3012-Pacman-Search-Algorithms) |
 
@@ -368,7 +370,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
       <td width="28%"><strong>01 &middot; Languages &amp; Runtimes</strong></td>
       <td>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=py,java,rust,ts,cs,js,dart&theme=dark" alt="Python, Java, Rust, TypeScript, C#, JavaScript, Dart" height="28" />
+          <img src="https://skillicons.dev/icons?i=py,java,rust,ts,cs,js,dart,kotlin&theme=dark" alt="Python, Java, Rust, TypeScript, C#, JavaScript, Dart, Kotlin" height="28" />
         </a>
         <img src="https://img.shields.io/badge/SQL-0B1120?style=flat-square&logo=postgresql&logoColor=10B981" alt="SQL" height="28" />
       </td>
@@ -406,6 +408,7 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
         <img src="https://img.shields.io/badge/Three.js_%2F_R3F-0B1120?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="Three.js and React Three Fiber" height="28" />
         <img src="https://img.shields.io/badge/GSAP_%2F_Motion-0B1120?style=flat-square&logo=greensock&logoColor=10B981" alt="GSAP and Framer Motion" height="28" />
         <img src="https://img.shields.io/badge/Thymeleaf-0B1120?style=flat-square&logo=thymeleaf&logoColor=10B981" alt="Thymeleaf" height="28" />
+        <img src="https://img.shields.io/badge/Jetpack_Compose_%2F_Material_3-0B1120?style=flat-square&logo=jetpackcompose&logoColor=38BDF8" alt="Jetpack Compose and Material 3" height="28" />
       </td>
     </tr>
     <tr>
