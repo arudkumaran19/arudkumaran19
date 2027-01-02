@@ -155,13 +155,13 @@ Holding dual specialization in **Information Technology (Artificial Intelligence
     <img src="https://img.shields.io/badge/Repository-arudkumaran19%2Frevaloris--ai-059669?style=flat-square&labelColor=0F172A&logo=github&logoColor=F8FAFC" alt="Repository: arudkumaran19/revaloris-ai" />
   </a>
   <img src="https://img.shields.io/badge/Domain-Circular_B2B_%2B_Google_ADK-0284C7?style=flat-square&labelColor=0F172A" alt="Domain: Circular B2B and Google ADK" />
-  <img src="https://img.shields.io/badge/Delivery-44_Merged_PRs_%C2%B7_36_Issues-1E293B?style=flat-square&labelColor=0F172A" alt="44 Merged PRs and 36 Closed Issues" />
-  <img src="https://img.shields.io/badge/Scope-Team_Engineered_(70_Commits)-1E293B?style=flat-square&labelColor=0F172A" alt="Team Engineered: 70 Commits" />
+  <img src="https://img.shields.io/badge/Delivery-49_Merged_PRs_%C2%B7_36_Issues-1E293B?style=flat-square&labelColor=0F172A" alt="49 Merged PRs and 36 Closed Issues" />
+  <img src="https://img.shields.io/badge/Scope-Team_Engineered_(75_Commits)-1E293B?style=flat-square&labelColor=0F172A" alt="Team Engineered: 75 Commits" />
 </p>
 
 <img src="./assets/arch-revaloris-ai.svg" width="100%" alt="REVALORIS AI-Assisted B2B Circular Materials Marketplace Architecture Diagram" />
 
-**Problem &amp; Solution:** Industrial manufacturers and recyclers struggle to match secondary material streams cleanly without hallucinated scoring or fragmented supplier records. Co-engineered in a structured 3-engineer contract architecture (`70` commits, `44/44` merged PRs, `36/36` closed issues) pairing a **FastAPI `0.165` + PostgreSQL 17** core (`Alembic`, rate limiting, analytics, verification services, deterministic Python scoring) with **Google ADK `2.15` + Gemini** structured extraction and a **React `19.3` + Astryx Design System + Supabase TOTP MFA** enterprise workspace.
+**Problem &amp; Solution:** Industrial manufacturers and recyclers struggle to match secondary material streams cleanly without hallucinated scoring or fragmented supplier records. Co-engineered in a structured 3-engineer contract architecture (`75` commits, `49/49` merged PRs, `36/36` closed issues) pairing a **FastAPI `0.165` + PostgreSQL 17** core (`Alembic`, rate limiting, analytics, verification services, deterministic Python scoring) with **Google ADK `2.15` + Gemini** structured extraction and a **React `19.3` + Astryx Design System + Supabase TOTP MFA** enterprise workspace.
 
 - **Stack:** `Python 3.12` · `FastAPI 0.165` · `Google ADK 2.15 (Gemini)` · `PostgreSQL 17` · `SQLAlchemy 2.0` · `Alembic` · `Supabase (TOTP MFA)` · `React 19.3` · `TanStack Query` · `Pytest / Mypy / Ruff`
 
